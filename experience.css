@@ -27,3 +27,15 @@ main{max-width:1500px;padding:28px 32px 40px;margin:auto}.hero,.globe-home .hero
 .globe-loading{min-height:55vh;display:grid;align-content:center;justify-items:center;gap:15px;color:#9baec7;background:radial-gradient(circle,#163b4833,transparent 60%);border-radius:20px}
 .globe-loading>span{font-size:60px;animation:live-pulse 1.5s infinite}.globe-loading p{font-size:13px}
 @media(max-width:700px){.pitch-lines{inset:12% 0}.duel-vs{font-size:9px;gap:2px}.duel-vs>span{font-size:14px}.globe-club [data-pick]{width:34px;height:34px}.globe-stage{top:auto}}
+
+/* Planet and comparison occupy separate spaces. */
+.globe-pair{position:relative;bottom:auto;z-index:1;margin-top:20px;backdrop-filter:none;-webkit-backdrop-filter:none}
+#globe-renderer{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;border-radius:50%}
+#globe-renderer[hidden]{display:none}
+#globe-canvas{z-index:3;filter:none}
+.planet-halo{inset:5%;box-shadow:0 0 38px #34c9f524,0 0 130px #2855d822;z-index:2}
+.planet-wrap{width:min(100%,680px);margin:-10px 0 -8px}
+.globe-stage{background:radial-gradient(ellipse at 50% 50%,#123b583b,transparent 68%),radial-gradient(ellipse at 15% 100%,#40216c40,transparent 60%),#090f1c}
+.planet-orbit{border-color:#92bad317;inset:4% -2%;transform:rotate(-24deg) scaleY(.63)}
+.globe-pair .duel-caption{color:#a7bad5}
+@media(max-width:700px){.globe-pair{position:relative;bottom:auto;margin-top:14px}.planet-wrap{max-width:440px;margin:0 0 -8px}.globe-stage{padding-top:14px}.planet-halo{box-shadow:0 0 24px #34c9f522,0 0 80px #2855d822}.toast{bottom:18px}}
