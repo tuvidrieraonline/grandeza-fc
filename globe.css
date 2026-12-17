@@ -1,0 +1,5 @@
+.globe-head{margin-bottom:18px}.globe-head h2{font-size:clamp(30px,5vw,52px);line-height:1.06;letter-spacing:-.055em;margin:8px 0}.globe-head p,.globe-stage p{color:var(--muted)}
+.globe-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}.globe-stage{align-self:start;position:sticky;top:95px}
+#globe-canvas{display:block;width:100%;aspect-ratio:1;touch-action:none;cursor:grab;outline-offset:-4px}#globe-canvas:active{cursor:grabbing}
+#globe-country-name{margin:15px 0 8px}#globe-clubs{max-height:540px;overflow:auto}.globe-club{display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--line);padding:9px 0}.globe-club strong{flex:1;min-width:0;overflow-wrap:anywhere}.globe-pair{margin-top:16px}
+@media(max-width:760px){.globe-layout{grid-template-columns:1fr}.globe-stage{position:static}#globe-clubs{max-height:none}}
