@@ -18,16 +18,15 @@
    if(c.country==='Australia / Nueva Zelanda')return ['Auckland FC','Wellington Phoenix'].some(n=>key(n)===key(c.name))?'NZL':'AUS';
    return Object.keys(countries).find(k=>countries[k]===c.country);
  }
- const world=WORLD_DATA, byId=new Map(world.map(f=>[f.id,f]));
- const nav=document.querySelector('nav'),button=document.createElement('button');
- button.dataset.tab='globe';button.textContent='Mundo';button.onclick=()=>tab('globe');nav.prepend(button);
- const section=document.createElement('section');section.id='globe';section.className='tab';section.innerHTML=`
+ const world=WORLD_DATA.filter(f=>f.id!=='FLK'&&!/malvinas|falkland/i.test(f.name||'')), byId=new Map(world.map(f=>[f.id,f]));
+ const button=document.querySelector('nav [data-tab="globe"]');
+ const section=$('globe');section.innerHTML=`
 
  <div class="globe-head"><div><span class="live-dot"></span> EL MUNDO JUEGA ACÁ</div><p>Un país. Una liga. Tu próximo duelo.</p></div>
  <div class="region-tabs" role="group" aria-label="Explorar continentes"></div>
  <div class="globe-layout"><div class="panel globe-stage">
- <div class="stage-top"><span class="stage-coordinates">EXPLORADOR / 01</span><label class="sr-only" for="globe-region">Continente</label><select id="globe-region"></select></div>
- <div class="planet-wrap"><div class="planet-orbit" aria-hidden="true"></div><div class="planet-halo" aria-hidden="true"></div>
+ <div class="stage-top"><span class="stage-coordinates">FÚTBOL MUNDIAL / 01</span><label class="sr-only" for="globe-region">Continente</label><select id="globe-region"></select></div>
+ <div class="planet-wrap"><div class="planet-orbit" aria-hidden="true"></div><div class="pitch-lines" aria-hidden="true"><i></i></div><div class="planet-halo" aria-hidden="true"></div>
  <canvas id="globe-canvas" tabindex="0" aria-label="Globo interactivo. Usá las flechas para girar o elegí un país en la lista."></canvas>
  <div class="planet-caption"><span class="live-dot"></span><span id="globe-hover">Uruguay</span></div></div>
  <div class="stage-tools"><span>ARRASTRÁ · GIRÁ · EXPLORÁ</span><div class="row"><button class="btn" id="globe-minus" aria-label="Alejar">−</button><span id="globe-zoom">100%</span><button class="btn" id="globe-plus" aria-label="Acercar">+</button><button class="btn ghost" id="globe-reset" aria-label="Restablecer globo">↺</button><button class="btn ghost" id="globe-motion" aria-label="Pausar giro automático" aria-pressed="true">Ⅱ</button></div></div>
@@ -35,9 +34,9 @@
  <div class="panel country-panel"><div class="country-eyebrow">TU DESTINO FUTBOLERO</div><label class="sr-only" for="globe-country">País o territorio</label><select id="globe-country"></select><h3 id="globe-country-name"></h3>
  <label for="globe-league">Liga y temporada</label><select id="globe-league"></select><details class="roster-info"><summary id="globe-roster-summary">Ver nómina</summary><div id="globe-status" class="info"></div></details>
  <div class="club-search"><span aria-hidden="true">⌕</span><input id="globe-search" type="search" placeholder="Encontrá tu club" aria-label="Buscar club en esta liga" autocomplete="off"><span id="globe-count"></span></div>
- <div class="club-help"><span>ELEGÍ TUS PROTAGONISTAS</span><span>A / B</span></div><div id="globe-clubs"></div></div></div>
+ <div class="club-help"><span>ELEGÍ LOS CLUBES</span><span>A / B</span></div><div id="globe-clubs"></div></div></div>
  <section class="panel globe-pair" aria-label="Evaluación del duelo"><div class="duel-caption"><span class="live-dot"></span> TU DUELO <span class="duel-caption-line"></span><button class="linkbtn" id="globe-swap" aria-label="Intercambiar equipos del globo">⇄</button></div><div id="globe-pair-text" aria-live="polite"></div><button class="btn primary" id="globe-duel">VER DUELO <span aria-hidden="true">↗</span></button></section>`;
- $('duel').before(section);
+
  const el=id=>$('globe-'+id), canvas=el('canvas'),ctx=canvas.getContext('2d',{alpha:true});
  const regions={'América del Sur':'South America','América del Norte':'North America',Europa:'Europe','África':'Africa',Asia:'Asia','Oceanía':'Oceania'};
  const display=f=>countries[f.id]||f.name;
@@ -131,7 +130,7 @@
    const x=get(a),y=get(b),r=x&&y?calc(x,y):null,score=x?.id===y?.id?null:r?.score;
    const side=(c,v)=>c?`<div class="globe-pair-side">${crest(c,true)}<div><strong>${esc(c.name)}</strong><small>${esc(c.country)}</small></div><span>${v==null?'—':pct(v)}</span></div>`:'<div>Sin elegir</div>';
    const rows=(r?.rows||[]).filter(z=>z.valid).map(z=>`<div class="globe-metric"><span>${esc(z.name)}</span><b>${pct(z.share)} / ${pct(100-z.share)}</b></div>`).join('');
-   el('pair-text').innerHTML=`<div class="globe-pair-sides">${side(x,score)}<span class="duel-vs">VS</span>${side(y,score==null?null:100-score)}</div>
+   el('pair-text').innerHTML=`<div class="globe-pair-sides">${side(x,score)}<span class="duel-vs"><span aria-hidden="true">⚽</span>VS</span>${side(y,score==null?null:100-score)}</div>
      <p class="muted">${x?.id===y?.id?'Elegí dos clubes distintos.':score==null?'No hay datos comunes suficientes.':'Datos comparables · '+pct(r.used)}</p>
      <details><summary>Ver criterios del duelo</summary>${rows||'<p>Sin criterios comunes.</p>'}</details>`;
    updateSelection();
