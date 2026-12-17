@@ -1,0 +1,25 @@
+name: Validar fuentes históricas
+on:
+  push:
+    branches: [historical-model]
+    paths:
+      - '.github/workflows/history-audit.yml'
+      - 'scripts/history/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  historical-data:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Comprobar fuente de historia
+        run: |
+          python3 - <<'PY'
+          import urllib.request
+          u='https://en.wikipedia.org/wiki/List_of_English_football_champions'
+          r=urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'GrandezaFC/1.0 (https://github.com/tuvidrieraonline/grandeza-fc)'}),timeout=25)
+          d=r.read()
+          print('SOURCE_OK',r.status,len(d))
+          PY
