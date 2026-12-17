@@ -1,0 +1,1467 @@
+{
+  "sources": [
+    {
+      "id": "league:Inglaterra",
+      "url": "https://en.wikipedia.org/wiki/List_of_English_football_champions",
+      "field": "leagueTitles",
+      "table": 2,
+      "pool": {
+        "country": "Inglaterra"
+      },
+      "label": "Campeonatos nacionales de primera división · Inglaterra",
+      "mandatory": true
+    },
+    {
+      "id": "league:España",
+      "url": "https://en.wikipedia.org/wiki/List_of_Spanish_football_champions",
+      "field": "leagueTitles",
+      "table": 3,
+      "pool": {
+        "country": "España"
+      },
+      "label": "Campeonatos nacionales de primera división · España",
+      "mandatory": true
+    },
+    {
+      "id": "league:Italia",
+      "url": "https://en.wikipedia.org/wiki/List_of_Italian_football_champions",
+      "field": "leagueTitles",
+      "table": 7,
+      "pool": {
+        "country": "Italia"
+      },
+      "label": "Campeonatos nacionales de primera división · Italia",
+      "mandatory": true
+    },
+    {
+      "id": "league:Alemania",
+      "url": "https://en.wikipedia.org/wiki/List_of_German_football_champions",
+      "field": "leagueTitles",
+      "table": 8,
+      "pool": {
+        "country": "Alemania"
+      },
+      "label": "Campeonatos nacionales de primera división · Alemania",
+      "mandatory": true
+    },
+    {
+      "id": "league:Francia",
+      "url": "https://en.wikipedia.org/wiki/List_of_French_football_champions",
+      "field": "leagueTitles",
+      "table": 3,
+      "pool": {
+        "country": "Francia"
+      },
+      "label": "Campeonatos nacionales de primera división · Francia",
+      "mandatory": true
+    },
+    {
+      "id": "league:Portugal",
+      "url": "https://en.wikipedia.org/wiki/List_of_Portuguese_football_champions",
+      "field": "leagueTitles",
+      "table": 3,
+      "pool": {
+        "country": "Portugal"
+      },
+      "label": "Campeonatos nacionales de primera división · Portugal",
+      "mandatory": true
+    },
+    {
+      "id": "league:Argentina",
+      "url": "https://en.wikipedia.org/wiki/Argentine_Primera_Divisi%C3%B3n",
+      "field": "leagueTitles",
+      "table": 2,
+      "pool": {
+        "country": "Argentina"
+      },
+      "label": "Campeonatos nacionales de primera división · Argentina",
+      "mandatory": true
+    },
+    {
+      "id": "league:Uruguay",
+      "url": "https://en.wikipedia.org/wiki/Uruguayan_Primera_Divisi%C3%B3n",
+      "field": "leagueTitles",
+      "table": 5,
+      "pool": {
+        "country": "Uruguay"
+      },
+      "label": "Campeonatos nacionales de primera división · Uruguay",
+      "mandatory": true
+    },
+    {
+      "id": "league:Brasil",
+      "url": "https://en.wikipedia.org/wiki/Campeonato_Brasileiro_S%C3%A9rie_A",
+      "field": "leagueTitles",
+      "table": 4,
+      "pool": {
+        "country": "Brasil"
+      },
+      "label": "Campeonatos nacionales de primera división · Brasil",
+      "mandatory": true
+    },
+    {
+      "id": "league:Colombia",
+      "url": "https://en.wikipedia.org/wiki/Categor%C3%ADa_Primera_A",
+      "field": "leagueTitles",
+      "table": 6,
+      "pool": {
+        "country": "Colombia"
+      },
+      "label": "Campeonatos nacionales de primera división · Colombia",
+      "mandatory": true
+    },
+    {
+      "id": "league:Paraguay",
+      "url": "https://en.wikipedia.org/wiki/Paraguayan_Primera_Divisi%C3%B3n",
+      "field": "leagueTitles",
+      "table": 4,
+      "pool": {
+        "country": "Paraguay"
+      },
+      "label": "Campeonatos nacionales de primera división · Paraguay",
+      "mandatory": true
+    },
+    {
+      "id": "league:Chile",
+      "url": "https://en.wikipedia.org/wiki/Chilean_Primera_Divisi%C3%B3n",
+      "field": "leagueTitles",
+      "table": 5,
+      "pool": {
+        "country": "Chile"
+      },
+      "label": "Campeonatos nacionales de primera división · Chile",
+      "mandatory": true
+    },
+    {
+      "id": "league:Perú",
+      "url": "https://en.wikipedia.org/wiki/Peruvian_Primera_Divisi%C3%B3n",
+      "field": "leagueTitles",
+      "table": 9,
+      "pool": {
+        "country": "Perú"
+      },
+      "label": "Campeonatos nacionales de primera división · Perú",
+      "mandatory": true
+    },
+    {
+      "id": "league:Venezuela",
+      "url": "https://en.wikipedia.org/wiki/Venezuelan_Primera_Divisi%C3%B3n",
+      "field": "leagueTitles",
+      "table": 4,
+      "pool": {
+        "country": "Venezuela"
+      },
+      "label": "Campeonatos nacionales de primera división · Venezuela",
+      "mandatory": true
+    },
+    {
+      "id": "league:Bolivia",
+      "url": "https://en.wikipedia.org/wiki/Bolivian_Primera_Divisi%C3%B3n",
+      "field": "leagueTitles",
+      "table": 4,
+      "pool": {
+        "country": "Bolivia"
+      },
+      "label": "Campeonatos nacionales de primera división · Bolivia",
+      "mandatory": true
+    },
+    {
+      "id": "league:México",
+      "url": "https://en.wikipedia.org/wiki/Liga_MX",
+      "field": "leagueTitles",
+      "table": 3,
+      "pool": {
+        "country": "México"
+      },
+      "label": "Campeonatos nacionales de primera división · México",
+      "mandatory": true
+    },
+    {
+      "id": "league:Estados Unidos / Canadá",
+      "url": "https://en.wikipedia.org/wiki/MLS_Cup",
+      "field": "leagueTitles",
+      "table": 1,
+      "pool": {
+        "country": "Estados Unidos / Canadá"
+      },
+      "label": "Campeonatos nacionales de primera división · Estados Unidos / Canadá",
+      "mandatory": true
+    },
+    {
+      "id": "league:Egipto",
+      "url": "https://en.wikipedia.org/wiki/Egyptian_Premier_League",
+      "field": "leagueTitles",
+      "table": 6,
+      "pool": {
+        "country": "Egipto"
+      },
+      "label": "Campeonatos nacionales de primera división · Egipto",
+      "mandatory": true
+    },
+    {
+      "id": "league:Nigeria",
+      "url": "https://en.wikipedia.org/wiki/Nigeria_Premier_Football_League",
+      "field": "leagueTitles",
+      "table": 5,
+      "pool": {
+        "country": "Nigeria"
+      },
+      "label": "Campeonatos nacionales de primera división · Nigeria",
+      "mandatory": true
+    },
+    {
+      "id": "league:RD Congo",
+      "url": "https://en.wikipedia.org/wiki/Linafoot",
+      "field": "leagueTitles",
+      "table": 9,
+      "pool": {
+        "country": "RD Congo"
+      },
+      "label": "Campeonatos nacionales de primera división · RD Congo",
+      "mandatory": true
+    },
+    {
+      "id": "league:Argelia",
+      "url": "https://en.wikipedia.org/wiki/Algerian_Ligue_Professionnelle_1",
+      "field": "leagueTitles",
+      "table": 7,
+      "pool": {
+        "country": "Argelia"
+      },
+      "label": "Campeonatos nacionales de primera división · Argelia",
+      "mandatory": true
+    },
+    {
+      "id": "league:Sudáfrica",
+      "url": "https://en.wikipedia.org/wiki/South_African_Premier_Division",
+      "field": "leagueTitles",
+      "table": 8,
+      "pool": {
+        "country": "Sudáfrica"
+      },
+      "label": "Campeonatos nacionales de primera división · Sudáfrica",
+      "mandatory": true,
+      "valuecol": 1
+    },
+    {
+      "id": "league:Japón",
+      "url": "https://en.wikipedia.org/wiki/List_of_Japanese_football_champions",
+      "field": "leagueTitles",
+      "table": 7,
+      "pool": {
+        "country": "Japón"
+      },
+      "label": "Campeonatos nacionales de primera división · Japón",
+      "mandatory": true
+    },
+    {
+      "id": "league:Arabia Saudita",
+      "url": "https://en.wikipedia.org/wiki/Saudi_Pro_League",
+      "field": "leagueTitles",
+      "table": 5,
+      "pool": {
+        "country": "Arabia Saudita"
+      },
+      "label": "Campeonatos nacionales de primera división · Arabia Saudita",
+      "mandatory": true
+    },
+    {
+      "id": "league:Corea del Sur",
+      "url": "https://en.wikipedia.org/wiki/K_League_1",
+      "field": "leagueTitles",
+      "table": 4,
+      "pool": {
+        "country": "Corea del Sur"
+      },
+      "label": "Campeonatos nacionales de primera división · Corea del Sur",
+      "mandatory": true
+    },
+    {
+      "id": "league:Australia / Nueva Zelanda",
+      "url": "https://en.wikipedia.org/wiki/A-League_Men",
+      "field": "leagueTitles",
+      "table": 8,
+      "pool": {
+        "country": "Australia / Nueva Zelanda"
+      },
+      "label": "Campeonatos nacionales de primera división · Australia / Nueva Zelanda",
+      "mandatory": true
+    },
+    {
+      "id": "league:Emiratos Árabes Unidos",
+      "url": "https://en.wikipedia.org/wiki/UAE_Pro_League",
+      "field": "leagueTitles",
+      "table": 5,
+      "pool": {
+        "country": "Emiratos Árabes Unidos"
+      },
+      "label": "Campeonatos nacionales de primera división · Emiratos Árabes Unidos",
+      "mandatory": true
+    },
+    {
+      "id": "league:Nueva Zelanda",
+      "url": "https://en.wikipedia.org/wiki/New_Zealand_National_Soccer_League",
+      "field": "leagueTitles",
+      "table": 7,
+      "pool": {
+        "country": "Nueva Zelanda"
+      },
+      "label": "Campeonatos nacionales de primera división · Nueva Zelanda",
+      "mandatory": true
+    },
+    {
+      "id": "league:Ecuador",
+      "url": "https://en.wikipedia.org/wiki/Ecuadorian_Serie_A",
+      "field": "leagueTitles",
+      "table": 3,
+      "pool": {
+        "country": "Ecuador"
+      },
+      "label": "Campeonatos nacionales de primera división · Ecuador",
+      "mandatory": true
+    },
+    {
+      "id": "AUold",
+      "url": "https://en.wikipedia.org/wiki/National_Soccer_League",
+      "field": "leagueTitles",
+      "table": 3,
+      "pool": {
+        "country": "Australia / Nueva Zelanda"
+      },
+      "label": "National Soccer League 1977–2004",
+      "add": true,
+      "mandatory": true
+    },
+    {
+      "id": "NZ2026",
+      "url": "https://en.wikipedia.org/wiki/New_Zealand_National_League",
+      "field": "leagueTitles",
+      "table": 3,
+      "pool": {
+        "country": "Nueva Zelanda"
+      },
+      "label": "National League 2026",
+      "add": true,
+      "kind": "nz2026",
+      "mandatory": true
+    },
+    {
+      "id": "UEFA",
+      "url": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+      "field": "continental",
+      "table": 4,
+      "pool": {
+        "conf": "UEFA",
+        "formerAustralia": false
+      },
+      "label": "Copa de Europa / UEFA Champions League",
+      "mandatory": true,
+      "add": false
+    },
+    {
+      "id": "CONMEBOL",
+      "url": "https://en.wikipedia.org/wiki/List_of_Copa_Libertadores_finals",
+      "field": "continental",
+      "table": 3,
+      "pool": {
+        "conf": "CONMEBOL",
+        "formerAustralia": false
+      },
+      "label": "Copa Libertadores",
+      "mandatory": true,
+      "add": false
+    },
+    {
+      "id": "CONCACAF",
+      "url": "https://en.wikipedia.org/wiki/CONCACAF_Champions_Cup",
+      "field": "continental",
+      "table": 4,
+      "pool": {
+        "conf": "CONCACAF",
+        "formerAustralia": false
+      },
+      "label": "Champions Cup de Concacaf",
+      "mandatory": true,
+      "add": false
+    },
+    {
+      "id": "CAF",
+      "url": "https://en.wikipedia.org/wiki/List_of_African_Cup_of_Champions_Clubs_and_CAF_Champions_League_finals",
+      "field": "continental",
+      "table": 3,
+      "pool": {
+        "conf": "CAF",
+        "formerAustralia": false
+      },
+      "label": "Copa Africana de Campeones / CAF Champions League",
+      "mandatory": true,
+      "add": false
+    },
+    {
+      "id": "AFC",
+      "url": "https://en.wikipedia.org/wiki/List_of_Asian_Club_Championship_and_AFC_Champions_League_Elite_finals",
+      "field": "continental",
+      "table": 3,
+      "pool": {
+        "conf": "AFC",
+        "formerAustralia": false
+      },
+      "label": "Campeonato Asiático de Clubes / AFC Champions League",
+      "mandatory": true,
+      "add": false
+    },
+    {
+      "id": "OFC",
+      "url": "https://en.wikipedia.org/wiki/OFC_Champions_League",
+      "field": "continental",
+      "table": 4,
+      "pool": {
+        "conf": "OFC",
+        "formerAustralia": true
+      },
+      "label": "Oceania Club Championship / OFC Champions League",
+      "mandatory": true,
+      "add": true
+    },
+    {
+      "id": "WORLD",
+      "url": "https://en.wikipedia.org/wiki/List_of_world_champion_football_clubs",
+      "field": "world",
+      "table": 6,
+      "pool": {},
+      "label": "Campeonatos mundiales de clubes reconocidos",
+      "valuecol": 2,
+      "kind": "world",
+      "mandatory": true
+    },
+    {
+      "id": "cup:Inglaterra",
+      "url": "https://en.wikipedia.org/wiki/FA_Cup",
+      "field": "nationalCups",
+      "table": 3,
+      "pool": {
+        "country": "Inglaterra"
+      },
+      "label": "FA Cup"
+    },
+    {
+      "id": "cup:España",
+      "url": "https://en.wikipedia.org/wiki/Copa_del_Rey",
+      "field": "nationalCups",
+      "table": 1,
+      "pool": {
+        "country": "España"
+      },
+      "label": "Copa del Rey"
+    },
+    {
+      "id": "cup:Italia",
+      "url": "https://en.wikipedia.org/wiki/Coppa_Italia",
+      "field": "nationalCups",
+      "table": 4,
+      "pool": {
+        "country": "Italia"
+      },
+      "label": "Coppa Italia"
+    },
+    {
+      "id": "cup:Alemania",
+      "url": "https://en.wikipedia.org/wiki/DFB-Pokal",
+      "field": "nationalCups",
+      "table": 3,
+      "pool": {
+        "country": "Alemania"
+      },
+      "label": "DFB-Pokal"
+    },
+    {
+      "id": "cup:Francia",
+      "url": "https://en.wikipedia.org/wiki/Coupe_de_France",
+      "field": "nationalCups",
+      "table": 4,
+      "pool": {
+        "country": "Francia"
+      },
+      "label": "Coupe de France"
+    },
+    {
+      "id": "cup:Portugal",
+      "url": "https://en.wikipedia.org/wiki/Ta%C3%A7a_de_Portugal",
+      "field": "nationalCups",
+      "table": 5,
+      "pool": {
+        "country": "Portugal"
+      },
+      "label": "Taça de Portugal"
+    },
+    {
+      "id": "cup:Argentina",
+      "url": "https://en.wikipedia.org/wiki/List_of_Argentine_football_national_cups",
+      "field": "nationalCups",
+      "table": 1,
+      "pool": {
+        "country": "Argentina"
+      },
+      "label": "List of Argentine football national cups"
+    },
+    {
+      "id": "cup:Uruguay",
+      "url": "https://en.wikipedia.org/wiki/Copa_AUF_Uruguay",
+      "field": "nationalCups",
+      "table": 2,
+      "pool": {
+        "country": "Uruguay"
+      },
+      "label": "Copa AUF Uruguay"
+    },
+    {
+      "id": "cup:Brasil",
+      "url": "https://en.wikipedia.org/wiki/Copa_do_Brasil",
+      "field": "nationalCups",
+      "table": 5,
+      "pool": {
+        "country": "Brasil"
+      },
+      "label": "Copa do Brasil"
+    },
+    {
+      "id": "cup:Colombia",
+      "url": "https://en.wikipedia.org/wiki/Copa_Colombia",
+      "field": "nationalCups",
+      "table": 3,
+      "pool": {
+        "country": "Colombia"
+      },
+      "label": "Copa Colombia"
+    },
+    {
+      "id": "cup:Paraguay",
+      "url": "https://en.wikipedia.org/wiki/Copa_Paraguay",
+      "field": "nationalCups",
+      "table": 2,
+      "pool": {
+        "country": "Paraguay"
+      },
+      "label": "Copa Paraguay"
+    },
+    {
+      "id": "cup:Chile",
+      "url": "https://en.wikipedia.org/wiki/Copa_Chile",
+      "field": "nationalCups",
+      "table": 3,
+      "pool": {
+        "country": "Chile"
+      },
+      "label": "Copa Chile"
+    },
+    {
+      "id": "cup:Perú",
+      "url": "https://en.wikipedia.org/wiki/Copa_Bicentenario",
+      "field": "nationalCups",
+      "table": 2,
+      "pool": {
+        "country": "Perú"
+      },
+      "label": "Copa Bicentenario"
+    },
+    {
+      "id": "cup:Venezuela",
+      "url": "https://en.wikipedia.org/wiki/Copa_Venezuela",
+      "field": "nationalCups",
+      "table": 2,
+      "pool": {
+        "country": "Venezuela"
+      },
+      "label": "Copa Venezuela"
+    },
+    {
+      "id": "cup:Bolivia",
+      "url": "https://en.wikipedia.org/wiki/Copa_Bolivia",
+      "field": "nationalCups",
+      "table": 2,
+      "pool": {
+        "country": "Bolivia"
+      },
+      "label": "Copa Bolivia"
+    },
+    {
+      "id": "cup:México",
+      "url": "https://en.wikipedia.org/wiki/Copa_MX",
+      "field": "nationalCups",
+      "table": 3,
+      "pool": {
+        "country": "México"
+      },
+      "label": "Copa MX"
+    },
+    {
+      "id": "cup:Estados Unidos / Canadá",
+      "url": "https://en.wikipedia.org/wiki/U.S._Open_Cup",
+      "field": "nationalCups",
+      "table": 3,
+      "pool": {
+        "country": "Estados Unidos / Canadá"
+      },
+      "label": "U.S. Open Cup"
+    },
+    {
+      "id": "cup:Egipto",
+      "url": "https://en.wikipedia.org/wiki/Egypt_Cup",
+      "field": "nationalCups",
+      "table": 2,
+      "pool": {
+        "country": "Egipto"
+      },
+      "label": "Egypt Cup"
+    },
+    {
+      "id": "cup:Nigeria",
+      "url": "https://en.wikipedia.org/wiki/Nigeria_Federation_Cup",
+      "field": "nationalCups",
+      "table": 2,
+      "pool": {
+        "country": "Nigeria"
+      },
+      "label": "Nigeria Federation Cup"
+    },
+    {
+      "id": "cup:Argelia",
+      "url": "https://en.wikipedia.org/wiki/Algerian_Cup",
+      "field": "nationalCups",
+      "table": 6,
+      "pool": {
+        "country": "Argelia"
+      },
+      "label": "Algerian Cup"
+    },
+    {
+      "id": "cup:Sudáfrica",
+      "url": "https://en.wikipedia.org/wiki/Nedbank_Cup",
+      "field": "nationalCups",
+      "table": 3,
+      "pool": {
+        "country": "Sudáfrica"
+      },
+      "label": "Nedbank Cup"
+    },
+    {
+      "id": "cup:Japón",
+      "url": "https://en.wikipedia.org/wiki/Emperor's_Cup",
+      "field": "nationalCups",
+      "table": 3,
+      "pool": {
+        "country": "Japón"
+      },
+      "label": "Emperor's Cup"
+    },
+    {
+      "id": "cup:Arabia Saudita",
+      "url": "https://en.wikipedia.org/wiki/King_Cup",
+      "field": "nationalCups",
+      "table": 2,
+      "pool": {
+        "country": "Arabia Saudita"
+      },
+      "label": "King Cup"
+    },
+    {
+      "id": "cup:Corea del Sur",
+      "url": "https://en.wikipedia.org/wiki/Korean_Cup",
+      "field": "nationalCups",
+      "table": 3,
+      "pool": {
+        "country": "Corea del Sur"
+      },
+      "label": "Korean Cup"
+    },
+    {
+      "id": "cup:Australia / Nueva Zelanda",
+      "url": "https://en.wikipedia.org/wiki/Australia_Cup",
+      "field": "nationalCups",
+      "table": 3,
+      "pool": {
+        "country": "Australia / Nueva Zelanda"
+      },
+      "label": "Australia Cup"
+    },
+    {
+      "id": "cup:Emiratos Árabes Unidos",
+      "url": "https://en.wikipedia.org/wiki/UAE_President's_Cup",
+      "field": "nationalCups",
+      "table": 2,
+      "pool": {
+        "country": "Emiratos Árabes Unidos"
+      },
+      "label": "UAE President's Cup"
+    },
+    {
+      "id": "cup:Nueva Zelanda",
+      "url": "https://en.wikipedia.org/wiki/Chatham_Cup",
+      "field": "nationalCups",
+      "table": 1,
+      "pool": {
+        "country": "Nueva Zelanda"
+      },
+      "label": "Chatham Cup"
+    },
+    {
+      "id": "cup:Ecuador",
+      "url": "https://en.wikipedia.org/wiki/Copa_Ecuador",
+      "field": "nationalCups",
+      "table": 2,
+      "pool": {
+        "country": "Ecuador"
+      },
+      "label": "Copa Ecuador"
+    },
+    {
+      "id": "CANCUP",
+      "url": "https://en.wikipedia.org/wiki/Canadian_Championship",
+      "field": "nationalCups",
+      "table": 5,
+      "pool": {
+        "country": "Estados Unidos / Canadá"
+      },
+      "label": "Canadian Championship",
+      "add": true
+    },
+    {
+      "id": "PTold",
+      "url": "https://en.wikipedia.org/wiki/Ta%C3%A7a_de_Portugal",
+      "field": "nationalCups",
+      "table": 3,
+      "pool": {
+        "country": "Portugal"
+      },
+      "label": "Campeonato de Portugal 1922–1938",
+      "add": true
+    },
+    {
+      "id": "super:Inglaterra",
+      "url": "https://en.wikipedia.org/wiki/FA_Community_Shield",
+      "field": "nationalCups",
+      "table": 2,
+      "pool": {
+        "country": "Inglaterra"
+      },
+      "label": "FA Community Shield",
+      "add": true,
+      "valuecol": 1
+    },
+    {
+      "id": "super:España",
+      "url": "https://en.wikipedia.org/wiki/Supercopa_de_Espa%C3%B1a",
+      "field": "nationalCups",
+      "table": 5,
+      "pool": {
+        "country": "España"
+      },
+      "label": "Supercopa de España",
+      "add": true
+    },
+    {
+      "id": "super:Italia",
+      "url": "https://en.wikipedia.org/wiki/Supercoppa_Italiana",
+      "field": "nationalCups",
+      "table": 4,
+      "pool": {
+        "country": "Italia"
+      },
+      "label": "Supercoppa Italiana",
+      "add": true
+    },
+    {
+      "id": "super:Alemania",
+      "url": "https://en.wikipedia.org/wiki/DFL-Supercup",
+      "field": "nationalCups",
+      "table": 2,
+      "pool": {
+        "country": "Alemania"
+      },
+      "label": "DFL-Supercup",
+      "add": true
+    },
+    {
+      "id": "super:Francia",
+      "url": "https://en.wikipedia.org/wiki/Troph%C3%A9e_des_Champions",
+      "field": "nationalCups",
+      "table": 2,
+      "pool": {
+        "country": "Francia"
+      },
+      "label": "Trophée des Champions",
+      "add": true
+    },
+    {
+      "id": "super:Portugal",
+      "url": "https://en.wikipedia.org/wiki/Superta%C3%A7a_C%C3%A2ndido_de_Oliveira",
+      "field": "nationalCups",
+      "table": 5,
+      "pool": {
+        "country": "Portugal"
+      },
+      "label": "Supertaça Cândido de Oliveira",
+      "add": true
+    },
+    {
+      "id": "super:Uruguay",
+      "url": "https://en.wikipedia.org/wiki/Supercopa_Uruguaya",
+      "field": "nationalCups",
+      "table": 2,
+      "pool": {
+        "country": "Uruguay"
+      },
+      "label": "Supercopa Uruguaya",
+      "add": true
+    },
+    {
+      "id": "super:Brasil",
+      "url": "https://en.wikipedia.org/wiki/Supercopa_do_Brasil",
+      "field": "nationalCups",
+      "table": 2,
+      "pool": {
+        "country": "Brasil"
+      },
+      "label": "Supercopa do Brasil",
+      "add": true
+    },
+    {
+      "id": "super:Colombia",
+      "url": "https://en.wikipedia.org/wiki/Superliga_Colombiana",
+      "field": "nationalCups",
+      "table": 2,
+      "pool": {
+        "country": "Colombia"
+      },
+      "label": "Superliga Colombiana",
+      "add": true
+    },
+    {
+      "id": "super:Paraguay",
+      "url": "https://en.wikipedia.org/wiki/Supercopa_Paraguay",
+      "field": "nationalCups",
+      "table": 2,
+      "pool": {
+        "country": "Paraguay"
+      },
+      "label": "Supercopa Paraguay",
+      "add": true
+    },
+    {
+      "id": "super:Chile",
+      "url": "https://en.wikipedia.org/wiki/Supercopa_de_Chile",
+      "field": "nationalCups",
+      "table": 4,
+      "pool": {
+        "country": "Chile"
+      },
+      "label": "Supercopa de Chile",
+      "add": true
+    },
+    {
+      "id": "super:Perú",
+      "url": "https://en.wikipedia.org/wiki/Supercopa_Peruana",
+      "field": "nationalCups",
+      "table": 2,
+      "pool": {
+        "country": "Perú"
+      },
+      "label": "Supercopa Peruana",
+      "add": true
+    },
+    {
+      "id": "super:México",
+      "url": "https://en.wikipedia.org/wiki/Campe%C3%B3n_de_Campeones",
+      "field": "nationalCups",
+      "table": 3,
+      "pool": {
+        "country": "México"
+      },
+      "label": "Campeón de Campeones",
+      "add": true
+    },
+    {
+      "id": "super:Egipto",
+      "url": "https://en.wikipedia.org/wiki/Egyptian_Super_Cup",
+      "field": "nationalCups",
+      "table": 3,
+      "pool": {
+        "country": "Egipto"
+      },
+      "label": "Egyptian Super Cup",
+      "add": true
+    },
+    {
+      "id": "super:Japón",
+      "url": "https://en.wikipedia.org/wiki/Japanese_Super_Cup",
+      "field": "nationalCups",
+      "table": 3,
+      "pool": {
+        "country": "Japón"
+      },
+      "label": "Japanese Super Cup",
+      "add": true
+    },
+    {
+      "id": "super:Arabia Saudita",
+      "url": "https://en.wikipedia.org/wiki/Saudi_Super_Cup",
+      "field": "nationalCups",
+      "table": 2,
+      "pool": {
+        "country": "Arabia Saudita"
+      },
+      "label": "Saudi Super Cup",
+      "add": true
+    },
+    {
+      "id": "super:Corea del Sur",
+      "url": "https://en.wikipedia.org/wiki/Korean_Super_Cup",
+      "field": "nationalCups",
+      "table": 13,
+      "pool": {
+        "country": "Corea del Sur"
+      },
+      "label": "Korean Super Cup",
+      "add": true
+    },
+    {
+      "id": "super:Emiratos Árabes Unidos",
+      "url": "https://en.wikipedia.org/wiki/UAE_Super_Cup",
+      "field": "nationalCups",
+      "table": 2,
+      "pool": {
+        "country": "Emiratos Árabes Unidos"
+      },
+      "label": "UAE Super Cup",
+      "add": true
+    },
+    {
+      "id": "super:Ecuador",
+      "url": "https://en.wikipedia.org/wiki/Supercopa_Ecuador",
+      "field": "nationalCups",
+      "table": 2,
+      "pool": {
+        "country": "Ecuador"
+      },
+      "label": "Supercopa Ecuador",
+      "add": true
+    },
+    {
+      "id": "lc:Inglaterra",
+      "url": "https://en.wikipedia.org/wiki/EFL_Cup",
+      "field": "nationalCups",
+      "table": 2,
+      "pool": {
+        "country": "Inglaterra"
+      },
+      "label": "EFL Cup",
+      "add": true
+    },
+    {
+      "id": "lc:Alemania",
+      "url": "https://en.wikipedia.org/wiki/DFL-Ligapokal",
+      "field": "nationalCups",
+      "table": 2,
+      "pool": {
+        "country": "Alemania"
+      },
+      "label": "DFL-Ligapokal",
+      "add": true
+    },
+    {
+      "id": "lc:Francia",
+      "url": "https://en.wikipedia.org/wiki/Coupe_de_la_Ligue",
+      "field": "nationalCups",
+      "table": 1,
+      "pool": {
+        "country": "Francia"
+      },
+      "label": "Coupe de la Ligue",
+      "add": true
+    },
+    {
+      "id": "lc:Portugal",
+      "url": "https://en.wikipedia.org/wiki/Ta%C3%A7a_da_Liga",
+      "field": "nationalCups",
+      "table": 2,
+      "pool": {
+        "country": "Portugal"
+      },
+      "label": "Taça da Liga",
+      "add": true
+    },
+    {
+      "id": "lc:Sudáfrica",
+      "url": "https://en.wikipedia.org/wiki/Telkom_Knockout",
+      "field": "nationalCups",
+      "table": 2,
+      "pool": {
+        "country": "Sudáfrica"
+      },
+      "label": "Telkom Knockout",
+      "add": true
+    },
+    {
+      "id": "lc:Japón",
+      "url": "https://en.wikipedia.org/wiki/J.League_Cup",
+      "field": "nationalCups",
+      "table": 3,
+      "pool": {
+        "country": "Japón"
+      },
+      "label": "J.League Cup",
+      "add": true
+    },
+    {
+      "id": "lc:Corea del Sur",
+      "url": "https://en.wikipedia.org/wiki/Korean_League_Cup",
+      "field": "nationalCups",
+      "table": 3,
+      "pool": {
+        "country": "Corea del Sur"
+      },
+      "label": "Korean League Cup",
+      "add": true
+    },
+    {
+      "id": "lc:Emiratos Árabes Unidos",
+      "url": "https://en.wikipedia.org/wiki/UAE_League_Cup",
+      "field": "nationalCups",
+      "table": 2,
+      "pool": {
+        "country": "Emiratos Árabes Unidos"
+      },
+      "label": "UAE League Cup",
+      "add": true
+    },
+    {
+      "id": "lc:Arabia Saudita",
+      "url": "https://en.wikipedia.org/wiki/Saudi_Crown_Prince_Cup",
+      "field": "nationalCups",
+      "table": 2,
+      "pool": {
+        "country": "Arabia Saudita"
+      },
+      "label": "Saudi Crown Prince Cup",
+      "add": true
+    },
+    {
+      "id": "Top8",
+      "url": "https://en.wikipedia.org/wiki/MTN_8",
+      "field": "nationalCups",
+      "table": 2,
+      "pool": {
+        "country": "Sudáfrica"
+      },
+      "label": "Top Eight / MTN8",
+      "add": true
+    },
+    {
+      "id": "SaudiFed",
+      "url": "https://en.wikipedia.org/wiki/Prince_Faisal_bin_Fahd_Cup",
+      "field": "nationalCups",
+      "table": 5,
+      "pool": {
+        "country": "Arabia Saudita"
+      },
+      "label": "Saudi Federation Cup · primer equipo",
+      "add": true
+    },
+    {
+      "id": "NSLCup",
+      "url": "https://en.wikipedia.org/wiki/NSL_Cup",
+      "field": "nationalCups",
+      "table": 2,
+      "pool": {
+        "country": "Australia / Nueva Zelanda"
+      },
+      "label": "NSL Cup",
+      "add": true
+    },
+    {
+      "id": "ESLeague",
+      "url": "https://en.wikipedia.org/wiki/Copa_de_la_Liga",
+      "field": "nationalCups",
+      "table": 1,
+      "pool": {
+        "country": "España"
+      },
+      "label": "Copa de la Liga de España",
+      "add": true,
+      "kind": "yearly",
+      "yearcol": 0,
+      "clubcol": 1
+    },
+    {
+      "id": "other:EuropaLeague",
+      "url": "https://en.wikipedia.org/wiki/UEFA_Europa_League",
+      "field": "other",
+      "table": 5,
+      "pool": {
+        "conf": "UEFA"
+      },
+      "label": "Copa de la UEFA / UEFA Europa League",
+      "add": true
+    },
+    {
+      "id": "other:WinnersCup",
+      "url": "https://en.wikipedia.org/wiki/UEFA_Cup_Winners'_Cup",
+      "field": "other",
+      "table": 6,
+      "pool": {
+        "conf": "UEFA"
+      },
+      "label": "Recopa de Europa",
+      "add": true
+    },
+    {
+      "id": "other:Conference",
+      "url": "https://en.wikipedia.org/wiki/UEFA_Conference_League",
+      "field": "other",
+      "table": 4,
+      "pool": {
+        "conf": "UEFA"
+      },
+      "label": "UEFA Conference League",
+      "add": true
+    },
+    {
+      "id": "other:EuroSuper",
+      "url": "https://en.wikipedia.org/wiki/UEFA_Super_Cup",
+      "field": "other",
+      "table": 3,
+      "pool": {
+        "conf": "UEFA"
+      },
+      "label": "Supercopa de Europa",
+      "add": true
+    },
+    {
+      "id": "other:Intertoto",
+      "url": "https://en.wikipedia.org/wiki/UEFA_Intertoto_Cup",
+      "field": "other",
+      "table": 6,
+      "pool": {
+        "conf": "UEFA"
+      },
+      "label": "UEFA Intertoto Cup",
+      "add": true
+    },
+    {
+      "id": "other:Fairs",
+      "url": "https://en.wikipedia.org/wiki/Inter-Cities_Fairs_Cup",
+      "field": "other",
+      "table": 3,
+      "pool": {
+        "conf": "UEFA"
+      },
+      "label": "Inter-Cities Fairs Cup",
+      "add": true
+    },
+    {
+      "id": "other:Sudamericana",
+      "url": "https://en.wikipedia.org/wiki/Copa_Sudamericana",
+      "field": "other",
+      "table": 3,
+      "pool": {
+        "conf": "CONMEBOL"
+      },
+      "label": "Copa Sudamericana",
+      "add": true
+    },
+    {
+      "id": "other:Recopa",
+      "url": "https://en.wikipedia.org/wiki/Recopa_Sudamericana",
+      "field": "other",
+      "table": 4,
+      "pool": {
+        "conf": "CONMEBOL"
+      },
+      "label": "Recopa Sudamericana",
+      "add": true
+    },
+    {
+      "id": "other:SuperLib",
+      "url": "https://en.wikipedia.org/wiki/Supercopa_Libertadores",
+      "field": "other",
+      "table": 2,
+      "pool": {
+        "conf": "CONMEBOL"
+      },
+      "label": "Supercopa Libertadores",
+      "add": true
+    },
+    {
+      "id": "other:CopaConmebol",
+      "url": "https://en.wikipedia.org/wiki/Copa_CONMEBOL",
+      "field": "other",
+      "table": 2,
+      "pool": {
+        "conf": "CONMEBOL"
+      },
+      "label": "Copa CONMEBOL",
+      "add": true
+    },
+    {
+      "id": "other:Mercosur",
+      "url": "https://en.wikipedia.org/wiki/Copa_Mercosur",
+      "field": "other",
+      "table": 2,
+      "pool": {
+        "conf": "CONMEBOL"
+      },
+      "label": "Copa Mercosur",
+      "add": true
+    },
+    {
+      "id": "other:Merconorte",
+      "url": "https://en.wikipedia.org/wiki/Copa_Merconorte",
+      "field": "other",
+      "table": 3,
+      "pool": {
+        "conf": "CONMEBOL"
+      },
+      "label": "Copa Merconorte",
+      "add": true
+    },
+    {
+      "id": "other:Aldao",
+      "url": "https://en.wikipedia.org/wiki/Copa_Aldao",
+      "field": "other",
+      "table": 2,
+      "pool": {
+        "conf": "CONMEBOL"
+      },
+      "label": "Copa Aldao",
+      "add": true
+    },
+    {
+      "id": "other:CAFConfed",
+      "url": "https://en.wikipedia.org/wiki/CAF_Confederation_Cup",
+      "field": "other",
+      "table": 7,
+      "pool": {
+        "conf": "CAF"
+      },
+      "label": "Copa Confederación CAF",
+      "add": true
+    },
+    {
+      "id": "other:CAFCup",
+      "url": "https://en.wikipedia.org/wiki/CAF_Cup",
+      "field": "other",
+      "table": 1,
+      "pool": {
+        "conf": "CAF"
+      },
+      "label": "Copa CAF",
+      "add": true
+    },
+    {
+      "id": "other:CAFWinners",
+      "url": "https://en.wikipedia.org/wiki/African_Cup_Winners'_Cup",
+      "field": "other",
+      "table": 1,
+      "pool": {
+        "conf": "CAF"
+      },
+      "label": "Recopa Africana",
+      "add": true
+    },
+    {
+      "id": "other:CAFSuper",
+      "url": "https://en.wikipedia.org/wiki/CAF_Super_Cup",
+      "field": "other",
+      "table": 2,
+      "pool": {
+        "conf": "CAF"
+      },
+      "label": "Supercopa CAF",
+      "add": true
+    },
+    {
+      "id": "other:AFCCup",
+      "url": "https://en.wikipedia.org/wiki/AFC_Champions_League_Two",
+      "field": "other",
+      "table": 5,
+      "pool": {
+        "conf": "AFC"
+      },
+      "label": "Copa AFC / AFC Champions League Two",
+      "add": true
+    },
+    {
+      "id": "other:AsianWinners",
+      "url": "https://en.wikipedia.org/wiki/Asian_Cup_Winners'_Cup",
+      "field": "other",
+      "table": 2,
+      "pool": {
+        "conf": "AFC"
+      },
+      "label": "Recopa de Asia",
+      "add": true
+    },
+    {
+      "id": "other:AsianSuper",
+      "url": "https://en.wikipedia.org/wiki/Asian_Super_Cup",
+      "field": "other",
+      "table": 4,
+      "pool": {
+        "conf": "AFC"
+      },
+      "label": "Supercopa de Asia",
+      "add": true
+    },
+    {
+      "id": "other:ConcacafLeague",
+      "url": "https://en.wikipedia.org/wiki/CONCACAF_League",
+      "field": "other",
+      "table": 2,
+      "pool": {
+        "conf": "CONCACAF"
+      },
+      "label": "Liga Concacaf",
+      "add": true
+    },
+    {
+      "id": "Interamericana",
+      "url": "https://en.wikipedia.org/wiki/Copa_Interamericana",
+      "field": "other",
+      "table": 4,
+      "pool": {
+        "confs": [
+          "CONMEBOL",
+          "CONCACAF"
+        ]
+      },
+      "label": "Copa Interamericana",
+      "add": true
+    },
+    {
+      "id": "InterSuper",
+      "url": "https://en.wikipedia.org/wiki/Intercontinental_Champions'_Supercup",
+      "field": "other",
+      "table": 2,
+      "pool": {
+        "confs": [
+          "CONMEBOL",
+          "UEFA"
+        ]
+      },
+      "label": "Supercopa de Campeones Intercontinentales",
+      "add": true,
+      "kind": "yearly",
+      "yearcol": 1,
+      "clubcol": 2
+    }
+  ],
+  "aliases": {
+    "Peñarol": [
+      "CURCC / Peñarol"
+    ],
+    "FC Porto": [
+      "Porto"
+    ],
+    "Liga de Quito": [
+      "LDU Quito"
+    ],
+    "Atlético de Madrid": [
+      "Atlético Madrid"
+    ],
+    "Celta de Vigo": [
+      "Celta"
+    ],
+    "Torino FC": [
+      "Torino"
+    ],
+    "Internazionale": [
+      "Inter Milan"
+    ],
+    "Montevideo Wanderers": [
+      "Wanderers"
+    ],
+    "Maritimo": [
+      "Marítimo"
+    ],
+    "Vitória Guimarães": [
+      "Vitória de Guimarães"
+    ],
+    "Ulsan Hyundai Horang-i": [
+      "Ulsan Hyundai"
+    ],
+    "JEF United Chiba": [
+      "JEF United Ichihara Chiba"
+    ],
+    "Al Ittihad Alexandria": [
+      "Al-Ittihad Alexandria"
+    ],
+    "Etoile du Congo Buta": [
+      "Étoile du Congo"
+    ],
+    "UCV": [
+      "Universidad Central"
+    ],
+    "Miramar": [
+      "Miramar Rangers"
+    ],
+    "NY Red Bulls": [
+      "New York Red Bulls"
+    ],
+    "Chivas Guadalajara": [
+      "Guadalajara"
+    ],
+    "Estudiantes de La Plata": [
+      "Estudiantes"
+    ],
+    "Pumas UNAM": [
+      "UNAM"
+    ],
+    "CS Maritimo": [
+      "Marítimo"
+    ],
+    "VSC Vitória Guimarães": [
+      "Vitória de Guimarães"
+    ],
+    "Al-Ittihad Al-Sakndary": [
+      "Al-Ittihad Alexandria"
+    ]
+  },
+  "manualClubPages": {
+    "Inglaterra:AFC Bournemouth": "https://en.wikipedia.org/wiki/AFC_Bournemouth",
+    "Inglaterra:Brentford": "https://en.wikipedia.org/wiki/Brentford_F.C.",
+    "Inglaterra:Brighton & Hove Albion": "https://en.wikipedia.org/wiki/Brighton_%26_Hove_Albion_F.C.",
+    "Inglaterra:Coventry City": "https://en.wikipedia.org/wiki/Coventry_City_F.C.",
+    "Inglaterra:Fulham": "https://en.wikipedia.org/wiki/Fulham_F.C.",
+    "Inglaterra:Hull City": "https://en.wikipedia.org/wiki/Hull_City_A.F.C.",
+    "Italia:AS Roma": "https://en.wikipedia.org/wiki/AS_Roma",
+    "Alemania:SC Paderborn 07": "https://en.wikipedia.org/wiki/SC_Paderborn_07",
+    "Francia:AJ Auxerre": "https://en.wikipedia.org/wiki/AJ_Auxerre",
+    "Francia:OGC Nice": "https://en.wikipedia.org/wiki/OGC_Nice",
+    "Francia:Stade Rennais FC": "https://en.wikipedia.org/wiki/Stade_Rennais_F.C.",
+    "Portugal:Académico de Viseu": "https://en.wikipedia.org/wiki/Académico_de_Viseu_F.C.",
+    "Portugal:Casa Pia AC": "https://en.wikipedia.org/wiki/Casa_Pia_A.C.",
+    "Portugal:CD Nacional Madeira": "https://en.wikipedia.org/wiki/C.D._Nacional",
+    "Portugal:CD Santa Clara": "https://en.wikipedia.org/wiki/C.D._Santa_Clara",
+    "Portugal:CF Estrela Amadora": "https://en.wikipedia.org/wiki/C.F._Estrela_da_Amadora_(2020)",
+    "Portugal:FC Alverca": "https://en.wikipedia.org/wiki/F.C._Alverca",
+    "Portugal:FC Arouca": "https://en.wikipedia.org/wiki/F.C._Arouca",
+    "Portugal:FC Famalicão": "https://en.wikipedia.org/wiki/F.C._Famalicão",
+    "Portugal:GD Estoril-Praia": "https://en.wikipedia.org/wiki/G.D._Estoril_Praia",
+    "Portugal:Gil Vicente FC": "https://en.wikipedia.org/wiki/Gil_Vicente_F.C.",
+    "Portugal:Moreirense FC": "https://en.wikipedia.org/wiki/Moreirense_F.C.",
+    "Portugal:Rio Ave FC": "https://en.wikipedia.org/wiki/Rio_Ave_F.C.",
+    "Argentina:Estudiantes de La Plata": "https://en.wikipedia.org/wiki/Estudiantes_de_La_Plata",
+    "Argentina:Estudiantes Río Cuarto": "https://en.wikipedia.org/wiki/Estudiantes_de_Río_Cuarto",
+    "Argentina:Gimnasia y Esgrima de Mendoza": "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Mendoza",
+    "Argentina:Gimnasia y Esgrima La Plata": "https://en.wikipedia.org/wiki/Club_de_Gimnasia_y_Esgrima_La_Plata",
+    "Colombia:Fortaleza CEIF": "https://en.wikipedia.org/wiki/Fortaleza_C.E.I.F.",
+    "Colombia:Jaguares de Córdoba": "https://en.wikipedia.org/wiki/Jaguares_de_Córdoba",
+    "Paraguay:CS San Lorenzo": "https://en.wikipedia.org/wiki/Club_Sportivo_San_Lorenzo",
+    "Paraguay:Deportivo Recoleta": "https://en.wikipedia.org/wiki/Deportivo_Recoleta",
+    "Bolivia:Mineros Potosi": "https://en.wikipedia.org/wiki/C.D._Mineros_Potosí",
+    "Nigeria:Shooting Stars FC": "https://en.wikipedia.org/wiki/Shooting_Stars_S.C.",
+    "Argentina:Godoy Cruz": "https://en.wikipedia.org/wiki/Godoy_Cruz_Antonio_Tomba",
+    "Ecuador:Liga de Quito": "https://en.wikipedia.org/wiki/L.D.U._Quito",
+    "Ecuador:Atlético FC": "https://es.wikipedia.org/wiki/Atlético_Fútbol_Club_(Guayaquil)"
+  }
+}

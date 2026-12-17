@@ -1,0 +1,6258 @@
+[
+  {
+    "id": "España:Athletic Bilbao",
+    "name": "Athletic Bilbao",
+    "country": "España",
+    "conf": "UEFA",
+    "aliases": [
+      "Athletic Club"
+    ],
+    "prior": {},
+    "identity": "93"
+  },
+  {
+    "id": "España:Atlético de Madrid",
+    "name": "Atlético de Madrid",
+    "country": "España",
+    "conf": "UEFA",
+    "aliases": [
+      "Atlético Madrid"
+    ],
+    "prior": {},
+    "identity": "1068"
+  },
+  {
+    "id": "España:CA Osasuna",
+    "name": "CA Osasuna",
+    "country": "España",
+    "conf": "UEFA",
+    "aliases": [
+      "Osasuna"
+    ],
+    "prior": {},
+    "identity": "97"
+  },
+  {
+    "id": "España:Celta de Vigo",
+    "name": "Celta de Vigo",
+    "country": "España",
+    "conf": "UEFA",
+    "aliases": [
+      "Celta Vigo"
+    ],
+    "prior": {},
+    "identity": "85"
+  },
+  {
+    "id": "España:Deportivo Alavés",
+    "name": "Deportivo Alavés",
+    "country": "España",
+    "conf": "UEFA",
+    "aliases": [
+      "Alavés"
+    ],
+    "prior": {},
+    "identity": "96"
+  },
+  {
+    "id": "España:Deportivo de La Coruña",
+    "name": "Deportivo de La Coruña",
+    "country": "España",
+    "conf": "UEFA",
+    "aliases": [
+      "Deportivo"
+    ],
+    "prior": {},
+    "identity": "90"
+  },
+  {
+    "id": "España:Elche CF",
+    "name": "Elche CF",
+    "country": "España",
+    "conf": "UEFA",
+    "aliases": [
+      "Elche"
+    ],
+    "prior": {},
+    "identity": "3751"
+  },
+  {
+    "id": "España:FC Barcelona",
+    "name": "FC Barcelona",
+    "country": "España",
+    "conf": "UEFA",
+    "aliases": [
+      "Barcelona"
+    ],
+    "prior": {
+      "continental": 5,
+      "world": 3,
+      "other": 9
+    },
+    "identity": "83"
+  },
+  {
+    "id": "España:Getafe",
+    "name": "Getafe",
+    "country": "España",
+    "conf": "UEFA",
+    "aliases": [
+      "Getafe"
+    ],
+    "prior": {},
+    "identity": "2922"
+  },
+  {
+    "id": "España:Levante UD",
+    "name": "Levante UD",
+    "country": "España",
+    "conf": "UEFA",
+    "aliases": [
+      "Levante"
+    ],
+    "prior": {},
+    "identity": "1538"
+  },
+  {
+    "id": "España:Málaga CF",
+    "name": "Málaga CF",
+    "country": "España",
+    "conf": "UEFA",
+    "aliases": [
+      "Málaga"
+    ],
+    "prior": {},
+    "identity": "99"
+  },
+  {
+    "id": "España:Racing Santander",
+    "name": "Racing Santander",
+    "country": "España",
+    "conf": "UEFA",
+    "aliases": [
+      "Racing Santander"
+    ],
+    "prior": {},
+    "identity": "87"
+  },
+  {
+    "id": "España:Rayo Vallecano",
+    "name": "Rayo Vallecano",
+    "country": "España",
+    "conf": "UEFA",
+    "aliases": [
+      "Rayo Vallecano"
+    ],
+    "prior": {},
+    "identity": "101"
+  },
+  {
+    "id": "España:RCD Espanyol",
+    "name": "RCD Espanyol",
+    "country": "España",
+    "conf": "UEFA",
+    "aliases": [
+      "Espanyol"
+    ],
+    "prior": {},
+    "identity": "88"
+  },
+  {
+    "id": "España:Real Betis",
+    "name": "Real Betis",
+    "country": "España",
+    "conf": "UEFA",
+    "aliases": [
+      "Real Betis"
+    ],
+    "prior": {},
+    "identity": "244"
+  },
+  {
+    "id": "España:Real Madrid",
+    "name": "Real Madrid",
+    "country": "España",
+    "conf": "UEFA",
+    "aliases": [
+      "Real Madrid"
+    ],
+    "prior": {
+      "continental": 15,
+      "world": 9,
+      "other": 8
+    },
+    "identity": "86"
+  },
+  {
+    "id": "España:Real Sociedad",
+    "name": "Real Sociedad",
+    "country": "España",
+    "conf": "UEFA",
+    "aliases": [
+      "Real Sociedad"
+    ],
+    "prior": {},
+    "identity": "89"
+  },
+  {
+    "id": "España:Sevilla FC",
+    "name": "Sevilla FC",
+    "country": "España",
+    "conf": "UEFA",
+    "aliases": [
+      "Sevilla"
+    ],
+    "prior": {},
+    "identity": "243"
+  },
+  {
+    "id": "España:Valencia",
+    "name": "Valencia",
+    "country": "España",
+    "conf": "UEFA",
+    "aliases": [
+      "Valencia"
+    ],
+    "prior": {},
+    "identity": "94"
+  },
+  {
+    "id": "España:Villarreal",
+    "name": "Villarreal",
+    "country": "España",
+    "conf": "UEFA",
+    "aliases": [
+      "Villarreal"
+    ],
+    "prior": {},
+    "identity": "102"
+  },
+  {
+    "id": "Inglaterra:AFC Bournemouth",
+    "name": "AFC Bournemouth",
+    "country": "Inglaterra",
+    "conf": "UEFA",
+    "aliases": [
+      "AFC Bournemouth"
+    ],
+    "prior": {},
+    "identity": "349"
+  },
+  {
+    "id": "Inglaterra:Arsenal",
+    "name": "Arsenal",
+    "country": "Inglaterra",
+    "conf": "UEFA",
+    "aliases": [
+      "Arsenal"
+    ],
+    "prior": {},
+    "identity": "359"
+  },
+  {
+    "id": "Inglaterra:Aston Villa",
+    "name": "Aston Villa",
+    "country": "Inglaterra",
+    "conf": "UEFA",
+    "aliases": [
+      "Aston Villa"
+    ],
+    "prior": {
+      "continental": 1,
+      "world": 0
+    },
+    "identity": "362"
+  },
+  {
+    "id": "Inglaterra:Brentford",
+    "name": "Brentford",
+    "country": "Inglaterra",
+    "conf": "UEFA",
+    "aliases": [
+      "Brentford"
+    ],
+    "prior": {},
+    "identity": "337"
+  },
+  {
+    "id": "Inglaterra:Brighton & Hove Albion",
+    "name": "Brighton & Hove Albion",
+    "country": "Inglaterra",
+    "conf": "UEFA",
+    "aliases": [
+      "Brighton & Hove Albion"
+    ],
+    "prior": {},
+    "identity": "331"
+  },
+  {
+    "id": "Inglaterra:Chelsea",
+    "name": "Chelsea",
+    "country": "Inglaterra",
+    "conf": "UEFA",
+    "aliases": [
+      "Chelsea"
+    ],
+    "prior": {
+      "continental": 2,
+      "world": 2
+    },
+    "identity": "363"
+  },
+  {
+    "id": "Inglaterra:Coventry City",
+    "name": "Coventry City",
+    "country": "Inglaterra",
+    "conf": "UEFA",
+    "aliases": [
+      "Coventry City"
+    ],
+    "prior": {},
+    "identity": "388"
+  },
+  {
+    "id": "Inglaterra:Crystal Palace",
+    "name": "Crystal Palace",
+    "country": "Inglaterra",
+    "conf": "UEFA",
+    "aliases": [
+      "Crystal Palace"
+    ],
+    "prior": {},
+    "identity": "384"
+  },
+  {
+    "id": "Inglaterra:Everton",
+    "name": "Everton",
+    "country": "Inglaterra",
+    "conf": "UEFA",
+    "aliases": [
+      "Everton"
+    ],
+    "prior": {},
+    "identity": "368"
+  },
+  {
+    "id": "Inglaterra:Fulham",
+    "name": "Fulham",
+    "country": "Inglaterra",
+    "conf": "UEFA",
+    "aliases": [
+      "Fulham"
+    ],
+    "prior": {},
+    "identity": "370"
+  },
+  {
+    "id": "Inglaterra:Hull City",
+    "name": "Hull City",
+    "country": "Inglaterra",
+    "conf": "UEFA",
+    "aliases": [
+      "Hull City"
+    ],
+    "prior": {},
+    "identity": "306"
+  },
+  {
+    "id": "Inglaterra:Ipswich Town",
+    "name": "Ipswich Town",
+    "country": "Inglaterra",
+    "conf": "UEFA",
+    "aliases": [
+      "Ipswich Town"
+    ],
+    "prior": {},
+    "identity": "373"
+  },
+  {
+    "id": "Inglaterra:Leeds United",
+    "name": "Leeds United",
+    "country": "Inglaterra",
+    "conf": "UEFA",
+    "aliases": [
+      "Leeds United"
+    ],
+    "prior": {},
+    "identity": "357"
+  },
+  {
+    "id": "Inglaterra:Liverpool",
+    "name": "Liverpool",
+    "country": "Inglaterra",
+    "conf": "UEFA",
+    "aliases": [
+      "Liverpool"
+    ],
+    "prior": {
+      "continental": 6,
+      "world": 1
+    },
+    "identity": "364"
+  },
+  {
+    "id": "Inglaterra:Manchester City",
+    "name": "Manchester City",
+    "country": "Inglaterra",
+    "conf": "UEFA",
+    "aliases": [
+      "Manchester City"
+    ],
+    "prior": {
+      "continental": 1,
+      "world": 1
+    },
+    "identity": "382"
+  },
+  {
+    "id": "Inglaterra:Manchester United",
+    "name": "Manchester United",
+    "country": "Inglaterra",
+    "conf": "UEFA",
+    "aliases": [
+      "Manchester United"
+    ],
+    "prior": {
+      "continental": 3,
+      "world": 2
+    },
+    "identity": "360"
+  },
+  {
+    "id": "Inglaterra:Newcastle United",
+    "name": "Newcastle United",
+    "country": "Inglaterra",
+    "conf": "UEFA",
+    "aliases": [
+      "Newcastle United"
+    ],
+    "prior": {},
+    "identity": "361"
+  },
+  {
+    "id": "Inglaterra:Nottingham Forest",
+    "name": "Nottingham Forest",
+    "country": "Inglaterra",
+    "conf": "UEFA",
+    "aliases": [
+      "Nottingham Forest"
+    ],
+    "prior": {
+      "continental": 2,
+      "world": 0
+    },
+    "identity": "393"
+  },
+  {
+    "id": "Inglaterra:Sunderland",
+    "name": "Sunderland",
+    "country": "Inglaterra",
+    "conf": "UEFA",
+    "aliases": [
+      "Sunderland"
+    ],
+    "prior": {},
+    "identity": "366"
+  },
+  {
+    "id": "Inglaterra:Tottenham Hotspur",
+    "name": "Tottenham Hotspur",
+    "country": "Inglaterra",
+    "conf": "UEFA",
+    "aliases": [
+      "Tottenham Hotspur"
+    ],
+    "prior": {},
+    "identity": "367"
+  },
+  {
+    "id": "Italia:AC Milan",
+    "name": "AC Milan",
+    "country": "Italia",
+    "conf": "UEFA",
+    "aliases": [
+      "AC Milan"
+    ],
+    "prior": {
+      "continental": 7,
+      "world": 4,
+      "other": 7
+    },
+    "identity": "103"
+  },
+  {
+    "id": "Italia:AS Roma",
+    "name": "AS Roma",
+    "country": "Italia",
+    "conf": "UEFA",
+    "aliases": [
+      "AS Roma"
+    ],
+    "prior": {},
+    "identity": "104"
+  },
+  {
+    "id": "Italia:Atalanta",
+    "name": "Atalanta",
+    "country": "Italia",
+    "conf": "UEFA",
+    "aliases": [
+      "Atalanta"
+    ],
+    "prior": {},
+    "identity": "105"
+  },
+  {
+    "id": "Italia:Bologna",
+    "name": "Bologna",
+    "country": "Italia",
+    "conf": "UEFA",
+    "aliases": [
+      "Bologna"
+    ],
+    "prior": {},
+    "identity": "107"
+  },
+  {
+    "id": "Italia:Cagliari",
+    "name": "Cagliari",
+    "country": "Italia",
+    "conf": "UEFA",
+    "aliases": [
+      "Cagliari"
+    ],
+    "prior": {},
+    "identity": "2925"
+  },
+  {
+    "id": "Italia:Como",
+    "name": "Como",
+    "country": "Italia",
+    "conf": "UEFA",
+    "aliases": [
+      "Como"
+    ],
+    "prior": {},
+    "identity": "2572"
+  },
+  {
+    "id": "Italia:Fiorentina",
+    "name": "Fiorentina",
+    "country": "Italia",
+    "conf": "UEFA",
+    "aliases": [
+      "Fiorentina"
+    ],
+    "prior": {},
+    "identity": "109"
+  },
+  {
+    "id": "Italia:Frosinone",
+    "name": "Frosinone",
+    "country": "Italia",
+    "conf": "UEFA",
+    "aliases": [
+      "Frosinone"
+    ],
+    "prior": {},
+    "identity": "4057"
+  },
+  {
+    "id": "Italia:Genoa",
+    "name": "Genoa",
+    "country": "Italia",
+    "conf": "UEFA",
+    "aliases": [
+      "Genoa"
+    ],
+    "prior": {},
+    "identity": "3263"
+  },
+  {
+    "id": "Italia:Internazionale",
+    "name": "Internazionale",
+    "country": "Italia",
+    "conf": "UEFA",
+    "aliases": [
+      "Internazionale"
+    ],
+    "prior": {
+      "continental": 3,
+      "world": 3
+    },
+    "identity": "110"
+  },
+  {
+    "id": "Italia:Juventus",
+    "name": "Juventus",
+    "country": "Italia",
+    "conf": "UEFA",
+    "aliases": [
+      "Juventus"
+    ],
+    "prior": {
+      "continental": 2,
+      "world": 2
+    },
+    "identity": "111"
+  },
+  {
+    "id": "Italia:Lazio",
+    "name": "Lazio",
+    "country": "Italia",
+    "conf": "UEFA",
+    "aliases": [
+      "Lazio"
+    ],
+    "prior": {},
+    "identity": "112"
+  },
+  {
+    "id": "Italia:Monza",
+    "name": "Monza",
+    "country": "Italia",
+    "conf": "UEFA",
+    "aliases": [
+      "Monza"
+    ],
+    "prior": {},
+    "identity": "4007"
+  },
+  {
+    "id": "Italia:Parma",
+    "name": "Parma",
+    "country": "Italia",
+    "conf": "UEFA",
+    "aliases": [
+      "Parma"
+    ],
+    "prior": {},
+    "identity": "115"
+  },
+  {
+    "id": "Italia:Sassuolo",
+    "name": "Sassuolo",
+    "country": "Italia",
+    "conf": "UEFA",
+    "aliases": [
+      "Sassuolo"
+    ],
+    "prior": {},
+    "identity": "3997"
+  },
+  {
+    "id": "Italia:SSC Napoli",
+    "name": "SSC Napoli",
+    "country": "Italia",
+    "conf": "UEFA",
+    "aliases": [
+      "Napoli"
+    ],
+    "prior": {},
+    "identity": "114"
+  },
+  {
+    "id": "Italia:Torino FC",
+    "name": "Torino FC",
+    "country": "Italia",
+    "conf": "UEFA",
+    "aliases": [
+      "Torino"
+    ],
+    "prior": {},
+    "identity": "239"
+  },
+  {
+    "id": "Italia:Udinese",
+    "name": "Udinese",
+    "country": "Italia",
+    "conf": "UEFA",
+    "aliases": [
+      "Udinese"
+    ],
+    "prior": {},
+    "identity": "118"
+  },
+  {
+    "id": "Italia:US Lecce",
+    "name": "US Lecce",
+    "country": "Italia",
+    "conf": "UEFA",
+    "aliases": [
+      "Lecce"
+    ],
+    "prior": {},
+    "identity": "113"
+  },
+  {
+    "id": "Italia:Venezia",
+    "name": "Venezia",
+    "country": "Italia",
+    "conf": "UEFA",
+    "aliases": [
+      "Venezia"
+    ],
+    "prior": {},
+    "identity": "17530"
+  },
+  {
+    "id": "Alemania:1. FC Köln",
+    "name": "1. FC Köln",
+    "country": "Alemania",
+    "conf": "UEFA",
+    "aliases": [
+      "FC Cologne"
+    ],
+    "prior": {},
+    "identity": "122"
+  },
+  {
+    "id": "Alemania:Bayer Leverkusen",
+    "name": "Bayer Leverkusen",
+    "country": "Alemania",
+    "conf": "UEFA",
+    "aliases": [
+      "Bayer Leverkusen"
+    ],
+    "prior": {},
+    "identity": "131"
+  },
+  {
+    "id": "Alemania:Bayern Munich",
+    "name": "Bayern Munich",
+    "country": "Alemania",
+    "conf": "UEFA",
+    "aliases": [
+      "Bayern Munich"
+    ],
+    "prior": {
+      "continental": 6,
+      "world": 4
+    },
+    "identity": "132"
+  },
+  {
+    "id": "Alemania:Borussia Dortmund",
+    "name": "Borussia Dortmund",
+    "country": "Alemania",
+    "conf": "UEFA",
+    "aliases": [
+      "Borussia Dortmund"
+    ],
+    "prior": {
+      "continental": 1,
+      "world": 1
+    },
+    "identity": "124"
+  },
+  {
+    "id": "Alemania:Borussia Mönchengladbach",
+    "name": "Borussia Mönchengladbach",
+    "country": "Alemania",
+    "conf": "UEFA",
+    "aliases": [
+      "Borussia Mönchengladbach"
+    ],
+    "prior": {},
+    "identity": "268"
+  },
+  {
+    "id": "Alemania:Eintracht Frankfurt",
+    "name": "Eintracht Frankfurt",
+    "country": "Alemania",
+    "conf": "UEFA",
+    "aliases": [
+      "Eintracht Frankfurt"
+    ],
+    "prior": {},
+    "identity": "125"
+  },
+  {
+    "id": "Alemania:FC Augsburg",
+    "name": "FC Augsburg",
+    "country": "Alemania",
+    "conf": "UEFA",
+    "aliases": [
+      "FC Augsburg"
+    ],
+    "prior": {},
+    "identity": "3841"
+  },
+  {
+    "id": "Alemania:FC Schalke 04",
+    "name": "FC Schalke 04",
+    "country": "Alemania",
+    "conf": "UEFA",
+    "aliases": [
+      "Schalke 04"
+    ],
+    "prior": {},
+    "identity": "133"
+  },
+  {
+    "id": "Alemania:FC Union Berlin",
+    "name": "FC Union Berlin",
+    "country": "Alemania",
+    "conf": "UEFA",
+    "aliases": [
+      "1. FC Union Berlin"
+    ],
+    "prior": {},
+    "identity": "598"
+  },
+  {
+    "id": "Alemania:Hamburger SV",
+    "name": "Hamburger SV",
+    "country": "Alemania",
+    "conf": "UEFA",
+    "aliases": [
+      "Hamburg SV"
+    ],
+    "prior": {
+      "continental": 1,
+      "world": 0
+    },
+    "identity": "127"
+  },
+  {
+    "id": "Alemania:Mainz 05",
+    "name": "Mainz 05",
+    "country": "Alemania",
+    "conf": "UEFA",
+    "aliases": [
+      "Mainz"
+    ],
+    "prior": {},
+    "identity": "2950"
+  },
+  {
+    "id": "Alemania:RB Leipzig",
+    "name": "RB Leipzig",
+    "country": "Alemania",
+    "conf": "UEFA",
+    "aliases": [
+      "RB Leipzig"
+    ],
+    "prior": {},
+    "identity": "11420"
+  },
+  {
+    "id": "Alemania:SC Freiburg",
+    "name": "SC Freiburg",
+    "country": "Alemania",
+    "conf": "UEFA",
+    "aliases": [
+      "SC Freiburg"
+    ],
+    "prior": {},
+    "identity": "126"
+  },
+  {
+    "id": "Alemania:SC Paderborn 07",
+    "name": "SC Paderborn 07",
+    "country": "Alemania",
+    "conf": "UEFA",
+    "aliases": [
+      "SC Paderborn 07"
+    ],
+    "prior": {},
+    "identity": "3307"
+  },
+  {
+    "id": "Alemania:SV Elversberg",
+    "name": "SV Elversberg",
+    "country": "Alemania",
+    "conf": "UEFA",
+    "aliases": [
+      "SV Elversberg"
+    ],
+    "prior": {},
+    "identity": "10388"
+  },
+  {
+    "id": "Alemania:TSG Hoffenheim",
+    "name": "TSG Hoffenheim",
+    "country": "Alemania",
+    "conf": "UEFA",
+    "aliases": [
+      "TSG Hoffenheim"
+    ],
+    "prior": {},
+    "identity": "7911"
+  },
+  {
+    "id": "Alemania:VfB Stuttgart",
+    "name": "VfB Stuttgart",
+    "country": "Alemania",
+    "conf": "UEFA",
+    "aliases": [
+      "VfB Stuttgart"
+    ],
+    "prior": {},
+    "identity": "134"
+  },
+  {
+    "id": "Alemania:Werder Bremen",
+    "name": "Werder Bremen",
+    "country": "Alemania",
+    "conf": "UEFA",
+    "aliases": [
+      "Werder Bremen"
+    ],
+    "prior": {},
+    "identity": "137"
+  },
+  {
+    "id": "Francia:AJ Auxerre",
+    "name": "AJ Auxerre",
+    "country": "Francia",
+    "conf": "UEFA",
+    "aliases": [
+      "AJ Auxerre"
+    ],
+    "prior": {},
+    "identity": "172"
+  },
+  {
+    "id": "Francia:Angers SCO",
+    "name": "Angers SCO",
+    "country": "Francia",
+    "conf": "UEFA",
+    "aliases": [
+      "Angers"
+    ],
+    "prior": {},
+    "identity": "7868"
+  },
+  {
+    "id": "Francia:AS Monaco",
+    "name": "AS Monaco",
+    "country": "Francia",
+    "conf": "UEFA",
+    "aliases": [
+      "AS Monaco"
+    ],
+    "prior": {},
+    "identity": "174"
+  },
+  {
+    "id": "Francia:FC Lorient",
+    "name": "FC Lorient",
+    "country": "Francia",
+    "conf": "UEFA",
+    "aliases": [
+      "Lorient"
+    ],
+    "prior": {},
+    "identity": "273"
+  },
+  {
+    "id": "Francia:Le Havre AC",
+    "name": "Le Havre AC",
+    "country": "Francia",
+    "conf": "UEFA",
+    "aliases": [
+      "Le Havre AC"
+    ],
+    "prior": {},
+    "identity": "3236"
+  },
+  {
+    "id": "Francia:Le Mans FC",
+    "name": "Le Mans FC",
+    "country": "Francia",
+    "conf": "UEFA",
+    "aliases": [
+      "Le Mans"
+    ],
+    "prior": {},
+    "identity": "2697"
+  },
+  {
+    "id": "Francia:Lille OSC",
+    "name": "Lille OSC",
+    "country": "Francia",
+    "conf": "UEFA",
+    "aliases": [
+      "Lille"
+    ],
+    "prior": {},
+    "identity": "166"
+  },
+  {
+    "id": "Francia:OGC Nice",
+    "name": "OGC Nice",
+    "country": "Francia",
+    "conf": "UEFA",
+    "aliases": [
+      "Nice"
+    ],
+    "prior": {},
+    "identity": "2502"
+  },
+  {
+    "id": "Francia:Olympique Lyonnais",
+    "name": "Olympique Lyonnais",
+    "country": "Francia",
+    "conf": "UEFA",
+    "aliases": [
+      "Lyon"
+    ],
+    "prior": {},
+    "identity": "167"
+  },
+  {
+    "id": "Francia:Olympique Marseille",
+    "name": "Olympique Marseille",
+    "country": "Francia",
+    "conf": "UEFA",
+    "aliases": [
+      "Marseille"
+    ],
+    "prior": {
+      "continental": 1,
+      "world": 0
+    },
+    "identity": "176"
+  },
+  {
+    "id": "Francia:Paris FC",
+    "name": "Paris FC",
+    "country": "Francia",
+    "conf": "UEFA",
+    "aliases": [
+      "Paris FC"
+    ],
+    "prior": {},
+    "identity": "6851"
+  },
+  {
+    "id": "Francia:Paris Saint-Germain",
+    "name": "Paris Saint-Germain",
+    "country": "Francia",
+    "conf": "UEFA",
+    "aliases": [
+      "Paris Saint-Germain"
+    ],
+    "prior": {
+      "continental": 2,
+      "world": 2
+    },
+    "identity": "160"
+  },
+  {
+    "id": "Francia:RC Lens",
+    "name": "RC Lens",
+    "country": "Francia",
+    "conf": "UEFA",
+    "aliases": [
+      "Lens"
+    ],
+    "prior": {},
+    "identity": "175"
+  },
+  {
+    "id": "Francia:RC Strasbourg",
+    "name": "RC Strasbourg",
+    "country": "Francia",
+    "conf": "UEFA",
+    "aliases": [
+      "Strasbourg"
+    ],
+    "prior": {},
+    "identity": "180"
+  },
+  {
+    "id": "Francia:Stade Brestois",
+    "name": "Stade Brestois",
+    "country": "Francia",
+    "conf": "UEFA",
+    "aliases": [
+      "Brest"
+    ],
+    "prior": {},
+    "identity": "6997"
+  },
+  {
+    "id": "Francia:Stade Rennais FC",
+    "name": "Stade Rennais FC",
+    "country": "Francia",
+    "conf": "UEFA",
+    "aliases": [
+      "Stade Rennais"
+    ],
+    "prior": {},
+    "identity": "169"
+  },
+  {
+    "id": "Francia:Toulouse FC",
+    "name": "Toulouse FC",
+    "country": "Francia",
+    "conf": "UEFA",
+    "aliases": [
+      "Toulouse"
+    ],
+    "prior": {},
+    "identity": "179"
+  },
+  {
+    "id": "Francia:Troyes AC",
+    "name": "Troyes AC",
+    "country": "Francia",
+    "conf": "UEFA",
+    "aliases": [
+      "Troyes"
+    ],
+    "prior": {},
+    "identity": "170"
+  },
+  {
+    "id": "Portugal:Académico de Viseu",
+    "name": "Académico de Viseu",
+    "country": "Portugal",
+    "conf": "UEFA",
+    "aliases": [
+      "Académico de Viseu"
+    ],
+    "prior": {},
+    "identity": "21607"
+  },
+  {
+    "id": "Portugal:Benfica",
+    "name": "Benfica",
+    "country": "Portugal",
+    "conf": "UEFA",
+    "aliases": [
+      "Benfica"
+    ],
+    "prior": {
+      "continental": 2,
+      "world": 0
+    },
+    "identity": "1929"
+  },
+  {
+    "id": "Portugal:Casa Pia AC",
+    "name": "Casa Pia AC",
+    "country": "Portugal",
+    "conf": "UEFA",
+    "aliases": [
+      "Casa Pia"
+    ],
+    "prior": {},
+    "identity": "21581"
+  },
+  {
+    "id": "Portugal:CD Nacional Madeira",
+    "name": "CD Nacional Madeira",
+    "country": "Portugal",
+    "conf": "UEFA",
+    "aliases": [
+      "C.D. Nacional"
+    ],
+    "prior": {},
+    "identity": "3472"
+  },
+  {
+    "id": "Portugal:CD Santa Clara",
+    "name": "CD Santa Clara",
+    "country": "Portugal",
+    "conf": "UEFA",
+    "aliases": [
+      "Santa Clara"
+    ],
+    "prior": {},
+    "identity": "12215"
+  },
+  {
+    "id": "Portugal:CF Estrela Amadora",
+    "name": "CF Estrela Amadora",
+    "country": "Portugal",
+    "conf": "UEFA",
+    "aliases": [
+      "Estrela"
+    ],
+    "prior": {},
+    "identity": "21610"
+  },
+  {
+    "id": "Portugal:CS Maritimo",
+    "name": "CS Maritimo",
+    "country": "Portugal",
+    "conf": "UEFA",
+    "aliases": [
+      "Maritimo"
+    ],
+    "prior": {},
+    "identity": "552"
+  },
+  {
+    "id": "Portugal:FC Alverca",
+    "name": "FC Alverca",
+    "country": "Portugal",
+    "conf": "UEFA",
+    "aliases": [
+      "Alverca"
+    ],
+    "prior": {},
+    "identity": "21613"
+  },
+  {
+    "id": "Portugal:FC Arouca",
+    "name": "FC Arouca",
+    "country": "Portugal",
+    "conf": "UEFA",
+    "aliases": [
+      "Arouca"
+    ],
+    "prior": {},
+    "identity": "15784"
+  },
+  {
+    "id": "Portugal:FC Famalicão",
+    "name": "FC Famalicão",
+    "country": "Portugal",
+    "conf": "UEFA",
+    "aliases": [
+      "FC Famalicao"
+    ],
+    "prior": {},
+    "identity": "12698"
+  },
+  {
+    "id": "Portugal:FC Porto",
+    "name": "FC Porto",
+    "country": "Portugal",
+    "conf": "UEFA",
+    "aliases": [
+      "FC Porto"
+    ],
+    "prior": {
+      "continental": 2,
+      "world": 2
+    },
+    "identity": "437"
+  },
+  {
+    "id": "Portugal:GD Estoril-Praia",
+    "name": "GD Estoril-Praia",
+    "country": "Portugal",
+    "conf": "UEFA",
+    "aliases": [
+      "Estoril"
+    ],
+    "prior": {},
+    "identity": "12216"
+  },
+  {
+    "id": "Portugal:Gil Vicente FC",
+    "name": "Gil Vicente FC",
+    "country": "Portugal",
+    "conf": "UEFA",
+    "aliases": [
+      "Gil Vicente"
+    ],
+    "prior": {},
+    "identity": "3699"
+  },
+  {
+    "id": "Portugal:Moreirense FC",
+    "name": "Moreirense FC",
+    "country": "Portugal",
+    "conf": "UEFA",
+    "aliases": [
+      "Moreirense"
+    ],
+    "prior": {},
+    "identity": "3696"
+  },
+  {
+    "id": "Portugal:Rio Ave FC",
+    "name": "Rio Ave FC",
+    "country": "Portugal",
+    "conf": "UEFA",
+    "aliases": [
+      "Rio Ave"
+    ],
+    "prior": {},
+    "identity": "3822"
+  },
+  {
+    "id": "Portugal:Sporting Braga",
+    "name": "Sporting Braga",
+    "country": "Portugal",
+    "conf": "UEFA",
+    "aliases": [
+      "Braga"
+    ],
+    "prior": {},
+    "identity": "2994"
+  },
+  {
+    "id": "Portugal:Sporting Clube de Portugal",
+    "name": "Sporting Clube de Portugal",
+    "country": "Portugal",
+    "conf": "UEFA",
+    "aliases": [
+      "Sporting CP"
+    ],
+    "prior": {},
+    "identity": "2250"
+  },
+  {
+    "id": "Portugal:VSC Vitória Guimarães",
+    "name": "VSC Vitória Guimarães",
+    "country": "Portugal",
+    "conf": "UEFA",
+    "aliases": [
+      "Vitória de Guimaraes"
+    ],
+    "prior": {},
+    "identity": "5309"
+  },
+  {
+    "id": "Argentina:Argentinos Juniors",
+    "name": "Argentinos Juniors",
+    "country": "Argentina",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Argentinos Juniors"
+    ],
+    "prior": {
+      "continental": 1,
+      "world": 0
+    },
+    "identity": "3"
+  },
+  {
+    "id": "Argentina:Barracas Central",
+    "name": "Barracas Central",
+    "country": "Argentina",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Barracas Central"
+    ],
+    "prior": {},
+    "identity": "10060"
+  },
+  {
+    "id": "Argentina:Belgrano de Córdoba",
+    "name": "Belgrano de Córdoba",
+    "country": "Argentina",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Belgrano (Córdoba)"
+    ],
+    "prior": {},
+    "identity": "4"
+  },
+  {
+    "id": "Argentina:Boca Juniors",
+    "name": "Boca Juniors",
+    "country": "Argentina",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Boca Juniors"
+    ],
+    "prior": {
+      "continental": 6,
+      "world": 3,
+      "other": 10,
+      "leagueTitles": 36,
+      "fans": 29,
+      "history": 88,
+      "eras": 89,
+      "globalScore": 95,
+      "academy": 90,
+      "infra": 80,
+      "culture": 85,
+      "recent": 85
+    },
+    "identity": "5"
+  },
+  {
+    "id": "Argentina:CA Aldosivi",
+    "name": "CA Aldosivi",
+    "country": "Argentina",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Aldosivi"
+    ],
+    "prior": {},
+    "identity": "9739"
+  },
+  {
+    "id": "Argentina:CA Banfield",
+    "name": "CA Banfield",
+    "country": "Argentina",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Banfield"
+    ],
+    "prior": {},
+    "identity": "235"
+  },
+  {
+    "id": "Argentina:Central Córdoba",
+    "name": "Central Córdoba",
+    "country": "Argentina",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Central Córdoba (Santiago del Estero)"
+    ],
+    "prior": {},
+    "identity": "11989"
+  },
+  {
+    "id": "Argentina:Club Atlético Tucumán",
+    "name": "Club Atlético Tucumán",
+    "country": "Argentina",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Atlético Tucumán"
+    ],
+    "prior": {},
+    "identity": "9785"
+  },
+  {
+    "id": "Argentina:Defensa y Justicia",
+    "name": "Defensa y Justicia",
+    "country": "Argentina",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Defensa y Justicia"
+    ],
+    "prior": {},
+    "identity": "8950"
+  },
+  {
+    "id": "Argentina:Deportivo Riestra",
+    "name": "Deportivo Riestra",
+    "country": "Argentina",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Deportivo Riestra"
+    ],
+    "prior": {},
+    "identity": "17702"
+  },
+  {
+    "id": "Argentina:Estudiantes de La Plata",
+    "name": "Estudiantes de La Plata",
+    "country": "Argentina",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Estudiantes de La Plata"
+    ],
+    "prior": {
+      "continental": 4,
+      "world": 1
+    },
+    "identity": "8"
+  },
+  {
+    "id": "Argentina:Estudiantes Río Cuarto",
+    "name": "Estudiantes Río Cuarto",
+    "country": "Argentina",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Estudiantes de Río Cuarto"
+    ],
+    "prior": {},
+    "identity": "19685"
+  },
+  {
+    "id": "Argentina:Gimnasia y Esgrima de Mendoza",
+    "name": "Gimnasia y Esgrima de Mendoza",
+    "country": "Argentina",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Gimnasia (Mendoza)"
+    ],
+    "prior": {},
+    "identity": "11972"
+  },
+  {
+    "id": "Argentina:Gimnasia y Esgrima La Plata",
+    "name": "Gimnasia y Esgrima La Plata",
+    "country": "Argentina",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Gimnasia La Plata"
+    ],
+    "prior": {},
+    "identity": "9"
+  },
+  {
+    "id": "Argentina:Huracán",
+    "name": "Huracán",
+    "country": "Argentina",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Huracán"
+    ],
+    "prior": {},
+    "identity": "10"
+  },
+  {
+    "id": "Argentina:Independiente",
+    "name": "Independiente",
+    "country": "Argentina",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Independiente"
+    ],
+    "prior": {
+      "continental": 7,
+      "world": 2,
+      "fans": 5
+    },
+    "identity": "11"
+  },
+  {
+    "id": "Argentina:Independiente Rivadavia",
+    "name": "Independiente Rivadavia",
+    "country": "Argentina",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Independiente Rivadavia"
+    ],
+    "prior": {},
+    "identity": "9744"
+  },
+  {
+    "id": "Argentina:Instituto de Córdoba",
+    "name": "Instituto de Córdoba",
+    "country": "Argentina",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Instituto (Córdoba)"
+    ],
+    "prior": {},
+    "identity": "2975"
+  },
+  {
+    "id": "Argentina:Lanús",
+    "name": "Lanús",
+    "country": "Argentina",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Lanús"
+    ],
+    "prior": {},
+    "identity": "12"
+  },
+  {
+    "id": "Argentina:Newell's Old Boys",
+    "name": "Newell's Old Boys",
+    "country": "Argentina",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Newell's Old Boys"
+    ],
+    "prior": {},
+    "identity": "14"
+  },
+  {
+    "id": "Argentina:Platense",
+    "name": "Platense",
+    "country": "Argentina",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Platense"
+    ],
+    "prior": {},
+    "identity": "7764"
+  },
+  {
+    "id": "Argentina:Racing Club",
+    "name": "Racing Club",
+    "country": "Argentina",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Racing Club"
+    ],
+    "prior": {
+      "continental": 1,
+      "world": 1,
+      "fans": 5
+    },
+    "identity": "15"
+  },
+  {
+    "id": "Argentina:River Plate",
+    "name": "River Plate",
+    "country": "Argentina",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "River Plate"
+    ],
+    "prior": {
+      "continental": 4,
+      "world": 1,
+      "other": 7,
+      "leagueTitles": 39,
+      "fans": 24,
+      "history": 88,
+      "eras": 88,
+      "globalScore": 92,
+      "academy": 98,
+      "infra": 98,
+      "culture": 83,
+      "recent": 87
+    },
+    "identity": "16"
+  },
+  {
+    "id": "Argentina:Rosario Central",
+    "name": "Rosario Central",
+    "country": "Argentina",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Rosario Central"
+    ],
+    "prior": {},
+    "identity": "17"
+  },
+  {
+    "id": "Argentina:San Lorenzo",
+    "name": "San Lorenzo",
+    "country": "Argentina",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "San Lorenzo"
+    ],
+    "prior": {
+      "continental": 1,
+      "world": 0,
+      "fans": 5
+    },
+    "identity": "18"
+  },
+  {
+    "id": "Argentina:Sarmiento de Junín",
+    "name": "Sarmiento de Junín",
+    "country": "Argentina",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Sarmiento (Junín)"
+    ],
+    "prior": {},
+    "identity": "10158"
+  },
+  {
+    "id": "Argentina:Talleres",
+    "name": "Talleres",
+    "country": "Argentina",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Talleres (Córdoba)"
+    ],
+    "prior": {},
+    "identity": "19"
+  },
+  {
+    "id": "Argentina:Tigre",
+    "name": "Tigre",
+    "country": "Argentina",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Tigre"
+    ],
+    "prior": {},
+    "identity": "7767"
+  },
+  {
+    "id": "Argentina:Unión de Santa Fe",
+    "name": "Unión de Santa Fe",
+    "country": "Argentina",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Unión (Santa Fe)"
+    ],
+    "prior": {},
+    "identity": "20"
+  },
+  {
+    "id": "Argentina:Vélez Sarsfield",
+    "name": "Vélez Sarsfield",
+    "country": "Argentina",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Vélez Sarsfield"
+    ],
+    "prior": {
+      "continental": 1,
+      "world": 1
+    },
+    "identity": "21"
+  },
+  {
+    "id": "Uruguay:Albion FC",
+    "name": "Albion FC",
+    "country": "Uruguay",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Albion FC"
+    ],
+    "prior": {},
+    "identity": "21403"
+  },
+  {
+    "id": "Uruguay:Boston River",
+    "name": "Boston River",
+    "country": "Uruguay",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Boston River"
+    ],
+    "prior": {},
+    "identity": "9999"
+  },
+  {
+    "id": "Uruguay:CA Cerro",
+    "name": "CA Cerro",
+    "country": "Uruguay",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Cerro"
+    ],
+    "prior": {},
+    "identity": "5490"
+  },
+  {
+    "id": "Uruguay:CA Juventud",
+    "name": "CA Juventud",
+    "country": "Uruguay",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Juventud"
+    ],
+    "prior": {},
+    "identity": "8416"
+  },
+  {
+    "id": "Uruguay:Central Español",
+    "name": "Central Español",
+    "country": "Uruguay",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Central Español Fútbol Club"
+    ],
+    "prior": {},
+    "identity": "131688"
+  },
+  {
+    "id": "Uruguay:Colón",
+    "name": "Colón",
+    "country": "Uruguay",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Colón"
+    ],
+    "prior": {},
+    "identity": "wiki:Uruguay:Colón"
+  },
+  {
+    "id": "Uruguay:Defensor Sporting",
+    "name": "Defensor Sporting",
+    "country": "Uruguay",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Defensor Sporting"
+    ],
+    "prior": {},
+    "identity": "1007"
+  },
+  {
+    "id": "Uruguay:Deportivo Maldonado",
+    "name": "Deportivo Maldonado",
+    "country": "Uruguay",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Deportivo Maldonado"
+    ],
+    "prior": {},
+    "identity": "10000"
+  },
+  {
+    "id": "Uruguay:Liverpool FC Montevideo",
+    "name": "Liverpool FC Montevideo",
+    "country": "Uruguay",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Liverpool"
+    ],
+    "prior": {},
+    "identity": "5492"
+  },
+  {
+    "id": "Uruguay:Montevideo City Torque",
+    "name": "Montevideo City Torque",
+    "country": "Uruguay",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Montevideo City Torque"
+    ],
+    "prior": {},
+    "identity": "19002"
+  },
+  {
+    "id": "Uruguay:Montevideo Wanderers",
+    "name": "Montevideo Wanderers",
+    "country": "Uruguay",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Montevideo Wanderers"
+    ],
+    "prior": {},
+    "identity": "5501"
+  },
+  {
+    "id": "Uruguay:Nacional",
+    "name": "Nacional",
+    "country": "Uruguay",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Nacional"
+    ],
+    "prior": {
+      "continental": 3,
+      "world": 3,
+      "fans": 43.9
+    },
+    "identity": "2684"
+  },
+  {
+    "id": "Uruguay:Peñarol",
+    "name": "Peñarol",
+    "country": "Uruguay",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Peñarol"
+    ],
+    "prior": {
+      "continental": 5,
+      "world": 3,
+      "other": 1,
+      "leagueTitles": 53,
+      "fans": 47,
+      "history": 95,
+      "eras": 95,
+      "globalScore": 75,
+      "academy": 72,
+      "infra": 72,
+      "culture": 95,
+      "recent": 55
+    },
+    "identity": "2683"
+  },
+  {
+    "id": "Uruguay:Plaza Colonia",
+    "name": "Plaza Colonia",
+    "country": "Uruguay",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Plaza Colonia"
+    ],
+    "prior": {},
+    "identity": "wiki:Uruguay:Plaza Colonia"
+  },
+  {
+    "id": "Uruguay:Racing Club de Montevideo",
+    "name": "Racing Club de Montevideo",
+    "country": "Uruguay",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Racing (Montevideo)"
+    ],
+    "prior": {},
+    "identity": "9903"
+  },
+  {
+    "id": "Uruguay:Rentistas",
+    "name": "Rentistas",
+    "country": "Uruguay",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Rentistas"
+    ],
+    "prior": {},
+    "identity": "wiki:Uruguay:Rentistas"
+  },
+  {
+    "id": "Brasil:Atlético Mineiro",
+    "name": "Atlético Mineiro",
+    "country": "Brasil",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Atlético-MG"
+    ],
+    "prior": {
+      "continental": 1,
+      "world": 0
+    },
+    "identity": "7632"
+  },
+  {
+    "id": "Brasil:Atlético Paranaense",
+    "name": "Atlético Paranaense",
+    "country": "Brasil",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Athletico Paranaense"
+    ],
+    "prior": {},
+    "identity": "3458"
+  },
+  {
+    "id": "Brasil:Botafogo",
+    "name": "Botafogo",
+    "country": "Brasil",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Botafogo"
+    ],
+    "prior": {
+      "continental": 1,
+      "world": 0
+    },
+    "identity": "6086"
+  },
+  {
+    "id": "Brasil:Chapecoense",
+    "name": "Chapecoense",
+    "country": "Brasil",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Chapecoense"
+    ],
+    "prior": {},
+    "identity": "9318"
+  },
+  {
+    "id": "Brasil:Corinthians",
+    "name": "Corinthians",
+    "country": "Brasil",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Corinthians"
+    ],
+    "prior": {
+      "continental": 1,
+      "world": 2
+    },
+    "identity": "874"
+  },
+  {
+    "id": "Brasil:Coritiba FC",
+    "name": "Coritiba FC",
+    "country": "Brasil",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Coritiba"
+    ],
+    "prior": {},
+    "identity": "3456"
+  },
+  {
+    "id": "Brasil:Cruzeiro",
+    "name": "Cruzeiro",
+    "country": "Brasil",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Cruzeiro"
+    ],
+    "prior": {
+      "continental": 2,
+      "world": 0
+    },
+    "identity": "2022"
+  },
+  {
+    "id": "Brasil:EC Bahia",
+    "name": "EC Bahia",
+    "country": "Brasil",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Bahia"
+    ],
+    "prior": {},
+    "identity": "9967"
+  },
+  {
+    "id": "Brasil:Flamengo",
+    "name": "Flamengo",
+    "country": "Brasil",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Flamengo"
+    ],
+    "prior": {
+      "continental": 4,
+      "world": 1
+    },
+    "identity": "819"
+  },
+  {
+    "id": "Brasil:Fluminense",
+    "name": "Fluminense",
+    "country": "Brasil",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Fluminense"
+    ],
+    "prior": {
+      "continental": 1,
+      "world": 0
+    },
+    "identity": "3445"
+  },
+  {
+    "id": "Brasil:Grêmio",
+    "name": "Grêmio",
+    "country": "Brasil",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Grêmio"
+    ],
+    "prior": {
+      "continental": 3,
+      "world": 1
+    },
+    "identity": "6273"
+  },
+  {
+    "id": "Brasil:Internacional",
+    "name": "Internacional",
+    "country": "Brasil",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Internacional"
+    ],
+    "prior": {
+      "continental": 2,
+      "world": 1
+    },
+    "identity": "1936"
+  },
+  {
+    "id": "Brasil:Mirassol FC",
+    "name": "Mirassol FC",
+    "country": "Brasil",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Mirassol"
+    ],
+    "prior": {},
+    "identity": "9169"
+  },
+  {
+    "id": "Brasil:Palmeiras",
+    "name": "Palmeiras",
+    "country": "Brasil",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Palmeiras"
+    ],
+    "prior": {
+      "continental": 4,
+      "world": 0
+    },
+    "identity": "2029"
+  },
+  {
+    "id": "Brasil:Red Bull Bragantino",
+    "name": "Red Bull Bragantino",
+    "country": "Brasil",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Red Bull Bragantino"
+    ],
+    "prior": {},
+    "identity": "6079"
+  },
+  {
+    "id": "Brasil:Remo",
+    "name": "Remo",
+    "country": "Brasil",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Remo"
+    ],
+    "prior": {},
+    "identity": "4936"
+  },
+  {
+    "id": "Brasil:Santos FC",
+    "name": "Santos FC",
+    "country": "Brasil",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Santos"
+    ],
+    "prior": {
+      "continental": 3,
+      "world": 2
+    },
+    "identity": "2674"
+  },
+  {
+    "id": "Brasil:São Paulo",
+    "name": "São Paulo",
+    "country": "Brasil",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "São Paulo"
+    ],
+    "prior": {
+      "continental": 3,
+      "world": 3
+    },
+    "identity": "2026"
+  },
+  {
+    "id": "Brasil:Vasco da Gama",
+    "name": "Vasco da Gama",
+    "country": "Brasil",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Vasco da Gama"
+    ],
+    "prior": {
+      "continental": 1,
+      "world": 0
+    },
+    "identity": "3454"
+  },
+  {
+    "id": "Brasil:Vitória",
+    "name": "Vitória",
+    "country": "Brasil",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Vitória"
+    ],
+    "prior": {},
+    "identity": "3457"
+  },
+  {
+    "id": "Colombia:Águilas Doradas",
+    "name": "Águilas Doradas",
+    "country": "Colombia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Águilas Doradas"
+    ],
+    "prior": {},
+    "identity": "9762"
+  },
+  {
+    "id": "Colombia:Alianza Valledupar",
+    "name": "Alianza Valledupar",
+    "country": "Colombia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Alianza FC"
+    ],
+    "prior": {},
+    "identity": "9761"
+  },
+  {
+    "id": "Colombia:América de Cali",
+    "name": "América de Cali",
+    "country": "Colombia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "América de Cali"
+    ],
+    "prior": {},
+    "identity": "8109"
+  },
+  {
+    "id": "Colombia:Atlético Bucaramanga",
+    "name": "Atlético Bucaramanga",
+    "country": "Colombia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Atlético Bucaramanga"
+    ],
+    "prior": {},
+    "identity": "6137"
+  },
+  {
+    "id": "Colombia:Atlético Nacional",
+    "name": "Atlético Nacional",
+    "country": "Colombia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Atlético Nacional"
+    ],
+    "prior": {
+      "continental": 2,
+      "world": 0
+    },
+    "identity": "5264"
+  },
+  {
+    "id": "Colombia:Boyacá Chicó",
+    "name": "Boyacá Chicó",
+    "country": "Colombia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Boyacá Chicó FC"
+    ],
+    "prior": {},
+    "identity": "5480"
+  },
+  {
+    "id": "Colombia:Cúcuta Deportivo",
+    "name": "Cúcuta Deportivo",
+    "country": "Colombia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Cúcuta Deportivo"
+    ],
+    "prior": {},
+    "identity": "6101"
+  },
+  {
+    "id": "Colombia:Deportes Tolima",
+    "name": "Deportes Tolima",
+    "country": "Colombia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Deportes Tolima"
+    ],
+    "prior": {},
+    "identity": "5489"
+  },
+  {
+    "id": "Colombia:Deportivo Cali",
+    "name": "Deportivo Cali",
+    "country": "Colombia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Deportivo Cali"
+    ],
+    "prior": {},
+    "identity": "2672"
+  },
+  {
+    "id": "Colombia:Deportivo Pasto",
+    "name": "Deportivo Pasto",
+    "country": "Colombia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Deportivo Pasto"
+    ],
+    "prior": {},
+    "identity": "5485"
+  },
+  {
+    "id": "Colombia:Deportivo Pereira",
+    "name": "Deportivo Pereira",
+    "country": "Colombia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Deportivo Pereira"
+    ],
+    "prior": {},
+    "identity": "5486"
+  },
+  {
+    "id": "Colombia:Fortaleza CEIF",
+    "name": "Fortaleza CEIF",
+    "country": "Colombia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Fortaleza CEIF"
+    ],
+    "prior": {},
+    "identity": "4928"
+  },
+  {
+    "id": "Colombia:Independiente Medellín",
+    "name": "Independiente Medellín",
+    "country": "Colombia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Independiente Medellín"
+    ],
+    "prior": {},
+    "identity": "2690"
+  },
+  {
+    "id": "Colombia:Independiente Santa Fe",
+    "name": "Independiente Santa Fe",
+    "country": "Colombia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Independiente Santa Fe"
+    ],
+    "prior": {},
+    "identity": "5488"
+  },
+  {
+    "id": "Colombia:Internacional de Bogotá",
+    "name": "Internacional de Bogotá",
+    "country": "Colombia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Internacional de Bogotá"
+    ],
+    "prior": {},
+    "identity": "7445"
+  },
+  {
+    "id": "Colombia:Jaguares de Córdoba",
+    "name": "Jaguares de Córdoba",
+    "country": "Colombia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Jaguares de Córdoba"
+    ],
+    "prior": {},
+    "identity": "10309"
+  },
+  {
+    "id": "Colombia:Junior",
+    "name": "Junior",
+    "country": "Colombia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Atlético Junior"
+    ],
+    "prior": {},
+    "identity": "4815"
+  },
+  {
+    "id": "Colombia:Llaneros FC",
+    "name": "Llaneros FC",
+    "country": "Colombia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Llaneros FC"
+    ],
+    "prior": {},
+    "identity": "7915"
+  },
+  {
+    "id": "Colombia:Millonarios",
+    "name": "Millonarios",
+    "country": "Colombia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Millonarios"
+    ],
+    "prior": {},
+    "identity": "5484"
+  },
+  {
+    "id": "Colombia:Once Caldas",
+    "name": "Once Caldas",
+    "country": "Colombia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Once Caldas"
+    ],
+    "prior": {
+      "continental": 1,
+      "world": 0
+    },
+    "identity": "2919"
+  },
+  {
+    "id": "Paraguay:2 de Mayo",
+    "name": "2 de Mayo",
+    "country": "Paraguay",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "2 de Mayo"
+    ],
+    "prior": {},
+    "identity": "6097"
+  },
+  {
+    "id": "Paraguay:Cerro Porteño",
+    "name": "Cerro Porteño",
+    "country": "Paraguay",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Cerro Porteño"
+    ],
+    "prior": {},
+    "identity": "2671"
+  },
+  {
+    "id": "Paraguay:Club Guaraní",
+    "name": "Club Guaraní",
+    "country": "Paraguay",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Guaraní"
+    ],
+    "prior": {},
+    "identity": "7385"
+  },
+  {
+    "id": "Paraguay:Club Nacional",
+    "name": "Club Nacional",
+    "country": "Paraguay",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Nacional Asunción"
+    ],
+    "prior": {},
+    "identity": "5584"
+  },
+  {
+    "id": "Paraguay:CS San Lorenzo",
+    "name": "CS San Lorenzo",
+    "country": "Paraguay",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Sportivo San Lorenzo"
+    ],
+    "prior": {},
+    "identity": "17671"
+  },
+  {
+    "id": "Paraguay:Deportivo Recoleta",
+    "name": "Deportivo Recoleta",
+    "country": "Paraguay",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Deportivo Recoleta"
+    ],
+    "prior": {},
+    "identity": "22517"
+  },
+  {
+    "id": "Paraguay:Libertad",
+    "name": "Libertad",
+    "country": "Paraguay",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Libertad"
+    ],
+    "prior": {},
+    "identity": "2670"
+  },
+  {
+    "id": "Paraguay:Olimpia",
+    "name": "Olimpia",
+    "country": "Paraguay",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Club Olimpia"
+    ],
+    "prior": {
+      "continental": 3,
+      "world": 1
+    },
+    "identity": "2675"
+  },
+  {
+    "id": "Paraguay:Rubio Ñú",
+    "name": "Rubio Ñú",
+    "country": "Paraguay",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Rubio Ñú"
+    ],
+    "prior": {},
+    "identity": "10080"
+  },
+  {
+    "id": "Paraguay:Sportivo Ameliano",
+    "name": "Sportivo Ameliano",
+    "country": "Paraguay",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Sportivo Ameliano"
+    ],
+    "prior": {},
+    "identity": "21313"
+  },
+  {
+    "id": "Paraguay:Sportivo Luqueño",
+    "name": "Sportivo Luqueño",
+    "country": "Paraguay",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Sportivo Luqueño"
+    ],
+    "prior": {},
+    "identity": "5583"
+  },
+  {
+    "id": "Paraguay:Sportivo Trinidense",
+    "name": "Sportivo Trinidense",
+    "country": "Paraguay",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Sportivo Trinidense"
+    ],
+    "prior": {},
+    "identity": "7466"
+  },
+  {
+    "id": "Chile:Audax Italiano",
+    "name": "Audax Italiano",
+    "country": "Chile",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Audax Italiano"
+    ],
+    "prior": {},
+    "identity": "4138"
+  },
+  {
+    "id": "Chile:CD Everton",
+    "name": "CD Everton",
+    "country": "Chile",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Everton CD"
+    ],
+    "prior": {},
+    "identity": "4129"
+  },
+  {
+    "id": "Chile:Cobresal",
+    "name": "Cobresal",
+    "country": "Chile",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Cobresal"
+    ],
+    "prior": {},
+    "identity": "4133"
+  },
+  {
+    "id": "Chile:Colo Colo",
+    "name": "Colo Colo",
+    "country": "Chile",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Colo Colo"
+    ],
+    "prior": {
+      "continental": 1,
+      "world": 0
+    },
+    "identity": "2688"
+  },
+  {
+    "id": "Chile:Coquimbo Unido",
+    "name": "Coquimbo Unido",
+    "country": "Chile",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Coquimbo Unido"
+    ],
+    "prior": {},
+    "identity": "8186"
+  },
+  {
+    "id": "Chile:Deportes Concepción",
+    "name": "Deportes Concepción",
+    "country": "Chile",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Deportes Concepcion"
+    ],
+    "prior": {},
+    "identity": "8110"
+  },
+  {
+    "id": "Chile:Deportes La Serena",
+    "name": "Deportes La Serena",
+    "country": "Chile",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "La Serena"
+    ],
+    "prior": {},
+    "identity": "4137"
+  },
+  {
+    "id": "Chile:Deportes Limache",
+    "name": "Deportes Limache",
+    "country": "Chile",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Deportes Limache"
+    ],
+    "prior": {},
+    "identity": "19195"
+  },
+  {
+    "id": "Chile:Huachipato",
+    "name": "Huachipato",
+    "country": "Chile",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Huachipato"
+    ],
+    "prior": {},
+    "identity": "4134"
+  },
+  {
+    "id": "Chile:Ñublense",
+    "name": "Ñublense",
+    "country": "Chile",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Ñublense"
+    ],
+    "prior": {},
+    "identity": "7427"
+  },
+  {
+    "id": "Chile:O'Higgins",
+    "name": "O'Higgins",
+    "country": "Chile",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "O'Higgins"
+    ],
+    "prior": {},
+    "identity": "6072"
+  },
+  {
+    "id": "Chile:Palestino",
+    "name": "Palestino",
+    "country": "Chile",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Palestino"
+    ],
+    "prior": {},
+    "identity": "4422"
+  },
+  {
+    "id": "Chile:Unión La Calera",
+    "name": "Unión La Calera",
+    "country": "Chile",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Unión La Calera"
+    ],
+    "prior": {},
+    "identity": "10144"
+  },
+  {
+    "id": "Chile:Universidad Católica",
+    "name": "Universidad Católica",
+    "country": "Chile",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Universidad Católica"
+    ],
+    "prior": {},
+    "identity": "885"
+  },
+  {
+    "id": "Chile:Universidad de Chile",
+    "name": "Universidad de Chile",
+    "country": "Chile",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Universidad de Chile"
+    ],
+    "prior": {},
+    "identity": "4139"
+  },
+  {
+    "id": "Chile:Universidad de Concepción",
+    "name": "Universidad de Concepción",
+    "country": "Chile",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Universidad de Concepción"
+    ],
+    "prior": {},
+    "identity": "5362"
+  },
+  {
+    "id": "Perú:ADT Tarma",
+    "name": "ADT Tarma",
+    "country": "Perú",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "ADT"
+    ],
+    "prior": {},
+    "identity": "21314"
+  },
+  {
+    "id": "Perú:Alianza Atlético",
+    "name": "Alianza Atlético",
+    "country": "Perú",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Alianza Atlético"
+    ],
+    "prior": {},
+    "identity": "5267"
+  },
+  {
+    "id": "Perú:Alianza Lima",
+    "name": "Alianza Lima",
+    "country": "Perú",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Alianza Lima"
+    ],
+    "prior": {},
+    "identity": "2680"
+  },
+  {
+    "id": "Perú:Atlético Grau",
+    "name": "Atlético Grau",
+    "country": "Perú",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Atlético Grau"
+    ],
+    "prior": {},
+    "identity": "20293"
+  },
+  {
+    "id": "Perú:CD Los Chankas",
+    "name": "CD Los Chankas",
+    "country": "Perú",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Los Chankas"
+    ],
+    "prior": {},
+    "identity": "22168"
+  },
+  {
+    "id": "Perú:Cienciano",
+    "name": "Cienciano",
+    "country": "Perú",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Cienciano del Cusco"
+    ],
+    "prior": {},
+    "identity": "3372"
+  },
+  {
+    "id": "Perú:Comerciantes Unidos",
+    "name": "Comerciantes Unidos",
+    "country": "Perú",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Comerciantes Unidos"
+    ],
+    "prior": {},
+    "identity": "18153"
+  },
+  {
+    "id": "Perú:Cusco FC",
+    "name": "Cusco FC",
+    "country": "Perú",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Cusco FC"
+    ],
+    "prior": {},
+    "identity": "11995"
+  },
+  {
+    "id": "Perú:Deportivo Garcilaso",
+    "name": "Deportivo Garcilaso",
+    "country": "Perú",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Deportivo Garcilaso"
+    ],
+    "prior": {},
+    "identity": "21819"
+  },
+  {
+    "id": "Perú:FC Cajamarca",
+    "name": "FC Cajamarca",
+    "country": "Perú",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "FC Cajamarca"
+    ],
+    "prior": {},
+    "identity": "131655"
+  },
+  {
+    "id": "Perú:Juan Pablo II",
+    "name": "Juan Pablo II",
+    "country": "Perú",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Juan Pablo II"
+    ],
+    "prior": {},
+    "identity": "22534"
+  },
+  {
+    "id": "Perú:Melgar FC",
+    "name": "Melgar FC",
+    "country": "Perú",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Melgar"
+    ],
+    "prior": {},
+    "identity": "7312"
+  },
+  {
+    "id": "Perú:Sport Boys",
+    "name": "Sport Boys",
+    "country": "Perú",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Sport Boys"
+    ],
+    "prior": {},
+    "identity": "5570"
+  },
+  {
+    "id": "Perú:Sport Huancayo",
+    "name": "Sport Huancayo",
+    "country": "Perú",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Sport Huancayo"
+    ],
+    "prior": {},
+    "identity": "10318"
+  },
+  {
+    "id": "Perú:Sporting Cristal",
+    "name": "Sporting Cristal",
+    "country": "Perú",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Sporting Cristal"
+    ],
+    "prior": {},
+    "identity": "2673"
+  },
+  {
+    "id": "Perú:UCV Moquegua",
+    "name": "UCV Moquegua",
+    "country": "Perú",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Deportivo Moquegua"
+    ],
+    "prior": {},
+    "identity": "131654"
+  },
+  {
+    "id": "Perú:Universitario",
+    "name": "Universitario",
+    "country": "Perú",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Universitario"
+    ],
+    "prior": {},
+    "identity": "2685"
+  },
+  {
+    "id": "Perú:UTC Cajamarca",
+    "name": "UTC Cajamarca",
+    "country": "Perú",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "UTC"
+    ],
+    "prior": {},
+    "identity": "10122"
+  },
+  {
+    "id": "Venezuela:Academia Puerto Cabello",
+    "name": "Academia Puerto Cabello",
+    "country": "Venezuela",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Academia Puerto Cabello"
+    ],
+    "prior": {},
+    "identity": "18995"
+  },
+  {
+    "id": "Venezuela:Anzoátegui FC",
+    "name": "Anzoátegui FC",
+    "country": "Venezuela",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Anzoátegui FC"
+    ],
+    "prior": {},
+    "identity": "13783"
+  },
+  {
+    "id": "Venezuela:Carabobo FC",
+    "name": "Carabobo FC",
+    "country": "Venezuela",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Carabobo"
+    ],
+    "prior": {},
+    "identity": "6037"
+  },
+  {
+    "id": "Venezuela:Caracas FC",
+    "name": "Caracas FC",
+    "country": "Venezuela",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Caracas FC"
+    ],
+    "prior": {},
+    "identity": "4811"
+  },
+  {
+    "id": "Venezuela:Deportivo La Guaira",
+    "name": "Deportivo La Guaira",
+    "country": "Venezuela",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Deportivo La Guaira"
+    ],
+    "prior": {},
+    "identity": "17090"
+  },
+  {
+    "id": "Venezuela:Deportivo Táchira",
+    "name": "Deportivo Táchira",
+    "country": "Venezuela",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Deportivo Táchira"
+    ],
+    "prior": {},
+    "identity": "4818"
+  },
+  {
+    "id": "Venezuela:Estudiantes de Mérida",
+    "name": "Estudiantes de Mérida",
+    "country": "Venezuela",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Estudiantes de Mérida"
+    ],
+    "prior": {},
+    "identity": "6038"
+  },
+  {
+    "id": "Venezuela:Metropolitanos FC",
+    "name": "Metropolitanos FC",
+    "country": "Venezuela",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Metropolitanos"
+    ],
+    "prior": {},
+    "identity": "13481"
+  },
+  {
+    "id": "Venezuela:Monagas SC",
+    "name": "Monagas SC",
+    "country": "Venezuela",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Monagas SC"
+    ],
+    "prior": {},
+    "identity": "6041"
+  },
+  {
+    "id": "Venezuela:Portuguesa FC",
+    "name": "Portuguesa FC",
+    "country": "Venezuela",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Portuguesa"
+    ],
+    "prior": {},
+    "identity": "6762"
+  },
+  {
+    "id": "Venezuela:Rayo Zuliano",
+    "name": "Rayo Zuliano",
+    "country": "Venezuela",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Rayo Zuliano"
+    ],
+    "prior": {},
+    "identity": "21850"
+  },
+  {
+    "id": "Venezuela:Trujillanos",
+    "name": "Trujillanos",
+    "country": "Venezuela",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Trujillanos"
+    ],
+    "prior": {},
+    "identity": "5268"
+  },
+  {
+    "id": "Venezuela:Universidad Central",
+    "name": "Universidad Central",
+    "country": "Venezuela",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "UCV FC"
+    ],
+    "prior": {},
+    "identity": "10094"
+  },
+  {
+    "id": "Venezuela:Zamora FC",
+    "name": "Zamora FC",
+    "country": "Venezuela",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Zamora FC"
+    ],
+    "prior": {},
+    "identity": "6763"
+  },
+  {
+    "id": "Bolivia:ABB La Paz",
+    "name": "ABB La Paz",
+    "country": "Bolivia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "ABB"
+    ],
+    "prior": {},
+    "identity": "130875"
+  },
+  {
+    "id": "Bolivia:Always Ready",
+    "name": "Always Ready",
+    "country": "Bolivia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Always Ready"
+    ],
+    "prior": {},
+    "identity": "19425"
+  },
+  {
+    "id": "Bolivia:Aurora",
+    "name": "Aurora",
+    "country": "Bolivia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Aurora"
+    ],
+    "prior": {},
+    "identity": "6046"
+  },
+  {
+    "id": "Bolivia:Blooming",
+    "name": "Blooming",
+    "country": "Bolivia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Blooming"
+    ],
+    "prior": {},
+    "identity": "6047"
+  },
+  {
+    "id": "Bolivia:Bolívar",
+    "name": "Bolívar",
+    "country": "Bolivia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Bolívar"
+    ],
+    "prior": {},
+    "identity": "2681"
+  },
+  {
+    "id": "Bolivia:CDT Real Oruro",
+    "name": "CDT Real Oruro",
+    "country": "Bolivia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Real Oruro"
+    ],
+    "prior": {},
+    "identity": "22523"
+  },
+  {
+    "id": "Bolivia:Guabirá",
+    "name": "Guabirá",
+    "country": "Bolivia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Guabirá"
+    ],
+    "prior": {},
+    "identity": "9497"
+  },
+  {
+    "id": "Bolivia:Gualberto Villarroel San José",
+    "name": "Gualberto Villarroel San José",
+    "country": "Bolivia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "GV San José"
+    ],
+    "prior": {},
+    "identity": "22174"
+  },
+  {
+    "id": "Bolivia:Independiente Petrolero",
+    "name": "Independiente Petrolero",
+    "country": "Bolivia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Independiente Petrolero"
+    ],
+    "prior": {},
+    "identity": "20889"
+  },
+  {
+    "id": "Bolivia:Mineros Potosi",
+    "name": "Mineros Potosi",
+    "country": "Bolivia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Mineros Potosi"
+    ],
+    "prior": {},
+    "identity": "wiki:Bolivia:Mineros Potosi"
+  },
+  {
+    "id": "Bolivia:Nacional Potosí",
+    "name": "Nacional Potosí",
+    "country": "Bolivia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Nacional Potosí"
+    ],
+    "prior": {},
+    "identity": "10311"
+  },
+  {
+    "id": "Bolivia:Oriente Petrolero",
+    "name": "Oriente Petrolero",
+    "country": "Bolivia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Oriente Petrolero"
+    ],
+    "prior": {},
+    "identity": "2682"
+  },
+  {
+    "id": "Bolivia:Real Potosí",
+    "name": "Real Potosí",
+    "country": "Bolivia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Real Potosí"
+    ],
+    "prior": {},
+    "identity": "6051"
+  },
+  {
+    "id": "Bolivia:Real Tomayapo",
+    "name": "Real Tomayapo",
+    "country": "Bolivia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Real Tomayapo"
+    ],
+    "prior": {},
+    "identity": "20890"
+  },
+  {
+    "id": "Bolivia:San Antonio Bulo Bulo",
+    "name": "San Antonio Bulo Bulo",
+    "country": "Bolivia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "San Antonio Bulo Bulo"
+    ],
+    "prior": {},
+    "identity": "22137"
+  },
+  {
+    "id": "Bolivia:The Strongest",
+    "name": "The Strongest",
+    "country": "Bolivia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "The Strongest"
+    ],
+    "prior": {},
+    "identity": "2687"
+  },
+  {
+    "id": "Bolivia:Universitario de Vinto",
+    "name": "Universitario de Vinto",
+    "country": "Bolivia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Universitario de Vinto"
+    ],
+    "prior": {},
+    "identity": "21379"
+  },
+  {
+    "id": "México:Atlante",
+    "name": "Atlante",
+    "country": "México",
+    "conf": "CONCACAF",
+    "aliases": [
+      "Atlante"
+    ],
+    "prior": {},
+    "identity": "226"
+  },
+  {
+    "id": "México:Atlas",
+    "name": "Atlas",
+    "country": "México",
+    "conf": "CONCACAF",
+    "aliases": [
+      "Atlas"
+    ],
+    "prior": {},
+    "identity": "216"
+  },
+  {
+    "id": "México:Atlético San Luis",
+    "name": "Atlético San Luis",
+    "country": "México",
+    "conf": "CONCACAF",
+    "aliases": [
+      "Atlético de San Luis"
+    ],
+    "prior": {},
+    "identity": "15720"
+  },
+  {
+    "id": "México:CD Toluca",
+    "name": "CD Toluca",
+    "country": "México",
+    "conf": "CONCACAF",
+    "aliases": [
+      "Toluca"
+    ],
+    "prior": {
+      "continental": 3,
+      "world": 0
+    },
+    "identity": "223"
+  },
+  {
+    "id": "México:CF América",
+    "name": "CF América",
+    "country": "México",
+    "conf": "CONCACAF",
+    "aliases": [
+      "América"
+    ],
+    "prior": {
+      "continental": 7,
+      "world": 0
+    },
+    "identity": "227"
+  },
+  {
+    "id": "México:Chivas Guadalajara",
+    "name": "Chivas Guadalajara",
+    "country": "México",
+    "conf": "CONCACAF",
+    "aliases": [
+      "Guadalajara"
+    ],
+    "prior": {
+      "continental": 2,
+      "world": 0
+    },
+    "identity": "219"
+  },
+  {
+    "id": "México:Club León",
+    "name": "Club León",
+    "country": "México",
+    "conf": "CONCACAF",
+    "aliases": [
+      "León"
+    ],
+    "prior": {
+      "continental": 1,
+      "world": 0
+    },
+    "identity": "228"
+  },
+  {
+    "id": "México:Club Tijuana",
+    "name": "Club Tijuana",
+    "country": "México",
+    "conf": "CONCACAF",
+    "aliases": [
+      "Tijuana"
+    ],
+    "prior": {},
+    "identity": "10125"
+  },
+  {
+    "id": "México:Cruz Azul",
+    "name": "Cruz Azul",
+    "country": "México",
+    "conf": "CONCACAF",
+    "aliases": [
+      "Cruz Azul"
+    ],
+    "prior": {
+      "continental": 7,
+      "world": 0
+    },
+    "identity": "218"
+  },
+  {
+    "id": "México:FC Juárez",
+    "name": "FC Juárez",
+    "country": "México",
+    "conf": "CONCACAF",
+    "aliases": [
+      "FC Juárez"
+    ],
+    "prior": {},
+    "identity": "17851"
+  },
+  {
+    "id": "México:Monterrey",
+    "name": "Monterrey",
+    "country": "México",
+    "conf": "CONCACAF",
+    "aliases": [
+      "Monterrey"
+    ],
+    "prior": {
+      "continental": 5,
+      "world": 0
+    },
+    "identity": "220"
+  },
+  {
+    "id": "México:Necaxa",
+    "name": "Necaxa",
+    "country": "México",
+    "conf": "CONCACAF",
+    "aliases": [
+      "Necaxa"
+    ],
+    "prior": {},
+    "identity": "229"
+  },
+  {
+    "id": "México:Pachuca CF",
+    "name": "Pachuca CF",
+    "country": "México",
+    "conf": "CONCACAF",
+    "aliases": [
+      "Pachuca"
+    ],
+    "prior": {
+      "continental": 6,
+      "world": 0
+    },
+    "identity": "234"
+  },
+  {
+    "id": "México:Puebla",
+    "name": "Puebla",
+    "country": "México",
+    "conf": "CONCACAF",
+    "aliases": [
+      "Puebla"
+    ],
+    "prior": {},
+    "identity": "231"
+  },
+  {
+    "id": "México:Pumas UNAM",
+    "name": "Pumas UNAM",
+    "country": "México",
+    "conf": "CONCACAF",
+    "aliases": [
+      "Pumas UNAM"
+    ],
+    "prior": {
+      "continental": 3,
+      "world": 0
+    },
+    "identity": "233"
+  },
+  {
+    "id": "México:Querétaro FC",
+    "name": "Querétaro FC",
+    "country": "México",
+    "conf": "CONCACAF",
+    "aliases": [
+      "Querétaro"
+    ],
+    "prior": {},
+    "identity": "222"
+  },
+  {
+    "id": "México:Santos Laguna",
+    "name": "Santos Laguna",
+    "country": "México",
+    "conf": "CONCACAF",
+    "aliases": [
+      "Santos"
+    ],
+    "prior": {},
+    "identity": "225"
+  },
+  {
+    "id": "México:Tigres UANL",
+    "name": "Tigres UANL",
+    "country": "México",
+    "conf": "CONCACAF",
+    "aliases": [
+      "Tigres UANL"
+    ],
+    "prior": {
+      "continental": 1,
+      "world": 0
+    },
+    "identity": "232"
+  },
+  {
+    "id": "Estados Unidos / Canadá:Atlanta United",
+    "name": "Atlanta United",
+    "country": "Estados Unidos / Canadá",
+    "conf": "CONCACAF",
+    "aliases": [
+      "Atlanta United FC"
+    ],
+    "prior": {},
+    "identity": "18418"
+  },
+  {
+    "id": "Estados Unidos / Canadá:Austin FC",
+    "name": "Austin FC",
+    "country": "Estados Unidos / Canadá",
+    "conf": "CONCACAF",
+    "aliases": [
+      "Austin FC"
+    ],
+    "prior": {},
+    "identity": "20906"
+  },
+  {
+    "id": "Estados Unidos / Canadá:CF Montréal",
+    "name": "CF Montréal",
+    "country": "Estados Unidos / Canadá",
+    "conf": "CONCACAF",
+    "aliases": [
+      "CF Montréal"
+    ],
+    "prior": {},
+    "identity": "9720"
+  },
+  {
+    "id": "Estados Unidos / Canadá:Charlotte FC",
+    "name": "Charlotte FC",
+    "country": "Estados Unidos / Canadá",
+    "conf": "CONCACAF",
+    "aliases": [
+      "Charlotte FC"
+    ],
+    "prior": {},
+    "identity": "21300"
+  },
+  {
+    "id": "Estados Unidos / Canadá:Chicago Fire",
+    "name": "Chicago Fire",
+    "country": "Estados Unidos / Canadá",
+    "conf": "CONCACAF",
+    "aliases": [
+      "Chicago Fire FC"
+    ],
+    "prior": {},
+    "identity": "182"
+  },
+  {
+    "id": "Estados Unidos / Canadá:Colorado Rapids",
+    "name": "Colorado Rapids",
+    "country": "Estados Unidos / Canadá",
+    "conf": "CONCACAF",
+    "aliases": [
+      "Colorado Rapids"
+    ],
+    "prior": {},
+    "identity": "184"
+  },
+  {
+    "id": "Estados Unidos / Canadá:Columbus Crew",
+    "name": "Columbus Crew",
+    "country": "Estados Unidos / Canadá",
+    "conf": "CONCACAF",
+    "aliases": [
+      "Columbus Crew"
+    ],
+    "prior": {},
+    "identity": "183"
+  },
+  {
+    "id": "Estados Unidos / Canadá:DC United",
+    "name": "DC United",
+    "country": "Estados Unidos / Canadá",
+    "conf": "CONCACAF",
+    "aliases": [
+      "D.C. United"
+    ],
+    "prior": {
+      "continental": 1,
+      "world": 0
+    },
+    "identity": "193"
+  },
+  {
+    "id": "Estados Unidos / Canadá:FC Cincinnati",
+    "name": "FC Cincinnati",
+    "country": "Estados Unidos / Canadá",
+    "conf": "CONCACAF",
+    "aliases": [
+      "FC Cincinnati"
+    ],
+    "prior": {},
+    "identity": "18267"
+  },
+  {
+    "id": "Estados Unidos / Canadá:FC Dallas",
+    "name": "FC Dallas",
+    "country": "Estados Unidos / Canadá",
+    "conf": "CONCACAF",
+    "aliases": [
+      "FC Dallas"
+    ],
+    "prior": {},
+    "identity": "185"
+  },
+  {
+    "id": "Estados Unidos / Canadá:Houston Dynamo",
+    "name": "Houston Dynamo",
+    "country": "Estados Unidos / Canadá",
+    "conf": "CONCACAF",
+    "aliases": [
+      "Houston Dynamo FC"
+    ],
+    "prior": {},
+    "identity": "6077"
+  },
+  {
+    "id": "Estados Unidos / Canadá:Inter Miami CF",
+    "name": "Inter Miami CF",
+    "country": "Estados Unidos / Canadá",
+    "conf": "CONCACAF",
+    "aliases": [
+      "Inter Miami CF"
+    ],
+    "prior": {},
+    "identity": "20232"
+  },
+  {
+    "id": "Estados Unidos / Canadá:Los Angeles FC",
+    "name": "Los Angeles FC",
+    "country": "Estados Unidos / Canadá",
+    "conf": "CONCACAF",
+    "aliases": [
+      "LAFC"
+    ],
+    "prior": {},
+    "identity": "18966"
+  },
+  {
+    "id": "Estados Unidos / Canadá:Los Angeles Galaxy",
+    "name": "Los Angeles Galaxy",
+    "country": "Estados Unidos / Canadá",
+    "conf": "CONCACAF",
+    "aliases": [
+      "LA Galaxy"
+    ],
+    "prior": {
+      "continental": 1,
+      "world": 0
+    },
+    "identity": "187"
+  },
+  {
+    "id": "Estados Unidos / Canadá:Minnesota United",
+    "name": "Minnesota United",
+    "country": "Estados Unidos / Canadá",
+    "conf": "CONCACAF",
+    "aliases": [
+      "Minnesota United FC"
+    ],
+    "prior": {},
+    "identity": "17362"
+  },
+  {
+    "id": "Estados Unidos / Canadá:Nashville SC",
+    "name": "Nashville SC",
+    "country": "Estados Unidos / Canadá",
+    "conf": "CONCACAF",
+    "aliases": [
+      "Nashville SC"
+    ],
+    "prior": {},
+    "identity": "18986"
+  },
+  {
+    "id": "Estados Unidos / Canadá:New England Revolution",
+    "name": "New England Revolution",
+    "country": "Estados Unidos / Canadá",
+    "conf": "CONCACAF",
+    "aliases": [
+      "New England Revolution"
+    ],
+    "prior": {},
+    "identity": "189"
+  },
+  {
+    "id": "Estados Unidos / Canadá:New York City FC",
+    "name": "New York City FC",
+    "country": "Estados Unidos / Canadá",
+    "conf": "CONCACAF",
+    "aliases": [
+      "New York City FC"
+    ],
+    "prior": {},
+    "identity": "17606"
+  },
+  {
+    "id": "Estados Unidos / Canadá:New York Red Bulls",
+    "name": "New York Red Bulls",
+    "country": "Estados Unidos / Canadá",
+    "conf": "CONCACAF",
+    "aliases": [
+      "Red Bull New York"
+    ],
+    "prior": {},
+    "identity": "190"
+  },
+  {
+    "id": "Estados Unidos / Canadá:Orlando City",
+    "name": "Orlando City",
+    "country": "Estados Unidos / Canadá",
+    "conf": "CONCACAF",
+    "aliases": [
+      "Orlando City SC"
+    ],
+    "prior": {},
+    "identity": "12011"
+  },
+  {
+    "id": "Estados Unidos / Canadá:Philadelphia Union",
+    "name": "Philadelphia Union",
+    "country": "Estados Unidos / Canadá",
+    "conf": "CONCACAF",
+    "aliases": [
+      "Philadelphia Union"
+    ],
+    "prior": {},
+    "identity": "10739"
+  },
+  {
+    "id": "Estados Unidos / Canadá:Portland Timbers",
+    "name": "Portland Timbers",
+    "country": "Estados Unidos / Canadá",
+    "conf": "CONCACAF",
+    "aliases": [
+      "Portland Timbers"
+    ],
+    "prior": {},
+    "identity": "9723"
+  },
+  {
+    "id": "Estados Unidos / Canadá:Real Salt Lake",
+    "name": "Real Salt Lake",
+    "country": "Estados Unidos / Canadá",
+    "conf": "CONCACAF",
+    "aliases": [
+      "Real Salt Lake"
+    ],
+    "prior": {},
+    "identity": "4771"
+  },
+  {
+    "id": "Estados Unidos / Canadá:San Diego FC",
+    "name": "San Diego FC",
+    "country": "Estados Unidos / Canadá",
+    "conf": "CONCACAF",
+    "aliases": [
+      "San Diego FC"
+    ],
+    "prior": {},
+    "identity": "22529"
+  },
+  {
+    "id": "Estados Unidos / Canadá:San Jose Earthquakes",
+    "name": "San Jose Earthquakes",
+    "country": "Estados Unidos / Canadá",
+    "conf": "CONCACAF",
+    "aliases": [
+      "San Jose Earthquakes"
+    ],
+    "prior": {},
+    "identity": "191"
+  },
+  {
+    "id": "Estados Unidos / Canadá:Seattle Sounders FC",
+    "name": "Seattle Sounders FC",
+    "country": "Estados Unidos / Canadá",
+    "conf": "CONCACAF",
+    "aliases": [
+      "Seattle Sounders FC"
+    ],
+    "prior": {
+      "continental": 1,
+      "world": 0
+    },
+    "identity": "9726"
+  },
+  {
+    "id": "Estados Unidos / Canadá:Sporting Kansas City",
+    "name": "Sporting Kansas City",
+    "country": "Estados Unidos / Canadá",
+    "conf": "CONCACAF",
+    "aliases": [
+      "Sporting Kansas City"
+    ],
+    "prior": {},
+    "identity": "186"
+  },
+  {
+    "id": "Estados Unidos / Canadá:St. Louis City SC",
+    "name": "St. Louis City SC",
+    "country": "Estados Unidos / Canadá",
+    "conf": "CONCACAF",
+    "aliases": [
+      "St. Louis CITY SC"
+    ],
+    "prior": {},
+    "identity": "21812"
+  },
+  {
+    "id": "Estados Unidos / Canadá:Toronto FC",
+    "name": "Toronto FC",
+    "country": "Estados Unidos / Canadá",
+    "conf": "CONCACAF",
+    "aliases": [
+      "Toronto FC"
+    ],
+    "prior": {},
+    "identity": "7318"
+  },
+  {
+    "id": "Estados Unidos / Canadá:Vancouver Whitecaps FC",
+    "name": "Vancouver Whitecaps FC",
+    "country": "Estados Unidos / Canadá",
+    "conf": "CONCACAF",
+    "aliases": [
+      "Vancouver Whitecaps"
+    ],
+    "prior": {},
+    "identity": "9727"
+  },
+  {
+    "id": "Egipto:Abu Qir Semad",
+    "name": "Abu Qir Semad",
+    "country": "Egipto",
+    "conf": "CAF",
+    "aliases": [
+      "Abou Qir"
+    ],
+    "prior": {},
+    "identity": "wiki:Egipto:Abou Qir"
+  },
+  {
+    "id": "Egipto:Al-Ahly",
+    "name": "Al-Ahly",
+    "country": "Egipto",
+    "conf": "CAF",
+    "aliases": [
+      "Al Ahly"
+    ],
+    "prior": {
+      "continental": 12,
+      "world": 0
+    },
+    "identity": "wiki:Egipto:Al Ahly"
+  },
+  {
+    "id": "Egipto:Al-Ittihad Al-Sakndary",
+    "name": "Al-Ittihad Al-Sakndary",
+    "country": "Egipto",
+    "conf": "CAF",
+    "aliases": [
+      "Al Ittihad"
+    ],
+    "prior": {},
+    "identity": "wiki:Egipto:Al Ittihad"
+  },
+  {
+    "id": "Egipto:Al-Masry",
+    "name": "Al-Masry",
+    "country": "Egipto",
+    "conf": "CAF",
+    "aliases": [
+      "Al Masry"
+    ],
+    "prior": {},
+    "identity": "wiki:Egipto:Al Masry"
+  },
+  {
+    "id": "Egipto:Al-Mokawloon Al-Arab",
+    "name": "Al-Mokawloon Al-Arab",
+    "country": "Egipto",
+    "conf": "CAF",
+    "aliases": [
+      "Al Mokawloon Al Arab"
+    ],
+    "prior": {},
+    "identity": "wiki:Egipto:Al Mokawloon Al Arab"
+  },
+  {
+    "id": "Egipto:Al Qanah",
+    "name": "Al Qanah",
+    "country": "Egipto",
+    "conf": "CAF",
+    "aliases": [
+      "El Qanah"
+    ],
+    "prior": {},
+    "identity": "wiki:Egipto:El Qanah"
+  },
+  {
+    "id": "Egipto:Asyut Petroleum",
+    "name": "Asyut Petroleum",
+    "country": "Egipto",
+    "conf": "CAF",
+    "aliases": [
+      "Asyut Petroleum"
+    ],
+    "prior": {},
+    "identity": "wiki:Egipto:Asyut Petroleum"
+  },
+  {
+    "id": "Egipto:Ceramica Cleopatra",
+    "name": "Ceramica Cleopatra",
+    "country": "Egipto",
+    "conf": "CAF",
+    "aliases": [
+      "Ceramica Cleopatra"
+    ],
+    "prior": {},
+    "identity": "wiki:Egipto:Ceramica Cleopatra"
+  },
+  {
+    "id": "Egipto:El Gouna",
+    "name": "El Gouna",
+    "country": "Egipto",
+    "conf": "CAF",
+    "aliases": [
+      "El Gouna"
+    ],
+    "prior": {},
+    "identity": "wiki:Egipto:El Gouna"
+  },
+  {
+    "id": "Egipto:ENPPI",
+    "name": "ENPPI",
+    "country": "Egipto",
+    "conf": "CAF",
+    "aliases": [
+      "El Sharkia Enppi"
+    ],
+    "prior": {},
+    "identity": "wiki:Egipto:El Sharkia Enppi"
+  },
+  {
+    "id": "Egipto:Ghazl Al-Mehalla",
+    "name": "Ghazl Al-Mehalla",
+    "country": "Egipto",
+    "conf": "CAF",
+    "aliases": [
+      "Ghazl El Mahalla"
+    ],
+    "prior": {},
+    "identity": "wiki:Egipto:Ghazl El Mahalla"
+  },
+  {
+    "id": "Egipto:Modern Sport FC",
+    "name": "Modern Sport FC",
+    "country": "Egipto",
+    "conf": "CAF",
+    "aliases": [
+      "Modern Sport"
+    ],
+    "prior": {},
+    "identity": "wiki:Egipto:Modern Sport"
+  },
+  {
+    "id": "Egipto:National Bank of Egypt SC",
+    "name": "National Bank of Egypt SC",
+    "country": "Egipto",
+    "conf": "CAF",
+    "aliases": [
+      "National Bank of Egypt"
+    ],
+    "prior": {},
+    "identity": "wiki:Egipto:National Bank of Egypt"
+  },
+  {
+    "id": "Egipto:Petrojet",
+    "name": "Petrojet",
+    "country": "Egipto",
+    "conf": "CAF",
+    "aliases": [
+      "Montakhab El Suez Petrojet"
+    ],
+    "prior": {},
+    "identity": "wiki:Egipto:Montakhab El Suez Petrojet"
+  },
+  {
+    "id": "Egipto:Pyramids FC",
+    "name": "Pyramids FC",
+    "country": "Egipto",
+    "conf": "CAF",
+    "aliases": [
+      "Pyramids"
+    ],
+    "prior": {
+      "continental": 1,
+      "world": 0
+    },
+    "identity": "wiki:Egipto:Pyramids"
+  },
+  {
+    "id": "Egipto:Semouha Club",
+    "name": "Semouha Club",
+    "country": "Egipto",
+    "conf": "CAF",
+    "aliases": [
+      "Smouha"
+    ],
+    "prior": {},
+    "identity": "wiki:Egipto:Smouha"
+  },
+  {
+    "id": "Egipto:Talaea Al-Geish",
+    "name": "Talaea Al-Geish",
+    "country": "Egipto",
+    "conf": "CAF",
+    "aliases": [
+      "Tala'ea El Gaish"
+    ],
+    "prior": {},
+    "identity": "wiki:Egipto:Tala'ea El Gaish"
+  },
+  {
+    "id": "Egipto:Wadi Degla SC",
+    "name": "Wadi Degla SC",
+    "country": "Egipto",
+    "conf": "CAF",
+    "aliases": [
+      "Wadi Degla"
+    ],
+    "prior": {},
+    "identity": "wiki:Egipto:Wadi Degla"
+  },
+  {
+    "id": "Egipto:Zamalek SC",
+    "name": "Zamalek SC",
+    "country": "Egipto",
+    "conf": "CAF",
+    "aliases": [
+      "Zamalek"
+    ],
+    "prior": {
+      "continental": 5,
+      "world": 0
+    },
+    "identity": "wiki:Egipto:Zamalek"
+  },
+  {
+    "id": "Egipto:ZED FC",
+    "name": "ZED FC",
+    "country": "Egipto",
+    "conf": "CAF",
+    "aliases": [
+      "ZED"
+    ],
+    "prior": {},
+    "identity": "wiki:Egipto:ZED"
+  },
+  {
+    "id": "Nigeria:Abia Warriors",
+    "name": "Abia Warriors",
+    "country": "Nigeria",
+    "conf": "CAF",
+    "aliases": [
+      "Abia Warriors"
+    ],
+    "prior": {},
+    "identity": "wiki:Nigeria:Abia Warriors"
+  },
+  {
+    "id": "Nigeria:Barau FC",
+    "name": "Barau FC",
+    "country": "Nigeria",
+    "conf": "CAF",
+    "aliases": [
+      "Barau"
+    ],
+    "prior": {},
+    "identity": "wiki:Nigeria:Barau"
+  },
+  {
+    "id": "Nigeria:Bendel Insurance",
+    "name": "Bendel Insurance",
+    "country": "Nigeria",
+    "conf": "CAF",
+    "aliases": [
+      "Bendel Insurance"
+    ],
+    "prior": {},
+    "identity": "wiki:Nigeria:Bendel Insurance"
+  },
+  {
+    "id": "Nigeria:Doma United",
+    "name": "Doma United",
+    "country": "Nigeria",
+    "conf": "CAF",
+    "aliases": [
+      "Doma United"
+    ],
+    "prior": {},
+    "identity": "wiki:Nigeria:Doma United"
+  },
+  {
+    "id": "Nigeria:Enugu Rangers",
+    "name": "Enugu Rangers",
+    "country": "Nigeria",
+    "conf": "CAF",
+    "aliases": [
+      "Enugu Rangers"
+    ],
+    "prior": {},
+    "identity": "wiki:Nigeria:Enugu Rangers"
+  },
+  {
+    "id": "Nigeria:Enyimba",
+    "name": "Enyimba",
+    "country": "Nigeria",
+    "conf": "CAF",
+    "aliases": [
+      "Enyimba"
+    ],
+    "prior": {
+      "continental": 2,
+      "world": 0
+    },
+    "identity": "wiki:Nigeria:Enyimba"
+  },
+  {
+    "id": "Nigeria:Ikorodu City FC",
+    "name": "Ikorodu City FC",
+    "country": "Nigeria",
+    "conf": "CAF",
+    "aliases": [
+      "Ikorodu City"
+    ],
+    "prior": {},
+    "identity": "wiki:Nigeria:Ikorodu City"
+  },
+  {
+    "id": "Nigeria:Inter Lagos",
+    "name": "Inter Lagos",
+    "country": "Nigeria",
+    "conf": "CAF",
+    "aliases": [
+      "Inter Lagos"
+    ],
+    "prior": {},
+    "identity": "wiki:Nigeria:Inter Lagos"
+  },
+  {
+    "id": "Nigeria:Kano Pillars",
+    "name": "Kano Pillars",
+    "country": "Nigeria",
+    "conf": "CAF",
+    "aliases": [
+      "Kano Pillars"
+    ],
+    "prior": {},
+    "identity": "wiki:Nigeria:Kano Pillars"
+  },
+  {
+    "id": "Nigeria:Katsina United",
+    "name": "Katsina United",
+    "country": "Nigeria",
+    "conf": "CAF",
+    "aliases": [
+      "Katsina United"
+    ],
+    "prior": {},
+    "identity": "wiki:Nigeria:Katsina United"
+  },
+  {
+    "id": "Nigeria:Kun Khalifat FC",
+    "name": "Kun Khalifat FC",
+    "country": "Nigeria",
+    "conf": "CAF",
+    "aliases": [
+      "Kun Khalifat"
+    ],
+    "prior": {},
+    "identity": "wiki:Nigeria:Kun Khalifat"
+  },
+  {
+    "id": "Nigeria:Kwara United",
+    "name": "Kwara United",
+    "country": "Nigeria",
+    "conf": "CAF",
+    "aliases": [
+      "Kwara United"
+    ],
+    "prior": {},
+    "identity": "wiki:Nigeria:Kwara United"
+  },
+  {
+    "id": "Nigeria:Nasarawa United",
+    "name": "Nasarawa United",
+    "country": "Nigeria",
+    "conf": "CAF",
+    "aliases": [
+      "Nasarawa United"
+    ],
+    "prior": {},
+    "identity": "wiki:Nigeria:Nasarawa United"
+  },
+  {
+    "id": "Nigeria:Niger Tornadoes",
+    "name": "Niger Tornadoes",
+    "country": "Nigeria",
+    "conf": "CAF",
+    "aliases": [
+      "Niger Tornadoes"
+    ],
+    "prior": {},
+    "identity": "wiki:Nigeria:Niger Tornadoes"
+  },
+  {
+    "id": "Nigeria:Plateau United",
+    "name": "Plateau United",
+    "country": "Nigeria",
+    "conf": "CAF",
+    "aliases": [
+      "Plateau United"
+    ],
+    "prior": {},
+    "identity": "wiki:Nigeria:Plateau United"
+  },
+  {
+    "id": "Nigeria:Ranchers Bees",
+    "name": "Ranchers Bees",
+    "country": "Nigeria",
+    "conf": "CAF",
+    "aliases": [
+      "Ranchers Bees"
+    ],
+    "prior": {},
+    "identity": "wiki:Nigeria:Ranchers Bees"
+  },
+  {
+    "id": "Nigeria:Rivers United",
+    "name": "Rivers United",
+    "country": "Nigeria",
+    "conf": "CAF",
+    "aliases": [
+      "Rivers United"
+    ],
+    "prior": {},
+    "identity": "wiki:Nigeria:Rivers United"
+  },
+  {
+    "id": "Nigeria:Shooting Stars FC",
+    "name": "Shooting Stars FC",
+    "country": "Nigeria",
+    "conf": "CAF",
+    "aliases": [
+      "Shooting Stars"
+    ],
+    "prior": {},
+    "identity": "wiki:Nigeria:Shooting Stars"
+  },
+  {
+    "id": "Nigeria:Sporting Lagos",
+    "name": "Sporting Lagos",
+    "country": "Nigeria",
+    "conf": "CAF",
+    "aliases": [
+      "Sporting Lagos"
+    ],
+    "prior": {},
+    "identity": "wiki:Nigeria:Sporting Lagos"
+  },
+  {
+    "id": "Nigeria:Warri Wolves",
+    "name": "Warri Wolves",
+    "country": "Nigeria",
+    "conf": "CAF",
+    "aliases": [
+      "Warri Wolves"
+    ],
+    "prior": {},
+    "identity": "wiki:Nigeria:Warri Wolves"
+  },
+  {
+    "id": "RD Congo:AC Rangers",
+    "name": "AC Rangers",
+    "country": "RD Congo",
+    "conf": "CAF",
+    "aliases": [
+      "AC Rangers"
+    ],
+    "prior": {},
+    "identity": "wiki:RD Congo:AC Rangers"
+  },
+  {
+    "id": "RD Congo:AF Anges Verts",
+    "name": "AF Anges Verts",
+    "country": "RD Congo",
+    "conf": "CAF",
+    "aliases": [
+      "AF Anges Verts"
+    ],
+    "prior": {},
+    "identity": "wiki:RD Congo:AF Anges Verts"
+  },
+  {
+    "id": "RD Congo:AS Dauphins Noirs",
+    "name": "AS Dauphins Noirs",
+    "country": "RD Congo",
+    "conf": "CAF",
+    "aliases": [
+      "AS Dauphins noirs"
+    ],
+    "prior": {},
+    "identity": "wiki:RD Congo:AS Dauphins noirs"
+  },
+  {
+    "id": "RD Congo:AS Malole",
+    "name": "AS Malole",
+    "country": "RD Congo",
+    "conf": "CAF",
+    "aliases": [
+      "AS Malole"
+    ],
+    "prior": {},
+    "identity": "wiki:RD Congo:AS Malole"
+  },
+  {
+    "id": "RD Congo:AS New Soger",
+    "name": "AS New Soger",
+    "country": "RD Congo",
+    "conf": "CAF",
+    "aliases": [
+      "AS New Soger"
+    ],
+    "prior": {},
+    "identity": "wiki:RD Congo:AS New Soger"
+  },
+  {
+    "id": "RD Congo:AS Simba Kamikaze",
+    "name": "AS Simba Kamikaze",
+    "country": "RD Congo",
+    "conf": "CAF",
+    "aliases": [
+      "AS Simba"
+    ],
+    "prior": {},
+    "identity": "wiki:RD Congo:AS Simba"
+  },
+  {
+    "id": "RD Congo:AS Vita Club",
+    "name": "AS Vita Club",
+    "country": "RD Congo",
+    "conf": "CAF",
+    "aliases": [
+      "AS Vita Club"
+    ],
+    "prior": {
+      "continental": 1,
+      "world": 0
+    },
+    "identity": "wiki:RD Congo:AS Vita Club"
+  },
+  {
+    "id": "RD Congo:Blessing FC",
+    "name": "Blessing FC",
+    "country": "RD Congo",
+    "conf": "CAF",
+    "aliases": [
+      "Blessing FC"
+    ],
+    "prior": {},
+    "identity": "wiki:RD Congo:Blessing FC"
+  },
+  {
+    "id": "RD Congo:Butras",
+    "name": "Butras",
+    "country": "RD Congo",
+    "conf": "CAF",
+    "aliases": [
+      "AS Butras"
+    ],
+    "prior": {},
+    "identity": "wiki:RD Congo:AS Butras"
+  },
+  {
+    "id": "RD Congo:Céleste FC",
+    "name": "Céleste FC",
+    "country": "RD Congo",
+    "conf": "CAF",
+    "aliases": [
+      "Céleste FC"
+    ],
+    "prior": {},
+    "identity": "wiki:RD Congo:Céleste FC"
+  },
+  {
+    "id": "RD Congo:CS Don Bosco",
+    "name": "CS Don Bosco",
+    "country": "RD Congo",
+    "conf": "CAF",
+    "aliases": [
+      "CS Don Bosco"
+    ],
+    "prior": {},
+    "identity": "wiki:RD Congo:CS Don Bosco"
+  },
+  {
+    "id": "RD Congo:CS Manika",
+    "name": "CS Manika",
+    "country": "RD Congo",
+    "conf": "CAF",
+    "aliases": [
+      "CS Manika"
+    ],
+    "prior": {},
+    "identity": "wiki:RD Congo:CS Manika"
+  },
+  {
+    "id": "RD Congo:Étoile du Congo de Buta",
+    "name": "Étoile du Congo de Buta",
+    "country": "RD Congo",
+    "conf": "CAF",
+    "aliases": [
+      "Étoile du Congo"
+    ],
+    "prior": {},
+    "identity": "wiki:RD Congo:Étoile du Congo"
+  },
+  {
+    "id": "RD Congo:FC Étoile du Kivu",
+    "name": "FC Étoile du Kivu",
+    "country": "RD Congo",
+    "conf": "CAF",
+    "aliases": [
+      "FC Étoile du Kivu"
+    ],
+    "prior": {},
+    "identity": "wiki:RD Congo:FC Étoile du Kivu"
+  },
+  {
+    "id": "RD Congo:FC Mk de Kinshasa",
+    "name": "FC Mk de Kinshasa",
+    "country": "RD Congo",
+    "conf": "CAF",
+    "aliases": [
+      "FC Max Mokey Étanchéité"
+    ],
+    "prior": {},
+    "identity": "wiki:RD Congo:FC Max Mokey Étanchéité"
+  },
+  {
+    "id": "RD Congo:FC St. Eloi Lupopo",
+    "name": "FC St. Eloi Lupopo",
+    "country": "RD Congo",
+    "conf": "CAF",
+    "aliases": [
+      "FC Saint-Éloi Lupopo"
+    ],
+    "prior": {},
+    "identity": "wiki:RD Congo:FC Saint-Éloi Lupopo"
+  },
+  {
+    "id": "RD Congo:FC Tanganyika",
+    "name": "FC Tanganyika",
+    "country": "RD Congo",
+    "conf": "CAF",
+    "aliases": [
+      "FC Tanganyika"
+    ],
+    "prior": {},
+    "identity": "wiki:RD Congo:FC Tanganyika"
+  },
+  {
+    "id": "RD Congo:JSK",
+    "name": "JSK",
+    "country": "RD Congo",
+    "conf": "CAF",
+    "aliases": [
+      "JSK"
+    ],
+    "prior": {},
+    "identity": "snapshot:RD Congo:JSK"
+  },
+  {
+    "id": "RD Congo:Lubumbashi Sport",
+    "name": "Lubumbashi Sport",
+    "country": "RD Congo",
+    "conf": "CAF",
+    "aliases": [
+      "FC Lubumbashi Sport"
+    ],
+    "prior": {},
+    "identity": "wiki:RD Congo:FC Lubumbashi Sport"
+  },
+  {
+    "id": "RD Congo:Maniema Union",
+    "name": "Maniema Union",
+    "country": "RD Congo",
+    "conf": "CAF",
+    "aliases": [
+      "AS Maniema Union"
+    ],
+    "prior": {},
+    "identity": "wiki:RD Congo:AS Maniema Union"
+  },
+  {
+    "id": "RD Congo:New Jak FC",
+    "name": "New Jak FC",
+    "country": "RD Congo",
+    "conf": "CAF",
+    "aliases": [
+      "New Jak FC"
+    ],
+    "prior": {},
+    "identity": "wiki:RD Congo:New Jak FC"
+  },
+  {
+    "id": "RD Congo:Novakin",
+    "name": "Novakin",
+    "country": "RD Congo",
+    "conf": "CAF",
+    "aliases": [
+      "Novakin FC"
+    ],
+    "prior": {},
+    "identity": "wiki:RD Congo:Novakin FC"
+  },
+  {
+    "id": "RD Congo:OC Renaissance",
+    "name": "OC Renaissance",
+    "country": "RD Congo",
+    "conf": "CAF",
+    "aliases": [
+      "FC Renaissance"
+    ],
+    "prior": {},
+    "identity": "wiki:RD Congo:FC Renaissance"
+  },
+  {
+    "id": "RD Congo:Saint-Luc",
+    "name": "Saint-Luc",
+    "country": "RD Congo",
+    "conf": "CAF",
+    "aliases": [
+      "AS Saint-Luc"
+    ],
+    "prior": {},
+    "identity": "wiki:RD Congo:AS Saint-Luc"
+  },
+  {
+    "id": "RD Congo:SM Sanga Balende",
+    "name": "SM Sanga Balende",
+    "country": "RD Congo",
+    "conf": "CAF",
+    "aliases": [
+      "SM Sanga Balende"
+    ],
+    "prior": {},
+    "identity": "wiki:RD Congo:SM Sanga Balende"
+  },
+  {
+    "id": "RD Congo:TP Mazembe",
+    "name": "TP Mazembe",
+    "country": "RD Congo",
+    "conf": "CAF",
+    "aliases": [
+      "TP Mazembe"
+    ],
+    "prior": {
+      "continental": 5,
+      "world": 0
+    },
+    "identity": "wiki:RD Congo:TP Mazembe"
+  },
+  {
+    "id": "Argelia:ASO Chlef",
+    "name": "ASO Chlef",
+    "country": "Argelia",
+    "conf": "CAF",
+    "aliases": [
+      "ASO Chlef"
+    ],
+    "prior": {},
+    "identity": "wiki:Argelia:ASO Chlef"
+  },
+  {
+    "id": "Argelia:CR Belouizdad",
+    "name": "CR Belouizdad",
+    "country": "Argelia",
+    "conf": "CAF",
+    "aliases": [
+      "CR Belouizdad"
+    ],
+    "prior": {},
+    "identity": "wiki:Argelia:CR Belouizdad"
+  },
+  {
+    "id": "Argelia:CS Constantine",
+    "name": "CS Constantine",
+    "country": "Argelia",
+    "conf": "CAF",
+    "aliases": [
+      "CS Constantine"
+    ],
+    "prior": {},
+    "identity": "wiki:Argelia:CS Constantine"
+  },
+  {
+    "id": "Argelia:ES Ben Aknoun",
+    "name": "ES Ben Aknoun",
+    "country": "Argelia",
+    "conf": "CAF",
+    "aliases": [
+      "ES Ben Aknoun"
+    ],
+    "prior": {},
+    "identity": "wiki:Argelia:ES Ben Aknoun"
+  },
+  {
+    "id": "Argelia:ES Sétif",
+    "name": "ES Sétif",
+    "country": "Argelia",
+    "conf": "CAF",
+    "aliases": [
+      "ES Sétif"
+    ],
+    "prior": {
+      "continental": 2,
+      "world": 0
+    },
+    "identity": "wiki:Argelia:ES Sétif"
+  },
+  {
+    "id": "Argelia:JS El Biar",
+    "name": "JS El Biar",
+    "country": "Argelia",
+    "conf": "CAF",
+    "aliases": [
+      "JS El Biar"
+    ],
+    "prior": {},
+    "identity": "wiki:Argelia:JS El Biar"
+  },
+  {
+    "id": "Argelia:JS Kabylie",
+    "name": "JS Kabylie",
+    "country": "Argelia",
+    "conf": "CAF",
+    "aliases": [
+      "JS Kabylie"
+    ],
+    "prior": {
+      "continental": 2,
+      "world": 0
+    },
+    "identity": "wiki:Argelia:JS Kabylie"
+  },
+  {
+    "id": "Argelia:JS Saoura",
+    "name": "JS Saoura",
+    "country": "Argelia",
+    "conf": "CAF",
+    "aliases": [
+      "JS Saoura"
+    ],
+    "prior": {},
+    "identity": "wiki:Argelia:JS Saoura"
+  },
+  {
+    "id": "Argelia:MB Rouisset",
+    "name": "MB Rouisset",
+    "country": "Argelia",
+    "conf": "CAF",
+    "aliases": [
+      "MB Rouissat"
+    ],
+    "prior": {},
+    "identity": "wiki:Argelia:MB Rouissat"
+  },
+  {
+    "id": "Argelia:MC Alger",
+    "name": "MC Alger",
+    "country": "Argelia",
+    "conf": "CAF",
+    "aliases": [
+      "MC Alger"
+    ],
+    "prior": {
+      "continental": 1,
+      "world": 0
+    },
+    "identity": "wiki:Argelia:MC Alger"
+  },
+  {
+    "id": "Argelia:MC Oran",
+    "name": "MC Oran",
+    "country": "Argelia",
+    "conf": "CAF",
+    "aliases": [
+      "MC Oran"
+    ],
+    "prior": {},
+    "identity": "wiki:Argelia:MC Oran"
+  },
+  {
+    "id": "Argelia:Olympique Akbou",
+    "name": "Olympique Akbou",
+    "country": "Argelia",
+    "conf": "CAF",
+    "aliases": [
+      "Olympique Akbou"
+    ],
+    "prior": {},
+    "identity": "wiki:Argelia:Olympique Akbou"
+  },
+  {
+    "id": "Argelia:Témouchent",
+    "name": "Témouchent",
+    "country": "Argelia",
+    "conf": "CAF",
+    "aliases": [
+      "CR Témouchent"
+    ],
+    "prior": {},
+    "identity": "wiki:Argelia:CR Témouchent"
+  },
+  {
+    "id": "Argelia:US Biskra",
+    "name": "US Biskra",
+    "country": "Argelia",
+    "conf": "CAF",
+    "aliases": [
+      "US Biskra"
+    ],
+    "prior": {},
+    "identity": "wiki:Argelia:US Biskra"
+  },
+  {
+    "id": "Argelia:USM Alger",
+    "name": "USM Alger",
+    "country": "Argelia",
+    "conf": "CAF",
+    "aliases": [
+      "USM Alger"
+    ],
+    "prior": {},
+    "identity": "wiki:Argelia:USM Alger"
+  },
+  {
+    "id": "Argelia:USM Khenchela",
+    "name": "USM Khenchela",
+    "country": "Argelia",
+    "conf": "CAF",
+    "aliases": [
+      "USM Khenchela"
+    ],
+    "prior": {},
+    "identity": "wiki:Argelia:USM Khenchela"
+  },
+  {
+    "id": "Sudáfrica:AmaZulu",
+    "name": "AmaZulu",
+    "country": "Sudáfrica",
+    "conf": "CAF",
+    "aliases": [
+      "AmaZulu"
+    ],
+    "prior": {},
+    "identity": "7079"
+  },
+  {
+    "id": "Sudáfrica:Chippa United",
+    "name": "Chippa United",
+    "country": "Sudáfrica",
+    "conf": "CAF",
+    "aliases": [
+      "Chippa United"
+    ],
+    "prior": {},
+    "identity": "11913"
+  },
+  {
+    "id": "Sudáfrica:Durban City",
+    "name": "Durban City",
+    "country": "Sudáfrica",
+    "conf": "CAF",
+    "aliases": [
+      "Durban City"
+    ],
+    "prior": {},
+    "identity": "22348"
+  },
+  {
+    "id": "Sudáfrica:Golden Arrows",
+    "name": "Golden Arrows",
+    "country": "Sudáfrica",
+    "conf": "CAF",
+    "aliases": [
+      "Golden Arrows"
+    ],
+    "prior": {},
+    "identity": "7077"
+  },
+  {
+    "id": "Sudáfrica:Kaizer Chiefs",
+    "name": "Kaizer Chiefs",
+    "country": "Sudáfrica",
+    "conf": "CAF",
+    "aliases": [
+      "Kaizer Chiefs"
+    ],
+    "prior": {},
+    "identity": "7081"
+  },
+  {
+    "id": "Sudáfrica:Kruger United FC",
+    "name": "Kruger United FC",
+    "country": "Sudáfrica",
+    "conf": "CAF",
+    "aliases": [
+      "Kruger United"
+    ],
+    "prior": {},
+    "identity": "22350"
+  },
+  {
+    "id": "Sudáfrica:Mamelodi Sundowns",
+    "name": "Mamelodi Sundowns",
+    "country": "Sudáfrica",
+    "conf": "CAF",
+    "aliases": [
+      "Mamelodi Sundowns"
+    ],
+    "prior": {
+      "continental": 2,
+      "world": 0
+    },
+    "identity": "7084"
+  },
+  {
+    "id": "Sudáfrica:Marumo Gallants FC",
+    "name": "Marumo Gallants FC",
+    "country": "Sudáfrica",
+    "conf": "CAF",
+    "aliases": [
+      "Marumo Gallants"
+    ],
+    "prior": {},
+    "identity": "13317"
+  },
+  {
+    "id": "Sudáfrica:Milford FC Richards Bay",
+    "name": "Milford FC Richards Bay",
+    "country": "Sudáfrica",
+    "conf": "CAF",
+    "aliases": [
+      "Milford FC"
+    ],
+    "prior": {},
+    "identity": "21990"
+  },
+  {
+    "id": "Sudáfrica:Orlando Pirates",
+    "name": "Orlando Pirates",
+    "country": "Sudáfrica",
+    "conf": "CAF",
+    "aliases": [
+      "Orlando Pirates"
+    ],
+    "prior": {
+      "continental": 1,
+      "world": 0
+    },
+    "identity": "7085"
+  },
+  {
+    "id": "Sudáfrica:Polokwane City",
+    "name": "Polokwane City",
+    "country": "Sudáfrica",
+    "conf": "CAF",
+    "aliases": [
+      "Polokwane City FC"
+    ],
+    "prior": {},
+    "identity": "7099"
+  },
+  {
+    "id": "Sudáfrica:Richards Bay FC",
+    "name": "Richards Bay FC",
+    "country": "Sudáfrica",
+    "conf": "CAF",
+    "aliases": [
+      "Richards Bay FC"
+    ],
+    "prior": {},
+    "identity": "18825"
+  },
+  {
+    "id": "Sudáfrica:Sekhukhune United",
+    "name": "Sekhukhune United",
+    "country": "Sudáfrica",
+    "conf": "CAF",
+    "aliases": [
+      "Sekhukhune United FC"
+    ],
+    "prior": {},
+    "identity": "20814"
+  },
+  {
+    "id": "Sudáfrica:Siwelele FC",
+    "name": "Siwelele FC",
+    "country": "Sudáfrica",
+    "conf": "CAF",
+    "aliases": [
+      "Siwelele"
+    ],
+    "prior": {},
+    "identity": "131361"
+  },
+  {
+    "id": "Sudáfrica:Stellenbosch FC",
+    "name": "Stellenbosch FC",
+    "country": "Sudáfrica",
+    "conf": "CAF",
+    "aliases": [
+      "Stellenbosch"
+    ],
+    "prior": {},
+    "identity": "18615"
+  },
+  {
+    "id": "Sudáfrica:TS Galaxy FC",
+    "name": "TS Galaxy FC",
+    "country": "Sudáfrica",
+    "conf": "CAF",
+    "aliases": [
+      "TS Galaxy FC"
+    ],
+    "prior": {},
+    "identity": "19298"
+  },
+  {
+    "id": "Japón:Avispa Fukuoka",
+    "name": "Avispa Fukuoka",
+    "country": "Japón",
+    "conf": "AFC",
+    "aliases": [
+      "Avispa Fukuoka"
+    ],
+    "prior": {},
+    "identity": "7107"
+  },
+  {
+    "id": "Japón:Cerezo Osaka",
+    "name": "Cerezo Osaka",
+    "country": "Japón",
+    "conf": "AFC",
+    "aliases": [
+      "Cerezo Osaka"
+    ],
+    "prior": {},
+    "identity": "7109"
+  },
+  {
+    "id": "Japón:Fagiano Okayama",
+    "name": "Fagiano Okayama",
+    "country": "Japón",
+    "conf": "AFC",
+    "aliases": [
+      "Fagiano Okayama"
+    ],
+    "prior": {},
+    "identity": "22522"
+  },
+  {
+    "id": "Japón:FC Tokyo",
+    "name": "FC Tokyo",
+    "country": "Japón",
+    "conf": "AFC",
+    "aliases": [
+      "FC Tokyo"
+    ],
+    "prior": {},
+    "identity": "3384"
+  },
+  {
+    "id": "Japón:Gamba Osaka",
+    "name": "Gamba Osaka",
+    "country": "Japón",
+    "conf": "AFC",
+    "aliases": [
+      "Gamba Osaka"
+    ],
+    "prior": {
+      "continental": 1,
+      "world": 0
+    },
+    "identity": "7102"
+  },
+  {
+    "id": "Japón:JEF United Chiba",
+    "name": "JEF United Chiba",
+    "country": "Japón",
+    "conf": "AFC",
+    "aliases": [
+      "JEF United Ichihara-Chiba"
+    ],
+    "prior": {
+      "continental": 1,
+      "world": 0
+    },
+    "identity": "7111"
+  },
+  {
+    "id": "Japón:Kashima Antlers",
+    "name": "Kashima Antlers",
+    "country": "Japón",
+    "conf": "AFC",
+    "aliases": [
+      "Kashima Antlers"
+    ],
+    "prior": {
+      "continental": 1,
+      "world": 0
+    },
+    "identity": "7115"
+  },
+  {
+    "id": "Japón:Kashiwa Reysol",
+    "name": "Kashiwa Reysol",
+    "country": "Japón",
+    "conf": "AFC",
+    "aliases": [
+      "Kashiwa Reysol"
+    ],
+    "prior": {},
+    "identity": "7476"
+  },
+  {
+    "id": "Japón:Kawasaki Frontale",
+    "name": "Kawasaki Frontale",
+    "country": "Japón",
+    "conf": "AFC",
+    "aliases": [
+      "Kawasaki Frontale"
+    ],
+    "prior": {},
+    "identity": "7112"
+  },
+  {
+    "id": "Japón:Kyoto Sanga",
+    "name": "Kyoto Sanga",
+    "country": "Japón",
+    "conf": "AFC",
+    "aliases": [
+      "Kyoto Sanga"
+    ],
+    "prior": {},
+    "identity": "21361"
+  },
+  {
+    "id": "Japón:Machida Zelvia",
+    "name": "Machida Zelvia",
+    "country": "Japón",
+    "conf": "AFC",
+    "aliases": [
+      "Machida Zelvia"
+    ],
+    "prior": {},
+    "identity": "22167"
+  },
+  {
+    "id": "Japón:Mito HollyHock",
+    "name": "Mito HollyHock",
+    "country": "Japón",
+    "conf": "AFC",
+    "aliases": [
+      "Mito Hollyhock"
+    ],
+    "prior": {},
+    "identity": "131701"
+  },
+  {
+    "id": "Japón:Nagoya Grampus",
+    "name": "Nagoya Grampus",
+    "country": "Japón",
+    "conf": "AFC",
+    "aliases": [
+      "Nagoya Grampus"
+    ],
+    "prior": {},
+    "identity": "7108"
+  },
+  {
+    "id": "Japón:Sanfrecce Hiroshima",
+    "name": "Sanfrecce Hiroshima",
+    "country": "Japón",
+    "conf": "AFC",
+    "aliases": [
+      "Sanfrecce Hiroshima"
+    ],
+    "prior": {},
+    "identity": "7114"
+  },
+  {
+    "id": "Japón:Shimizu S-Pulse",
+    "name": "Shimizu S-Pulse",
+    "country": "Japón",
+    "conf": "AFC",
+    "aliases": [
+      "Shimizu S-Pulse"
+    ],
+    "prior": {},
+    "identity": "7104"
+  },
+  {
+    "id": "Japón:Tokyo Verdy",
+    "name": "Tokyo Verdy",
+    "country": "Japón",
+    "conf": "AFC",
+    "aliases": [
+      "Tokyo Verdy 1969"
+    ],
+    "prior": {
+      "continental": 1,
+      "world": 0
+    },
+    "identity": "3393"
+  },
+  {
+    "id": "Japón:Urawa Red Diamonds",
+    "name": "Urawa Red Diamonds",
+    "country": "Japón",
+    "conf": "AFC",
+    "aliases": [
+      "Urawa Red Diamonds"
+    ],
+    "prior": {
+      "continental": 3,
+      "world": 0
+    },
+    "identity": "3385"
+  },
+  {
+    "id": "Japón:V-Varen Nagasaki",
+    "name": "V-Varen Nagasaki",
+    "country": "Japón",
+    "conf": "AFC",
+    "aliases": [
+      "V-Varen Nagasaki"
+    ],
+    "prior": {},
+    "identity": "19001"
+  },
+  {
+    "id": "Japón:Vissel Kobe",
+    "name": "Vissel Kobe",
+    "country": "Japón",
+    "conf": "AFC",
+    "aliases": [
+      "Vissel Kobe"
+    ],
+    "prior": {},
+    "identity": "7477"
+  },
+  {
+    "id": "Japón:Yokohama F. Marinos",
+    "name": "Yokohama F. Marinos",
+    "country": "Japón",
+    "conf": "AFC",
+    "aliases": [
+      "Yokohama F. Marinos"
+    ],
+    "prior": {},
+    "identity": "7116"
+  },
+  {
+    "id": "Arabia Saudita:Abha Club",
+    "name": "Abha Club",
+    "country": "Arabia Saudita",
+    "conf": "AFC",
+    "aliases": [
+      "Abha"
+    ],
+    "prior": {},
+    "identity": "21833"
+  },
+  {
+    "id": "Arabia Saudita:Al-Ahli Jeddah",
+    "name": "Al-Ahli Jeddah",
+    "country": "Arabia Saudita",
+    "conf": "AFC",
+    "aliases": [
+      "Al Ahli"
+    ],
+    "prior": {
+      "continental": 2,
+      "world": 0
+    },
+    "identity": "8346"
+  },
+  {
+    "id": "Arabia Saudita:Al-Diriyah",
+    "name": "Al-Diriyah",
+    "country": "Arabia Saudita",
+    "conf": "AFC",
+    "aliases": [
+      "Al Diriyah"
+    ],
+    "prior": {},
+    "identity": "131746"
+  },
+  {
+    "id": "Arabia Saudita:Al-Ettifaq",
+    "name": "Al-Ettifaq",
+    "country": "Arabia Saudita",
+    "conf": "AFC",
+    "aliases": [
+      "Al Ettifaq"
+    ],
+    "prior": {},
+    "identity": "8363"
+  },
+  {
+    "id": "Arabia Saudita:Al-Faisaly",
+    "name": "Al-Faisaly",
+    "country": "Arabia Saudita",
+    "conf": "AFC",
+    "aliases": [
+      "Al Faisaly"
+    ],
+    "prior": {},
+    "identity": "21446"
+  },
+  {
+    "id": "Arabia Saudita:Al-Fateh",
+    "name": "Al-Fateh",
+    "country": "Arabia Saudita",
+    "conf": "AFC",
+    "aliases": [
+      "Al Fateh"
+    ],
+    "prior": {},
+    "identity": "13033"
+  },
+  {
+    "id": "Arabia Saudita:Al Feiha",
+    "name": "Al Feiha",
+    "country": "Arabia Saudita",
+    "conf": "AFC",
+    "aliases": [
+      "Al Fayha"
+    ],
+    "prior": {},
+    "identity": "21827"
+  },
+  {
+    "id": "Arabia Saudita:Al Hazm",
+    "name": "Al Hazm",
+    "country": "Arabia Saudita",
+    "conf": "AFC",
+    "aliases": [
+      "Al Hazem"
+    ],
+    "prior": {},
+    "identity": "21964"
+  },
+  {
+    "id": "Arabia Saudita:Al-Hilal",
+    "name": "Al-Hilal",
+    "country": "Arabia Saudita",
+    "conf": "AFC",
+    "aliases": [
+      "Al Hilal"
+    ],
+    "prior": {
+      "continental": 4,
+      "world": 0
+    },
+    "identity": "929"
+  },
+  {
+    "id": "Arabia Saudita:Al-Ittihad",
+    "name": "Al-Ittihad",
+    "country": "Arabia Saudita",
+    "conf": "AFC",
+    "aliases": [
+      "Al Ittihad"
+    ],
+    "prior": {
+      "continental": 2,
+      "world": 0
+    },
+    "identity": "2276"
+  },
+  {
+    "id": "Arabia Saudita:Al Kholood Club",
+    "name": "Al Kholood Club",
+    "country": "Arabia Saudita",
+    "conf": "AFC",
+    "aliases": [
+      "Al Kholood"
+    ],
+    "prior": {},
+    "identity": "22028"
+  },
+  {
+    "id": "Arabia Saudita:Al-Nassr",
+    "name": "Al-Nassr",
+    "country": "Arabia Saudita",
+    "conf": "AFC",
+    "aliases": [
+      "Al Nassr"
+    ],
+    "prior": {},
+    "identity": "817"
+  },
+  {
+    "id": "Arabia Saudita:Al-Qadisiyah FC",
+    "name": "Al-Qadisiyah FC",
+    "country": "Arabia Saudita",
+    "conf": "AFC",
+    "aliases": [
+      "Al Qadsiah"
+    ],
+    "prior": {},
+    "identity": "22022"
+  },
+  {
+    "id": "Arabia Saudita:Al Riyadh SC",
+    "name": "Al Riyadh SC",
+    "country": "Arabia Saudita",
+    "conf": "AFC",
+    "aliases": [
+      "Al Riyadh"
+    ],
+    "prior": {},
+    "identity": "21965"
+  },
+  {
+    "id": "Arabia Saudita:Al-Shabab",
+    "name": "Al-Shabab",
+    "country": "Arabia Saudita",
+    "conf": "AFC",
+    "aliases": [
+      "Al Shabab"
+    ],
+    "prior": {},
+    "identity": "793"
+  },
+  {
+    "id": "Arabia Saudita:Al-Taawoun FC",
+    "name": "Al-Taawoun FC",
+    "country": "Arabia Saudita",
+    "conf": "AFC",
+    "aliases": [
+      "Al Taawoun"
+    ],
+    "prior": {},
+    "identity": "18459"
+  },
+  {
+    "id": "Arabia Saudita:Khaleej FC",
+    "name": "Khaleej FC",
+    "country": "Arabia Saudita",
+    "conf": "AFC",
+    "aliases": [
+      "Al Khaleej"
+    ],
+    "prior": {},
+    "identity": "21829"
+  },
+  {
+    "id": "Arabia Saudita:Neom SC",
+    "name": "Neom SC",
+    "country": "Arabia Saudita",
+    "conf": "AFC",
+    "aliases": [
+      "Neom SC"
+    ],
+    "prior": {},
+    "identity": "130899"
+  },
+  {
+    "id": "Corea del Sur:Bucheon FC 1995",
+    "name": "Bucheon FC 1995",
+    "country": "Corea del Sur",
+    "conf": "AFC",
+    "aliases": [
+      "Bucheon FC 1995"
+    ],
+    "prior": {},
+    "identity": "wiki:Corea del Sur:Bucheon FC 1995"
+  },
+  {
+    "id": "Corea del Sur:Daejeon Citizen",
+    "name": "Daejeon Citizen",
+    "country": "Corea del Sur",
+    "conf": "AFC",
+    "aliases": [
+      "Daejeon Hana Citizen"
+    ],
+    "prior": {},
+    "identity": "wiki:Corea del Sur:Daejeon Hana Citizen"
+  },
+  {
+    "id": "Corea del Sur:FC Anyang",
+    "name": "FC Anyang",
+    "country": "Corea del Sur",
+    "conf": "AFC",
+    "aliases": [
+      "FC Anyang"
+    ],
+    "prior": {},
+    "identity": "wiki:Corea del Sur:FC Anyang"
+  },
+  {
+    "id": "Corea del Sur:FC Seoul",
+    "name": "FC Seoul",
+    "country": "Corea del Sur",
+    "conf": "AFC",
+    "aliases": [
+      "FC Seoul"
+    ],
+    "prior": {},
+    "identity": "wiki:Corea del Sur:FC Seoul"
+  },
+  {
+    "id": "Corea del Sur:Gangwon FC",
+    "name": "Gangwon FC",
+    "country": "Corea del Sur",
+    "conf": "AFC",
+    "aliases": [
+      "Gangwon FC"
+    ],
+    "prior": {},
+    "identity": "wiki:Corea del Sur:Gangwon FC"
+  },
+  {
+    "id": "Corea del Sur:Gimcheon Sangmu",
+    "name": "Gimcheon Sangmu",
+    "country": "Corea del Sur",
+    "conf": "AFC",
+    "aliases": [
+      "Gimcheon Sangmu"
+    ],
+    "prior": {},
+    "identity": "wiki:Corea del Sur:Gimcheon Sangmu"
+  },
+  {
+    "id": "Corea del Sur:Gwangju FC",
+    "name": "Gwangju FC",
+    "country": "Corea del Sur",
+    "conf": "AFC",
+    "aliases": [
+      "Gwangju FC"
+    ],
+    "prior": {},
+    "identity": "wiki:Corea del Sur:Gwangju FC"
+  },
+  {
+    "id": "Corea del Sur:Incheon United",
+    "name": "Incheon United",
+    "country": "Corea del Sur",
+    "conf": "AFC",
+    "aliases": [
+      "Incheon United"
+    ],
+    "prior": {},
+    "identity": "wiki:Corea del Sur:Incheon United"
+  },
+  {
+    "id": "Corea del Sur:Jeju United",
+    "name": "Jeju United",
+    "country": "Corea del Sur",
+    "conf": "AFC",
+    "aliases": [
+      "Jeju SK"
+    ],
+    "prior": {},
+    "identity": "wiki:Corea del Sur:Jeju SK"
+  },
+  {
+    "id": "Corea del Sur:Jeonbuk Hyundai Motors",
+    "name": "Jeonbuk Hyundai Motors",
+    "country": "Corea del Sur",
+    "conf": "AFC",
+    "aliases": [
+      "Jeonbuk Hyundai Motors"
+    ],
+    "prior": {
+      "continental": 2,
+      "world": 0
+    },
+    "identity": "wiki:Corea del Sur:Jeonbuk Hyundai Motors"
+  },
+  {
+    "id": "Corea del Sur:Pohang Steelers",
+    "name": "Pohang Steelers",
+    "country": "Corea del Sur",
+    "conf": "AFC",
+    "aliases": [
+      "Pohang Steelers"
+    ],
+    "prior": {
+      "continental": 3,
+      "world": 0
+    },
+    "identity": "wiki:Corea del Sur:Pohang Steelers"
+  },
+  {
+    "id": "Corea del Sur:Seoul E-Land FC",
+    "name": "Seoul E-Land FC",
+    "country": "Corea del Sur",
+    "conf": "AFC",
+    "aliases": [
+      "Seoul E-Land"
+    ],
+    "prior": {},
+    "identity": "wiki:Corea del Sur:Seoul E-Land"
+  },
+  {
+    "id": "Corea del Sur:Ulsan Hyundai Horang-i",
+    "name": "Ulsan Hyundai Horang-i",
+    "country": "Corea del Sur",
+    "conf": "AFC",
+    "aliases": [
+      "Ulsan HD"
+    ],
+    "prior": {
+      "continental": 2,
+      "world": 0
+    },
+    "identity": "wiki:Corea del Sur:Ulsan HD"
+  },
+  {
+    "id": "Australia / Nueva Zelanda:Adelaide United",
+    "name": "Adelaide United",
+    "country": "Australia / Nueva Zelanda",
+    "conf": "AFC",
+    "aliases": [
+      "Adelaide United FC"
+    ],
+    "prior": {},
+    "identity": "5321"
+  },
+  {
+    "id": "Australia / Nueva Zelanda:Auckland FC",
+    "name": "Auckland FC",
+    "country": "Australia / Nueva Zelanda",
+    "conf": "AFC",
+    "aliases": [
+      "Auckland FC"
+    ],
+    "prior": {},
+    "identity": "22344"
+  },
+  {
+    "id": "Australia / Nueva Zelanda:Brisbane Roar",
+    "name": "Brisbane Roar",
+    "country": "Australia / Nueva Zelanda",
+    "conf": "AFC",
+    "aliases": [
+      "Brisbane Roar FC"
+    ],
+    "prior": {},
+    "identity": "5326"
+  },
+  {
+    "id": "Australia / Nueva Zelanda:Central Coast Mariners",
+    "name": "Central Coast Mariners",
+    "country": "Australia / Nueva Zelanda",
+    "conf": "AFC",
+    "aliases": [
+      "Central Coast Mariners FC"
+    ],
+    "prior": {},
+    "identity": "5325"
+  },
+  {
+    "id": "Australia / Nueva Zelanda:Macarthur FC",
+    "name": "Macarthur FC",
+    "country": "Australia / Nueva Zelanda",
+    "conf": "AFC",
+    "aliases": [
+      "Macarthur FC"
+    ],
+    "prior": {},
+    "identity": "19340"
+  },
+  {
+    "id": "Australia / Nueva Zelanda:Melbourne City",
+    "name": "Melbourne City",
+    "country": "Australia / Nueva Zelanda",
+    "conf": "AFC",
+    "aliases": [
+      "Melbourne City FC"
+    ],
+    "prior": {},
+    "identity": "11143"
+  },
+  {
+    "id": "Australia / Nueva Zelanda:Melbourne Victory",
+    "name": "Melbourne Victory",
+    "country": "Australia / Nueva Zelanda",
+    "conf": "AFC",
+    "aliases": [
+      "Melbourne Victory"
+    ],
+    "prior": {},
+    "identity": "5328"
+  },
+  {
+    "id": "Australia / Nueva Zelanda:Newcastle United Jets",
+    "name": "Newcastle United Jets",
+    "country": "Australia / Nueva Zelanda",
+    "conf": "AFC",
+    "aliases": [
+      "Newcastle Jets"
+    ],
+    "prior": {},
+    "identity": "5323"
+  },
+  {
+    "id": "Australia / Nueva Zelanda:Perth Glory",
+    "name": "Perth Glory",
+    "country": "Australia / Nueva Zelanda",
+    "conf": "AFC",
+    "aliases": [
+      "Perth Glory FC"
+    ],
+    "prior": {},
+    "identity": "5322"
+  },
+  {
+    "id": "Australia / Nueva Zelanda:Sydney FC",
+    "name": "Sydney FC",
+    "country": "Australia / Nueva Zelanda",
+    "conf": "AFC",
+    "aliases": [
+      "Sydney FC"
+    ],
+    "prior": {},
+    "identity": "5327"
+  },
+  {
+    "id": "Australia / Nueva Zelanda:Wellington Phoenix",
+    "name": "Wellington Phoenix",
+    "country": "Australia / Nueva Zelanda",
+    "conf": "AFC",
+    "aliases": [
+      "Wellington Phoenix"
+    ],
+    "prior": {},
+    "identity": "8352"
+  },
+  {
+    "id": "Australia / Nueva Zelanda:Western Sydney Wanderers",
+    "name": "Western Sydney Wanderers",
+    "country": "Australia / Nueva Zelanda",
+    "conf": "AFC",
+    "aliases": [
+      "Western Sydney Wanderers FC"
+    ],
+    "prior": {
+      "continental": 1,
+      "world": 0
+    },
+    "identity": "13696"
+  },
+  {
+    "id": "Emiratos Árabes Unidos:Ajman Club",
+    "name": "Ajman Club",
+    "country": "Emiratos Árabes Unidos",
+    "conf": "AFC",
+    "aliases": [
+      "Ajman"
+    ],
+    "prior": {},
+    "identity": "wiki:Emiratos Árabes Unidos:Ajman"
+  },
+  {
+    "id": "Emiratos Árabes Unidos:Al Ain FC",
+    "name": "Al Ain FC",
+    "country": "Emiratos Árabes Unidos",
+    "conf": "AFC",
+    "aliases": [
+      "Al Ain"
+    ],
+    "prior": {
+      "continental": 2,
+      "world": 0
+    },
+    "identity": "wiki:Emiratos Árabes Unidos:Al Ain"
+  },
+  {
+    "id": "Emiratos Árabes Unidos:Al Dhafra",
+    "name": "Al Dhafra",
+    "country": "Emiratos Árabes Unidos",
+    "conf": "AFC",
+    "aliases": [
+      "Al Dhafra"
+    ],
+    "prior": {},
+    "identity": "wiki:Emiratos Árabes Unidos:Al Dhafra"
+  },
+  {
+    "id": "Emiratos Árabes Unidos:Al-Jazira",
+    "name": "Al-Jazira",
+    "country": "Emiratos Árabes Unidos",
+    "conf": "AFC",
+    "aliases": [
+      "Al Jazira"
+    ],
+    "prior": {},
+    "identity": "wiki:Emiratos Árabes Unidos:Al Jazira"
+  },
+  {
+    "id": "Emiratos Árabes Unidos:Al-Nasr",
+    "name": "Al-Nasr",
+    "country": "Emiratos Árabes Unidos",
+    "conf": "AFC",
+    "aliases": [
+      "Al Nasr"
+    ],
+    "prior": {},
+    "identity": "wiki:Emiratos Árabes Unidos:Al Nasr"
+  },
+  {
+    "id": "Emiratos Árabes Unidos:Al-Wahda",
+    "name": "Al-Wahda",
+    "country": "Emiratos Árabes Unidos",
+    "conf": "AFC",
+    "aliases": [
+      "Al Wahda"
+    ],
+    "prior": {},
+    "identity": "wiki:Emiratos Árabes Unidos:Al Wahda"
+  },
+  {
+    "id": "Emiratos Árabes Unidos:Al Wasl",
+    "name": "Al Wasl",
+    "country": "Emiratos Árabes Unidos",
+    "conf": "AFC",
+    "aliases": [
+      "Al Wasl"
+    ],
+    "prior": {},
+    "identity": "wiki:Emiratos Árabes Unidos:Al Wasl"
+  },
+  {
+    "id": "Emiratos Árabes Unidos:Baniyas",
+    "name": "Baniyas",
+    "country": "Emiratos Árabes Unidos",
+    "conf": "AFC",
+    "aliases": [
+      "Baniyas"
+    ],
+    "prior": {},
+    "identity": "wiki:Emiratos Árabes Unidos:Baniyas"
+  },
+  {
+    "id": "Emiratos Árabes Unidos:Dubai United",
+    "name": "Dubai United",
+    "country": "Emiratos Árabes Unidos",
+    "conf": "AFC",
+    "aliases": [
+      "United"
+    ],
+    "prior": {},
+    "identity": "wiki:Emiratos Árabes Unidos:United"
+  },
+  {
+    "id": "Emiratos Árabes Unidos:Hatta Club",
+    "name": "Hatta Club",
+    "country": "Emiratos Árabes Unidos",
+    "conf": "AFC",
+    "aliases": [
+      "Hatta"
+    ],
+    "prior": {},
+    "identity": "wiki:Emiratos Árabes Unidos:Hatta"
+  },
+  {
+    "id": "Emiratos Árabes Unidos:Kalba FC",
+    "name": "Kalba FC",
+    "country": "Emiratos Árabes Unidos",
+    "conf": "AFC",
+    "aliases": [
+      "Kalba"
+    ],
+    "prior": {},
+    "identity": "wiki:Emiratos Árabes Unidos:Kalba"
+  },
+  {
+    "id": "Emiratos Árabes Unidos:Khor Fakkan Club",
+    "name": "Khor Fakkan Club",
+    "country": "Emiratos Árabes Unidos",
+    "conf": "AFC",
+    "aliases": [
+      "Khor Fakkan"
+    ],
+    "prior": {},
+    "identity": "wiki:Emiratos Árabes Unidos:Khor Fakkan"
+  },
+  {
+    "id": "Emiratos Árabes Unidos:Shabab Al Ahli Dubai",
+    "name": "Shabab Al Ahli Dubai",
+    "country": "Emiratos Árabes Unidos",
+    "conf": "AFC",
+    "aliases": [
+      "Shabab Al Ahli"
+    ],
+    "prior": {},
+    "identity": "wiki:Emiratos Árabes Unidos:Shabab Al Ahli"
+  },
+  {
+    "id": "Emiratos Árabes Unidos:Sharjah FC",
+    "name": "Sharjah FC",
+    "country": "Emiratos Árabes Unidos",
+    "conf": "AFC",
+    "aliases": [
+      "Sharjah"
+    ],
+    "prior": {},
+    "identity": "wiki:Emiratos Árabes Unidos:Sharjah"
+  },
+  {
+    "id": "Nueva Zelanda:Auckland City",
+    "name": "Auckland City",
+    "country": "Nueva Zelanda",
+    "conf": "OFC",
+    "aliases": [
+      "Auckland City"
+    ],
+    "prior": {
+      "continental": 14,
+      "world": 0
+    },
+    "identity": "wiki:Nueva Zelanda:Auckland City"
+  },
+  {
+    "id": "Nueva Zelanda:Auckland FC 2",
+    "name": "Auckland FC 2",
+    "country": "Nueva Zelanda",
+    "conf": "OFC",
+    "aliases": [
+      "Auckland FC Reserves"
+    ],
+    "prior": {},
+    "identity": "wiki:Nueva Zelanda:Auckland FC Reserves"
+  },
+  {
+    "id": "Nueva Zelanda:Auckland United",
+    "name": "Auckland United",
+    "country": "Nueva Zelanda",
+    "conf": "OFC",
+    "aliases": [
+      "Auckland United"
+    ],
+    "prior": {},
+    "identity": "wiki:Nueva Zelanda:Auckland United"
+  },
+  {
+    "id": "Nueva Zelanda:Birkenhead United",
+    "name": "Birkenhead United",
+    "country": "Nueva Zelanda",
+    "conf": "OFC",
+    "aliases": [
+      "Birkenhead United"
+    ],
+    "prior": {},
+    "identity": "wiki:Nueva Zelanda:Birkenhead United"
+  },
+  {
+    "id": "Nueva Zelanda:Cashmere Technical",
+    "name": "Cashmere Technical",
+    "country": "Nueva Zelanda",
+    "conf": "OFC",
+    "aliases": [
+      "Cashmere Technical"
+    ],
+    "prior": {},
+    "identity": "wiki:Nueva Zelanda:Cashmere Technical"
+  },
+  {
+    "id": "Nueva Zelanda:Eastern Suburbs",
+    "name": "Eastern Suburbs",
+    "country": "Nueva Zelanda",
+    "conf": "OFC",
+    "aliases": [
+      "Eastern Suburbs"
+    ],
+    "prior": {},
+    "identity": "wiki:Nueva Zelanda:Eastern Suburbs"
+  },
+  {
+    "id": "Nueva Zelanda:Ferrymead Bays",
+    "name": "Ferrymead Bays",
+    "country": "Nueva Zelanda",
+    "conf": "OFC",
+    "aliases": [
+      "Ferrymead Bays"
+    ],
+    "prior": {},
+    "identity": "wiki:Nueva Zelanda:Ferrymead Bays"
+  },
+  {
+    "id": "Nueva Zelanda:Miramar",
+    "name": "Miramar",
+    "country": "Nueva Zelanda",
+    "conf": "OFC",
+    "aliases": [
+      "Miramar Rangers"
+    ],
+    "prior": {},
+    "identity": "wiki:Nueva Zelanda:Miramar Rangers"
+  },
+  {
+    "id": "Nueva Zelanda:Napier City Rovers",
+    "name": "Napier City Rovers",
+    "country": "Nueva Zelanda",
+    "conf": "OFC",
+    "aliases": [
+      "Napier City Rovers"
+    ],
+    "prior": {},
+    "identity": "wiki:Nueva Zelanda:Napier City Rovers"
+  },
+  {
+    "id": "Nueva Zelanda:Wellington Olympic",
+    "name": "Wellington Olympic",
+    "country": "Nueva Zelanda",
+    "conf": "OFC",
+    "aliases": [
+      "Wellington Olympic"
+    ],
+    "prior": {
+      "continental": 0,
+      "world": 0
+    },
+    "identity": "wiki:Nueva Zelanda:Wellington Olympic"
+  },
+  {
+    "id": "Nueva Zelanda:Wellington Phoenix II",
+    "name": "Wellington Phoenix II",
+    "country": "Nueva Zelanda",
+    "conf": "OFC",
+    "aliases": [
+      "Wellington Phoenix Reserves"
+    ],
+    "prior": {},
+    "identity": "wiki:Nueva Zelanda:Wellington Phoenix Reserves"
+  },
+  {
+    "id": "Uruguay:Albion",
+    "name": "Albion",
+    "country": "Uruguay",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Albion FC"
+    ],
+    "prior": {},
+    "identity": "21403"
+  },
+  {
+    "id": "Uruguay:Wanderers",
+    "name": "Wanderers",
+    "country": "Uruguay",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Montevideo Wanderers"
+    ],
+    "prior": {},
+    "identity": "5501"
+  },
+  {
+    "id": "Argentina:Godoy Cruz",
+    "name": "Godoy Cruz",
+    "country": "Argentina",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Godoy Cruz Antonio Tomba"
+    ],
+    "prior": {},
+    "identity": "6756"
+  },
+  {
+    "id": "Brasil:Fortaleza",
+    "name": "Fortaleza",
+    "country": "Brasil",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Fortaleza"
+    ],
+    "prior": {},
+    "identity": "6272"
+  },
+  {
+    "id": "Brasil:Juventude",
+    "name": "Juventude",
+    "country": "Brasil",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Juventude"
+    ],
+    "prior": {},
+    "identity": "6270"
+  },
+  {
+    "id": "Brasil:Novorizontino",
+    "name": "Novorizontino",
+    "country": "Brasil",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Novorizontino"
+    ],
+    "prior": {},
+    "identity": "18127"
+  },
+  {
+    "id": "Brasil:Vila Nova",
+    "name": "Vila Nova",
+    "country": "Brasil",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Vila Nova"
+    ],
+    "prior": {},
+    "identity": "9973"
+  },
+  {
+    "id": "Chile:Cobreloa",
+    "name": "Cobreloa",
+    "country": "Chile",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Cobreloa"
+    ],
+    "prior": {},
+    "identity": "wiki:Chile:Cobreloa"
+  },
+  {
+    "id": "Chile:San Luis de Quillota",
+    "name": "San Luis de Quillota",
+    "country": "Chile",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "San Luis"
+    ],
+    "prior": {},
+    "identity": "wiki:Chile:San Luis"
+  },
+  {
+    "id": "Paraguay:Deportivo Santaní",
+    "name": "Deportivo Santaní",
+    "country": "Paraguay",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Deportivo Santaní"
+    ],
+    "prior": {},
+    "identity": "wiki:Paraguay:Deportivo Santaní"
+  },
+  {
+    "id": "Paraguay:General Caballero JLM",
+    "name": "General Caballero JLM",
+    "country": "Paraguay",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "General Caballero (JLM)"
+    ],
+    "prior": {},
+    "identity": "wiki:Paraguay:General Caballero (JLM)"
+  },
+  {
+    "id": "Colombia:Real Cartagena",
+    "name": "Real Cartagena",
+    "country": "Colombia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Real Cartagena"
+    ],
+    "prior": {},
+    "identity": "wiki:Colombia:Real Cartagena"
+  },
+  {
+    "id": "Colombia:Deportes Quindío",
+    "name": "Deportes Quindío",
+    "country": "Colombia",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Deportes Quindío"
+    ],
+    "prior": {},
+    "identity": "wiki:Colombia:Deportes Quindío"
+  },
+  {
+    "id": "Perú:Carlos A. Mannucci",
+    "name": "Carlos A. Mannucci",
+    "country": "Perú",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Carlos A. Mannucci"
+    ],
+    "prior": {},
+    "identity": "wiki:Perú:Carlos A. Mannucci"
+  },
+  {
+    "id": "Perú:Universidad San Martín",
+    "name": "Universidad San Martín",
+    "country": "Perú",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Universidad San Martín"
+    ],
+    "prior": {},
+    "identity": "wiki:Perú:Universidad San Martín"
+  },
+  {
+    "id": "Ecuador:Atlético FC",
+    "name": "Atlético FC",
+    "country": "Ecuador",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Atlético Rojiblanco"
+    ],
+    "prior": {},
+    "identity": "wiki:Ecuador:Atlético Rojiblanco"
+  },
+  {
+    "id": "Ecuador:Barcelona SC",
+    "name": "Barcelona SC",
+    "country": "Ecuador",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Barcelona SC"
+    ],
+    "prior": {},
+    "identity": "2686"
+  },
+  {
+    "id": "Ecuador:Emelec",
+    "name": "Emelec",
+    "country": "Ecuador",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Emelec"
+    ],
+    "prior": {},
+    "identity": "2668"
+  },
+  {
+    "id": "Ecuador:Guayaquil City",
+    "name": "Guayaquil City",
+    "country": "Ecuador",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Guayaquil City FC"
+    ],
+    "prior": {},
+    "identity": "11124"
+  },
+  {
+    "id": "Ecuador:Aucas",
+    "name": "Aucas",
+    "country": "Ecuador",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Aucas"
+    ],
+    "prior": {},
+    "identity": "6017"
+  },
+  {
+    "id": "Ecuador:Independiente del Valle",
+    "name": "Independiente del Valle",
+    "country": "Ecuador",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Independiente del Valle"
+    ],
+    "prior": {},
+    "identity": "17086"
+  },
+  {
+    "id": "Ecuador:Liga de Quito",
+    "name": "Liga de Quito",
+    "country": "Ecuador",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Liga de Quito"
+    ],
+    "prior": {},
+    "identity": "4816"
+  },
+  {
+    "id": "Ecuador:Universidad Católica",
+    "name": "Universidad Católica",
+    "country": "Ecuador",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Universidad Católica (Quito)"
+    ],
+    "prior": {},
+    "identity": "9283"
+  },
+  {
+    "id": "Ecuador:Macará",
+    "name": "Macará",
+    "country": "Ecuador",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Macará"
+    ],
+    "prior": {},
+    "identity": "18439"
+  },
+  {
+    "id": "Ecuador:Mushuc Runa",
+    "name": "Mushuc Runa",
+    "country": "Ecuador",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Mushuc Runa"
+    ],
+    "prior": {},
+    "identity": "17176"
+  },
+  {
+    "id": "Ecuador:Técnico Universitario",
+    "name": "Técnico Universitario",
+    "country": "Ecuador",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Técnico Universitario"
+    ],
+    "prior": {},
+    "identity": "9292"
+  },
+  {
+    "id": "Ecuador:Deportivo Cuenca",
+    "name": "Deportivo Cuenca",
+    "country": "Ecuador",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Deportivo Cuenca"
+    ],
+    "prior": {},
+    "identity": "4812"
+  },
+  {
+    "id": "Ecuador:Leones FC",
+    "name": "Leones FC",
+    "country": "Ecuador",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Leones"
+    ],
+    "prior": {},
+    "identity": "131702"
+  },
+  {
+    "id": "Ecuador:Libertad FC",
+    "name": "Libertad FC",
+    "country": "Ecuador",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Libertad (Ecuador)"
+    ],
+    "prior": {},
+    "identity": "21843"
+  },
+  {
+    "id": "Ecuador:Orense",
+    "name": "Orense",
+    "country": "Ecuador",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Orense"
+    ],
+    "prior": {},
+    "identity": "20695"
+  },
+  {
+    "id": "Ecuador:9 de Octubre",
+    "name": "9 de Octubre",
+    "country": "Ecuador",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "9 de Octubre"
+    ],
+    "prior": {},
+    "identity": "wiki:Ecuador:9 de Octubre"
+  },
+  {
+    "id": "Perú:Deportivo Binacional",
+    "name": "Deportivo Binacional",
+    "country": "Perú",
+    "conf": "CONMEBOL",
+    "aliases": [
+      "Binacional"
+    ],
+    "prior": {},
+    "identity": "wiki:Perú:Binacional"
+  }
+]

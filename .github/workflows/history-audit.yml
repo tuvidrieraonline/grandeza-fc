@@ -1,25 +1,39 @@
-name: Validar fuentes históricas
+name: Validar historia completa
 on:
   push:
     branches: [historical-model]
     paths:
       - '.github/workflows/history-audit.yml'
       - 'scripts/history/**'
+      - 'index.html'
+      - 'globe.js'
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
   historical-data:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
-      - name: Comprobar fuente de historia
+      - uses: actions/cache@v4
+        with:
+          path: .history-cache
+          key: historical-sources-v1-${{ hashFiles('scripts/history/sources.json') }}
+      - name: Recopilar palmarés de todas las épocas
+        run: python3 -u scripts/history/collect.py
+      - name: Preparar pruebas de navegador
         run: |
-          python3 - <<'PY'
-          import urllib.request
-          u='https://en.wikipedia.org/wiki/List_of_English_football_champions'
-          r=urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'GrandezaFC/1.0 (https://github.com/tuvidrieraonline/grandeza-fc)'}),timeout=25)
-          d=r.read()
-          print('SOURCE_OK',r.status,len(d))
-          PY
+          npm install --no-save playwright@1.58.2
+          npx playwright install --with-deps chromium webkit
+      - name: Probar fichas, duelos históricos y ranking
+        run: node scripts/history/test-ui.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: historical-database-and-tests
+          path: |
+            data/historical-profiles.json
+            data/history-audit.json
+            historical-profiles.js
+            history-*.png
