@@ -1,0 +1,34 @@
+{
+  "updated": "2026-12-17",
+  "records": 543,
+  "profilesWithSeasonStats": 543,
+  "profilesWithoutSeasonStats": 0,
+  "historicalProfiles": 82,
+  "allPairComparisonsChecked": 294302,
+  "providers": {
+    "ESPN": 408,
+    "Wikipedia": 134,
+    "Cote Claire": 1
+  },
+  "aliasesWithSharedIdentity": [
+    [
+      "Uruguay:Albion FC",
+      "Uruguay:Albion"
+    ],
+    [
+      "Uruguay:Montevideo Wanderers",
+      "Uruguay:Wanderers"
+    ]
+  ],
+  "validation": {
+    "gamesPlayedEqualsWinsDrawsLosses": true,
+    "goalDifferenceEqualsGoalsForMinusAgainst": true,
+    "finiteComparisonScores": true
+  },
+  "notes": [
+    "Las fichas mantienen todos los registros del catálogo, incluidos los alias anteriores de Albion y Wanderers.",
+    "Las fichas usan estadísticas de la competencia y fase indicadas en su fuente. La selección de una nómina 2027 utiliza estos registros de temporada 2026.",
+    "Los valores desconocidos del palmarés histórico permanecen sin dato, con los datos de temporada disponibles para comparar.",
+    "El ranking FIFA corresponde a la clasificación al Mundial de Clubes 2025 y conserva su ámbito por confederación."
+  ]
+}

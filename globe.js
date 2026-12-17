@@ -13,6 +13,7 @@
      members[code].push(c.id);
    }
  }
+ hydrateProfiles();
  function codeOf(c){
    if(c.country==='Estados Unidos / Canadá')return ['CF Montréal','Toronto FC','Vancouver Whitecaps FC'].some(n=>key(n)===key(c.name))?'CAN':'USA';
    if(c.country==='Australia / Nueva Zelanda')return ['Auckland FC','Wellington Phoenix'].some(n=>key(n)===key(c.name))?'NZL':'AUS';
@@ -116,7 +117,7 @@
  function showLeague(){
    const search=norm(el('search').value);
    const g=groups[Number(el('league').value)||0];el('status').innerHTML=g?`<strong>${esc(g.status)}</strong> · ${g.ids.length} clubes${g.note?'<p>'+esc(g.note)+'</p>':''}${g.source?'<p><a href="'+esc(g.source)+'" target="_blank" rel="noopener">Fuente de la nómina ↗</a></p>':''}`:'Sin ligas registradas.';
-   el('clubs').innerHTML=g?g.ids.map(get).filter(c=>c&&norm(c.name).includes(search)).sort((a,b)=>a.name.localeCompare(b.name,'es')).map(c=>`<div class="globe-club">${crest(c,true)}<button class="club-name" data-profile="${esc(c.id)}" aria-label="Ver ficha de ${esc(c.name)}">${esc(c.name)}</button><button class="btn ghost" data-pick="A" aria-label="Elegir ${esc(c.name)} como A" data-id="${esc(c.id)}">A</button><button class="btn ghost" data-pick="B" aria-label="Elegir ${esc(c.name)} como B" data-id="${esc(c.id)}">B</button></div>`).join(''):'';
+   el('clubs').innerHTML=g?g.ids.map(get).filter(c=>c&&norm(c.name).includes(search)).sort((a,b)=>a.name.localeCompare(b.name,'es')).map(c=>`<div class="globe-club">${crest(c,true)}<button class="club-name" data-profile="${esc(c.id)}" aria-label="Ver ficha de ${esc(c.name)}">${esc(c.name)}${c.profile?`<small>${fmt(c.profile.stats.gamesPlayed)} PJ · ${fmt(c.profile.stats.wins)} G · ${pct(c.stats.winRate)} victorias</small>`:''}</button><button class="btn ghost" data-pick="A" aria-label="Elegir ${esc(c.name)} como A" data-id="${esc(c.id)}">A</button><button class="btn ghost" data-pick="B" aria-label="Elegir ${esc(c.name)} como B" data-id="${esc(c.id)}">B</button></div>`).join(''):'';
    el('count').textContent=g?el('clubs').children.length:'0';
    el('roster-summary').textContent=g?g.ids.length+' clubes · '+g.status:'Sin liga registrada';
    if(!el('clubs').children.length)el('clubs').innerHTML='<p class="empty-clubs">No encontramos clubes para esta búsqueda.</p>';
@@ -130,11 +131,11 @@
    if(focus){const center=countryCenter(f);if(center){[lon,lat]=center;zoomTo(1.1)}}texture();schedule();showLeague();
  }
  function pair(){
-   const x=get(a),y=get(b),r=x&&y?calc(x,y):null,score=x?.id===y?.id?null:r?.score;
+   const x=get(a),y=get(b),r=x&&y?calc(x,y):null,score=sameClub(x,y)?null:r?.score;
    const side=(c,v)=>c?`<div class="globe-pair-side">${crest(c,true)}<div><strong>${esc(c.name)}</strong><small>${esc(c.country)}</small></div><span>${v==null?'—':pct(v)}</span></div>`:'<div>Sin elegir</div>';
    const rows=(r?.rows||[]).filter(z=>z.valid).map(z=>`<div class="globe-metric"><span>${esc(z.name)}</span><b>${pct(z.share)} / ${pct(100-z.share)}</b></div>`).join('');
    el('pair-text').innerHTML=`<div class="globe-pair-sides">${side(x,score)}<span class="duel-vs"><span aria-hidden="true">⚽</span>VS</span>${side(y,score==null?null:100-score)}</div>
-     <p class="muted">${x?.id===y?.id?'Elegí dos clubes distintos.':score==null?'No hay datos comunes suficientes.':'Datos comparables · '+pct(r.used)}</p>
+     <p class="muted">${sameClub(x,y)?'Elegí dos clubes distintos.':score==null?'No hay datos comunes suficientes.':'Datos comparables · '+pct(r.used)}</p>
      <details><summary>Ver criterios del duelo</summary>${rows||'<p>Sin criterios comunes.</p>'}</details>`;
    updateSelection();
    scanCrests();
