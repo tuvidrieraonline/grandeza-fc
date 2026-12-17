@@ -3,3 +3,15 @@
 #globe-canvas{display:block;width:100%;aspect-ratio:1;touch-action:none;cursor:grab;outline-offset:-4px}#globe-canvas:active{cursor:grabbing}
 #globe-country-name{margin:15px 0 8px}#globe-clubs{max-height:540px;overflow:auto}.globe-club{display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--line);padding:9px 0}.globe-club strong{flex:1;min-width:0;overflow-wrap:anywhere}.globe-pair{margin-top:16px}
 @media(max-width:760px){.globe-layout{grid-template-columns:1fr}.globe-stage{position:static}#globe-clubs{max-height:none}}
+
+.globe-home .globe-head h2{color:#d8ff70}.globe-stage{background:linear-gradient(150deg,#163f50,#142b31 60%,#233c2c);border-color:#37626a}
+.globe-layout{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr)}
+#globe-canvas{border-radius:14px}
+.globe-pair{margin-top:16px;border-color:#46715c;background:linear-gradient(120deg,#193626,#13231d)}
+.globe-pair h3{font-size:26px;margin:4px 0}.globe-pair-sides{display:grid;grid-template-columns:minmax(0,1fr) 32px minmax(0,1fr);align-items:center;text-align:center;gap:8px;margin:14px 0}
+.globe-pair-side{display:grid;justify-items:center;gap:4px;min-width:0;overflow-wrap:anywhere}
+.globe-pair-side>span{font-size:clamp(25px,4vw,44px);font-weight:900;color:var(--green);line-height:1.1}
+.globe-metric{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid var(--line)}
+.globe-pair details{margin:12px 0}.globe-pair summary{cursor:pointer;color:var(--green)}
+.globe-club [aria-pressed="true"]{background:var(--green);color:#14210c;border-color:var(--green)}
+@media(max-width:760px){.globe-layout{grid-template-columns:1fr}.globe-home .hero{padding:14px}.globe-pair{scroll-margin-top:100px}}

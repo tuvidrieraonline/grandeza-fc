@@ -30,8 +30,8 @@
  <p class="muted">Arrastrá para girar. Usá la rueda sobre el globo o pellizcá para acercar.</p><div id="globe-hover" class="muted">Uruguay</div></div>
  <div class="panel"><label for="globe-country">País o territorio</label><select id="globe-country"></select><h3 id="globe-country-name"></h3>
  <label for="globe-league">Liga y temporada</label><select id="globe-league"></select><div id="globe-status" class="info"></div><div id="globe-clubs"></div></div></div>
- <div class="panel row space globe-pair"><div><strong>Comparación</strong><div id="globe-pair-text"></div></div><button class="btn primary" id="globe-duel">Ir al duelo</button></div>`;
- $('catalog').before(section);
+ <section class="panel globe-pair" aria-label="Evaluación del duelo"><div class="eyebrow">Duelo en vivo</div><h3>Evaluá los dos clubes</h3><p class="muted">Elegí A y B desde cualquier país o liga del globo.</p><div id="globe-pair-text" aria-live="polite"></div><button class="btn primary" id="globe-duel">Abrir duelo completo</button></section>`;
+ $('duel').before(section);
  const el=id=>$('globe-'+id), canvas=el('canvas'),ctx=canvas.getContext('2d',{alpha:true});
  const regions={'América del Sur':'South America','América del Norte':'North America',Europa:'Europe','África':'Africa',Asia:'Asia','Oceanía':'Oceania'};
  const display=f=>countries[f.id]||f.name;
@@ -50,8 +50,10 @@
  });
  let pixels,idPixels;
  function texture(){
-   tc.fillStyle='#132b31';tc.fillRect(0,0,W,H);ic.clearRect(0,0,W,H);
-   world.forEach((f,i)=>{tc.fillStyle=f.id===selected?'#c8fb62':countries[f.id]?'#47765c':'#304c40';tc.strokeStyle='#78917b';tc.lineWidth=.7;tc.fill(paths[i],'evenodd');tc.stroke(paths[i]);ic.fillStyle='rgb('+((i+1)&255)+','+(((i+1)>>8)&255)+',0)';ic.fill(paths[i],'evenodd')});
+   tc.fillStyle='#18577c';tc.fillRect(0,0,W,H);ic.clearRect(0,0,W,H);
+   world.forEach((f,i)=>{const palette=['#45ae83','#e3a34e','#699ed8','#c37d9b','#9b91d9','#77b9a0','#d67d60','#91ad5c'];
+     const hue=[...f.id].reduce((n,c)=>n*31+c.charCodeAt(0)>>>0,0);
+     tc.fillStyle=f.id===selected?'#d8ff70':palette[hue%palette.length];tc.strokeStyle='#cce5dc';tc.lineWidth=.7;tc.fill(paths[i],'evenodd');tc.stroke(paths[i]);ic.fillStyle='rgb('+((i+1)&255)+','+(((i+1)>>8)&255)+',0)';ic.fill(paths[i],'evenodd')});
    pixels=tc.getImageData(0,0,W,H).data;idPixels=ic.getImageData(0,0,W,H).data;
  }
  const clamp=(n,lo,hi)=>Math.max(lo,Math.min(hi,n)),wrap=n=>((n+180)%360+360)%360-180;
@@ -67,7 +69,36 @@
      const src=offset(p),dst=(y*size+x)*4,shade=.63+.37*Math.sqrt(Math.max(0,1-xx*xx-yy*yy));
      d[dst]=pixels[src]*shade;d[dst+1]=pixels[src+1]*shade;d[dst+2]=pixels[src+2]*shade;d[dst+3]=255;
    }
-   ctx.clearRect(0,0,size,size);ctx.putImageData(im,0,0);
+   ctx.clearRect(0,0,size,size);ctx.putImageData(im,0,0);drawLabels(size,r,mid);
+ }
+ function countryCenter(f){
+   if(centers[f.id])return centers[f.id];
+   const polys=f.geometry.type==='Polygon'?[f.geometry.coordinates]:f.geometry.coordinates;
+   let best=null,area=-1;
+   for(const poly of polys){const ring=poly[0];if(!ring?.length)continue;
+     let prev=ring[0][0],off=0,minX=Infinity,maxX=-Infinity,minY=Infinity,maxY=-Infinity;
+     for(const [x,y] of ring){if(x-prev>180)off-=360;else if(x-prev< -180)off+=360;prev=x;
+       minX=Math.min(minX,x+off);maxX=Math.max(maxX,x+off);minY=Math.min(minY,y);maxY=Math.max(maxY,y)}
+     const a=(maxX-minX)*(maxY-minY);if(a>area){area=a;best=[wrap((minX+maxX)/2),(minY+maxY)/2]}
+   }return best;
+ }
+ function drawLabels(size,r,mid){
+   const scale=size/Math.max(1,canvas.clientWidth),font=Math.max(10,Math.round(11*scale)),p0=lat*rad;
+   const candidates=[];
+   for(const f of world){if(f.id!==selected&&regionOf(f)!==region)continue;
+     const c=countryCenter(f);if(!c)continue;const p=c[1]*rad,dl=wrap(c[0]-lon)*rad;
+     const z=Math.sin(p0)*Math.sin(p)+Math.cos(p0)*Math.cos(p)*Math.cos(dl);if(z<.18)continue;
+     const x=mid+r*Math.cos(p)*Math.sin(dl),y=mid-r*(Math.cos(p0)*Math.sin(p)-Math.sin(p0)*Math.cos(p)*Math.cos(dl));
+     candidates.push({f,x,y,z});
+   }
+   candidates.sort((a,b)=>Number(b.f.id===selected)-Number(a.f.id===selected)||b.z-a.z);
+   const used=[];ctx.save();ctx.font='700 '+font+'px system-ui, sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';
+   for(const {f,x,y} of candidates){const name=display(f),w=ctx.measureText(name).width+10*scale,h=font+6*scale;
+     const box=[x-w/2,y-h/2,x+w/2,y+h/2];if(box[0]<2||box[1]<2||box[2]>size-2||box[3]>size-2)continue;
+     if(used.some(b=>box[0]<b[2]+3&&box[2]>b[0]-3&&box[1]<b[3]+3&&box[3]>b[1]-3))continue;
+     ctx.fillStyle=f.id===selected?'#d8ff70':'rgba(12,31,43,.88)';ctx.fillRect(box[0],box[1],w,h);
+     ctx.fillStyle=f.id===selected?'#14200b':'#fff';ctx.fillText(name,x,y);used.push(box);
+   }ctx.restore();
  }
  function schedule(){if(!dirty){dirty=true;requestAnimationFrame(draw)}}
  function hit(e){const r=canvas.getBoundingClientRect(),size=canvas.width,radial=size*.45*zoom,p=coord(((e.clientX-r.left)/r.width*size-size/2)/radial,(size/2-(e.clientY-r.top)/r.height*size)/radial);if(!p)return null;const i=offset(p),n=idPixels[i]+256*idPixels[i+1];return n?world[n-1]:null}
@@ -76,7 +107,7 @@
  function fillCountries(){el('country').innerHTML='<option value="">Elegí un país</option>'+world.filter(f=>regionOf(f)===region).sort((a,b)=>display(a).localeCompare(display(b),'es')).map(f=>`<option value="${esc(f.id)}">${esc(display(f))}</option>`).join('');el('country').value=selected||''}
  function showLeague(){
    const g=groups[Number(el('league').value)||0];el('status').innerHTML=g?`<strong>${esc(g.status)}</strong> · ${g.ids.length} clubes${g.note?'<p>'+esc(g.note)+'</p>':''}${g.source?'<p><a href="'+esc(g.source)+'" target="_blank" rel="noopener">Fuente de la nómina ↗</a></p>':''}`:'Sin ligas registradas.';
-   el('clubs').innerHTML=g?g.ids.map(get).filter(Boolean).sort((a,b)=>a.name.localeCompare(b.name,'es')).map(c=>`<div class="globe-club">${crest(c,true)}<strong>${esc(c.name)}</strong><button class="btn ghost" data-pick="A" data-id="${esc(c.id)}">A</button><button class="btn ghost" data-pick="B" data-id="${esc(c.id)}">B</button></div>`).join(''):'';
+   el('clubs').innerHTML=g?g.ids.map(get).filter(Boolean).sort((a,b)=>a.name.localeCompare(b.name,'es')).map(c=>`<div class="globe-club">${crest(c,true)}<strong>${esc(c.name)}</strong><button class="btn ghost" data-pick="A" aria-label="Elegir ${esc(c.name)} como A" data-id="${esc(c.id)}">A</button><button class="btn ghost" data-pick="B" aria-label="Elegir ${esc(c.name)} como B" data-id="${esc(c.id)}">B</button></div>`).join(''):'';
    scanCrests();
  }
  function choose(code,focus=true){
@@ -86,7 +117,16 @@
    groups.push(...archive.values());el('league').innerHTML=groups.length?groups.map((g,i)=>`<option value="${i}">${esc(g.name)}</option>`).join(''):'<option>Sin ligas registradas</option>';el('league').disabled=!groups.length;
    if(focus&&centers[code]){[lon,lat]=centers[code];zoomTo(1.1)}texture();schedule();showLeague();
  }
- function pair(){el('pair-text').textContent='A: '+(get(a)?.name||'Sin elegir')+' · B: '+(get(b)?.name||'Sin elegir')}
+ function pair(){
+   const x=get(a),y=get(b),r=x&&y?calc(x,y):null,score=x?.id===y?.id?null:r?.score;
+   const side=(c,v)=>c?`<div class="globe-pair-side">${crest(c,true)}<strong>${esc(c.name)}</strong><span>${v==null?'—':pct(v)}</span></div>`:'<div>Sin elegir</div>';
+   const rows=(r?.rows||[]).filter(z=>z.valid).map(z=>`<div class="globe-metric"><span>${esc(z.name)}</span><b>${pct(z.share)} / ${pct(100-z.share)}</b></div>`).join('');
+   el('pair-text').innerHTML=`<div class="globe-pair-sides">${side(x,score)}<span>VS</span>${side(y,score==null?null:100-score)}</div>
+     <p class="muted">${x?.id===y?.id?'Elegí dos clubes distintos.':score==null?'No hay datos comunes suficientes.':'Cobertura de criterios: '+pct(r.used)}</p>
+     <details><summary>Ver criterios del duelo</summary>${rows||'<p>Sin criterios comunes.</p>'}</details>`;
+   document.querySelectorAll('#globe-clubs [data-pick]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.id===(b.dataset.pick==='A'?a:b))));
+   scanCrests();
+ }
  el('region').innerHTML=Object.keys(regions).map(n=>`<option>${esc(n)}</option>`).join('');
  el('region').onchange=()=>{region=el('region').value;selected='';fillCountries();groups=[];el('country-name').textContent='Elegí un país';el('league').innerHTML='<option>Elegí un país primero</option>';el('league').disabled=true;el('status').textContent='';el('clubs').innerHTML='';const focus={'América del Sur':[-60,-19],'América del Norte':[-99,37],Europa:[15,48],'África':[20,4],Asia:[95,32],'Oceanía':[151,-24]};[lon,lat]=focus[region];texture();zoomTo(1)};
  el('country').onchange=()=>choose(el('country').value);el('league').onchange=showLeague;
@@ -102,5 +142,5 @@
  canvas.onkeydown=e=>{if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','+','-'].includes(e.key))return;e.preventDefault();if(e.key==='ArrowLeft')lon=wrap(lon-8);if(e.key==='ArrowRight')lon=wrap(lon+8);if(e.key==='ArrowUp')lat=clamp(lat+8,-85,85);if(e.key==='ArrowDown')lat=clamp(lat-8,-85,85);if(e.key==='+')zoomTo(zoom*1.2);if(e.key==='-')zoomTo(zoom/1.2);schedule()};
  button.onclick=()=>{tab('globe');pair();schedule()};
  new ResizeObserver(()=>{if(section.classList.contains('active'))schedule()}).observe(canvas);
- choose('URY',false);pair();refreshFilters();stats();save();
+ choose('URY',false);pair();refreshFilters();stats();save();tab('globe');schedule();
 })();
