@@ -1414,7 +1414,8 @@
       "Estudiantes"
     ],
     "Pumas UNAM": [
-      "UNAM"
+      "UNAM",
+      "Pumas"
     ],
     "CS Maritimo": [
       "Marítimo"
@@ -1424,6 +1425,15 @@
     ],
     "Al-Ittihad Al-Sakndary": [
       "Al-Ittihad Alexandria"
+    ],
+    "Semouha Club": [
+      "Smouha"
+    ],
+    "Étoile du Congo de Buta": [
+      "Étoile du Congo"
+    ],
+    "Universidad Central": [
+      "UCV"
     ]
   },
   "manualClubPages": {
