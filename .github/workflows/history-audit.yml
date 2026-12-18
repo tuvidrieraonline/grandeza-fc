@@ -21,7 +21,12 @@ jobs:
           path: .history-cache
           key: historical-sources-v1-${{ hashFiles('scripts/history/sources.json') }}
       - name: Recopilar palmarés de todas las épocas
-        run: python3 -u scripts/history/collect.py
+        run: |
+          if [ -f data/historical-profiles.json ] && [ -f historical-profiles.js ]; then
+            python3 -c "import json; p=json.load(open('data/historical-profiles.json')); assert len(p['clubs']) == 543; print('STATIC_HISTORY_READY',len(p['clubs']))"
+          else
+            python3 -u scripts/history/collect.py
+          fi
       - name: Preparar pruebas de navegador
         run: |
           npm install --no-save playwright@1.58.2

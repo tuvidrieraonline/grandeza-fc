@@ -1,0 +1,3854 @@
+{
+  "records": 543,
+  "foundations": 529,
+  "sources": 123,
+  "sourceErrors": [],
+  "unmatchedWinners": [
+    {
+      "source": "league:Inglaterra",
+      "club": "Sheffield Wednesday",
+      "titles": 4
+    },
+    {
+      "source": "league:Inglaterra",
+      "club": "Blackburn Rovers",
+      "titles": 3
+    },
+    {
+      "source": "league:Inglaterra",
+      "club": "Huddersfield Town",
+      "titles": 3
+    },
+    {
+      "source": "league:Inglaterra",
+      "club": "Wolverhampton Wanderers",
+      "titles": 3
+    },
+    {
+      "source": "league:Inglaterra",
+      "club": "Preston North End",
+      "titles": 2
+    },
+    {
+      "source": "league:Inglaterra",
+      "club": "Burnley",
+      "titles": 2
+    },
+    {
+      "source": "league:Inglaterra",
+      "club": "Portsmouth",
+      "titles": 2
+    },
+    {
+      "source": "league:Inglaterra",
+      "club": "Derby County",
+      "titles": 2
+    },
+    {
+      "source": "league:Inglaterra",
+      "club": "Sheffield United",
+      "titles": 1
+    },
+    {
+      "source": "league:Inglaterra",
+      "club": "West Bromwich Albion",
+      "titles": 1
+    },
+    {
+      "source": "league:Inglaterra",
+      "club": "Leicester City",
+      "titles": 1
+    },
+    {
+      "source": "league:Italia",
+      "club": "Pro Vercelli",
+      "titles": 7
+    },
+    {
+      "source": "league:Italia",
+      "club": "Casale",
+      "titles": 1
+    },
+    {
+      "source": "league:Italia",
+      "club": "Novese",
+      "titles": 1
+    },
+    {
+      "source": "league:Italia",
+      "club": "Hellas Verona",
+      "titles": 1
+    },
+    {
+      "source": "league:Italia",
+      "club": "Sampdoria",
+      "titles": 1
+    },
+    {
+      "source": "league:Alemania",
+      "club": "1. FC Nürnberg",
+      "titles": 9
+    },
+    {
+      "source": "league:Alemania",
+      "club": "1. FC Kaiserslautern",
+      "titles": 4
+    },
+    {
+      "source": "league:Alemania",
+      "club": "Lokomotive Leipzig",
+      "titles": 3
+    },
+    {
+      "source": "league:Alemania",
+      "club": "Greuther Fürth",
+      "titles": 3
+    },
+    {
+      "source": "league:Alemania",
+      "club": "Hertha BSC",
+      "titles": 2
+    },
+    {
+      "source": "league:Alemania",
+      "club": "Viktoria Berlin",
+      "titles": 2
+    },
+    {
+      "source": "league:Alemania",
+      "club": "Dresdner SC",
+      "titles": 2
+    },
+    {
+      "source": "league:Alemania",
+      "club": "Hannover 96",
+      "titles": 2
+    },
+    {
+      "source": "league:Alemania",
+      "club": "Karlsruher FV",
+      "titles": 1
+    },
+    {
+      "source": "league:Alemania",
+      "club": "Holstein Kiel",
+      "titles": 1
+    },
+    {
+      "source": "league:Alemania",
+      "club": "1860 Munich",
+      "titles": 1
+    },
+    {
+      "source": "league:Alemania",
+      "club": "SpVg Blau-Weiß 90 Berlin",
+      "titles": 1
+    },
+    {
+      "source": "league:Alemania",
+      "club": "Karlsruher SC",
+      "titles": 1
+    },
+    {
+      "source": "league:Alemania",
+      "club": "Fortuna Düsseldorf",
+      "titles": 1
+    },
+    {
+      "source": "league:Alemania",
+      "club": "VfL Wolfsburg",
+      "titles": 1
+    },
+    {
+      "source": "league:Alemania",
+      "club": "Freiburger FC",
+      "titles": 1
+    },
+    {
+      "source": "league:Alemania",
+      "club": "Rapid Wien",
+      "titles": 1
+    },
+    {
+      "source": "league:Alemania",
+      "club": "VfR Mannheim",
+      "titles": 1
+    },
+    {
+      "source": "league:Alemania",
+      "club": "Rot-Weiss Essen",
+      "titles": 1
+    },
+    {
+      "source": "league:Alemania",
+      "club": "Eintracht Braunschweig",
+      "titles": 1
+    },
+    {
+      "source": "league:Francia",
+      "club": "Saint-Étienne",
+      "titles": 10
+    },
+    {
+      "source": "league:Francia",
+      "club": "Nantes",
+      "titles": 8
+    },
+    {
+      "source": "league:Francia",
+      "club": "Bordeaux",
+      "titles": 6
+    },
+    {
+      "source": "league:Francia",
+      "club": "Reims",
+      "titles": 6
+    },
+    {
+      "source": "league:Francia",
+      "club": "Standard Athletic Club",
+      "titles": 5
+    },
+    {
+      "source": "league:Francia",
+      "club": "RC Roubaix",
+      "titles": 5
+    },
+    {
+      "source": "league:Francia",
+      "club": "Stade Helvétique",
+      "titles": 3
+    },
+    {
+      "source": "league:Francia",
+      "club": "RC Paris",
+      "titles": 2
+    },
+    {
+      "source": "league:Francia",
+      "club": "Sochaux",
+      "titles": 2
+    },
+    {
+      "source": "league:Francia",
+      "club": "Sète",
+      "titles": 2
+    },
+    {
+      "source": "league:Francia",
+      "club": "Club Français",
+      "titles": 1
+    },
+    {
+      "source": "league:Francia",
+      "club": "Paris-Charenton",
+      "titles": 1
+    },
+    {
+      "source": "league:Francia",
+      "club": "US Tourcoing",
+      "titles": 1
+    },
+    {
+      "source": "league:Francia",
+      "club": "Rouen",
+      "titles": 1
+    },
+    {
+      "source": "league:Francia",
+      "club": "Gallia Club Paris",
+      "titles": 1
+    },
+    {
+      "source": "league:Francia",
+      "club": "Saint-Raphaël",
+      "titles": 1
+    },
+    {
+      "source": "league:Francia",
+      "club": "Stade Français",
+      "titles": 1
+    },
+    {
+      "source": "league:Francia",
+      "club": "Montpellier",
+      "titles": 1
+    },
+    {
+      "source": "league:Francia",
+      "club": "Roubaix TC",
+      "titles": 1
+    },
+    {
+      "source": "league:Portugal",
+      "club": "Belenenses",
+      "titles": 1
+    },
+    {
+      "source": "league:Portugal",
+      "club": "Boavista",
+      "titles": 1
+    },
+    {
+      "source": "league:Argentina",
+      "club": "Alumni",
+      "titles": 10
+    },
+    {
+      "source": "league:Argentina",
+      "club": "Lomas Athletic",
+      "titles": 5
+    },
+    {
+      "source": "league:Argentina",
+      "club": "Belgrano Athletic",
+      "titles": 3
+    },
+    {
+      "source": "league:Argentina",
+      "club": "Estudiantil Porteño",
+      "titles": 2
+    },
+    {
+      "source": "league:Argentina",
+      "club": "Ferro Carril Oeste",
+      "titles": 2
+    },
+    {
+      "source": "league:Argentina",
+      "club": "Porteño",
+      "titles": 2
+    },
+    {
+      "source": "league:Argentina",
+      "club": "Quilmes",
+      "titles": 2
+    },
+    {
+      "source": "league:Argentina",
+      "club": "Arsenal",
+      "titles": 1
+    },
+    {
+      "source": "league:Argentina",
+      "club": "Chacarita Juniors",
+      "titles": 1
+    },
+    {
+      "source": "league:Argentina",
+      "club": "Dock Sud",
+      "titles": 1
+    },
+    {
+      "source": "league:Argentina",
+      "club": "Gimnasia y Esgrima (LP)",
+      "titles": 1
+    },
+    {
+      "source": "league:Argentina",
+      "club": "Lomas Academy",
+      "titles": 1
+    },
+    {
+      "source": "league:Argentina",
+      "club": "Old Caledonians",
+      "titles": 1
+    },
+    {
+      "source": "league:Argentina",
+      "club": "Sportivo Barracas",
+      "titles": 1
+    },
+    {
+      "source": "league:Argentina",
+      "club": "St. Andrew's",
+      "titles": 1
+    },
+    {
+      "source": "league:Uruguay",
+      "club": "Danubio",
+      "titles": 4
+    },
+    {
+      "source": "league:Uruguay",
+      "club": "River Plate FC",
+      "titles": 4
+    },
+    {
+      "source": "league:Uruguay",
+      "club": "Rampla Juniors",
+      "titles": 1
+    },
+    {
+      "source": "league:Uruguay",
+      "club": "Bella Vista",
+      "titles": 1
+    },
+    {
+      "source": "league:Uruguay",
+      "club": "Progreso",
+      "titles": 1
+    },
+    {
+      "source": "league:Brasil",
+      "club": "Guarani",
+      "titles": 1
+    },
+    {
+      "source": "league:Brasil",
+      "club": "Sport Recife",
+      "titles": 1
+    },
+    {
+      "source": "league:Colombia",
+      "club": "Santa Fe",
+      "titles": 11
+    },
+    {
+      "source": "league:Colombia",
+      "club": "Unión Magdalena",
+      "titles": 1
+    },
+    {
+      "source": "league:Paraguay",
+      "club": "Sol de América",
+      "titles": 2
+    },
+    {
+      "source": "league:Paraguay",
+      "club": "Presidente Hayes",
+      "titles": 1
+    },
+    {
+      "source": "league:Chile",
+      "club": "Unión Española",
+      "titles": 7
+    },
+    {
+      "source": "league:Chile",
+      "club": "Magallanes",
+      "titles": 4
+    },
+    {
+      "source": "league:Chile",
+      "club": "Santiago Wanderers",
+      "titles": 3
+    },
+    {
+      "source": "league:Chile",
+      "club": "Santiago Morning",
+      "titles": 1
+    },
+    {
+      "source": "league:Chile",
+      "club": "Green Cross",
+      "titles": 1
+    },
+    {
+      "source": "league:Chile",
+      "club": "Unión San Felipe",
+      "titles": 1
+    },
+    {
+      "source": "league:Perú",
+      "club": "Universitario de Deportes",
+      "titles": 29
+    },
+    {
+      "source": "league:Perú",
+      "club": "Deportivo Municipal",
+      "titles": 4
+    },
+    {
+      "source": "league:Perú",
+      "club": "Atlético Chalaco",
+      "titles": 2
+    },
+    {
+      "source": "league:Perú",
+      "club": "Mariscal Sucre",
+      "titles": 2
+    },
+    {
+      "source": "league:Perú",
+      "club": "Lima Cricket",
+      "titles": 2
+    },
+    {
+      "source": "league:Perú",
+      "club": "Unión Huaral",
+      "titles": 2
+    },
+    {
+      "source": "league:Perú",
+      "club": "Sport Progreso",
+      "titles": 2
+    },
+    {
+      "source": "league:Perú",
+      "club": "Sport José Gálvez",
+      "titles": 2
+    },
+    {
+      "source": "league:Perú",
+      "club": "Juan Aurich",
+      "titles": 1
+    },
+    {
+      "source": "league:Perú",
+      "club": "Jorge Chávez N°1",
+      "titles": 1
+    },
+    {
+      "source": "league:Perú",
+      "club": "Centro Iqueño",
+      "titles": 1
+    },
+    {
+      "source": "league:Perú",
+      "club": "Defensor Lima",
+      "titles": 1
+    },
+    {
+      "source": "league:Perú",
+      "club": "San Agustín",
+      "titles": 1
+    },
+    {
+      "source": "league:Perú",
+      "club": "Sport Juan Bielovucic",
+      "titles": 1
+    },
+    {
+      "source": "league:Perú",
+      "club": "Sport Inca",
+      "titles": 1
+    },
+    {
+      "source": "league:Venezuela",
+      "club": "Unión",
+      "titles": 7
+    },
+    {
+      "source": "league:Venezuela",
+      "club": "Dos Caminos",
+      "titles": 6
+    },
+    {
+      "source": "league:Venezuela",
+      "club": "Deportivo Petare",
+      "titles": 5
+    },
+    {
+      "source": "league:Venezuela",
+      "club": "Centro Atlético",
+      "titles": 4
+    },
+    {
+      "source": "league:Venezuela",
+      "club": "Deportivo Galicia",
+      "titles": 4
+    },
+    {
+      "source": "league:Venezuela",
+      "club": "Deportivo Portugués",
+      "titles": 4
+    },
+    {
+      "source": "league:Venezuela",
+      "club": "Marítimo",
+      "titles": 4
+    },
+    {
+      "source": "league:Venezuela",
+      "club": "Deportivo Venezuela",
+      "titles": 4
+    },
+    {
+      "source": "league:Venezuela",
+      "club": "Loyola",
+      "titles": 3
+    },
+    {
+      "source": "league:Venezuela",
+      "club": "Deportivo Español",
+      "titles": 2
+    },
+    {
+      "source": "league:Venezuela",
+      "club": "La Salle",
+      "titles": 2
+    },
+    {
+      "source": "league:Venezuela",
+      "club": "América",
+      "titles": 2
+    },
+    {
+      "source": "league:Venezuela",
+      "club": "Universidad de Los Andes",
+      "titles": 2
+    },
+    {
+      "source": "league:Venezuela",
+      "club": "Litoral",
+      "titles": 1
+    },
+    {
+      "source": "league:Venezuela",
+      "club": "Unión Atlético Maracaibo",
+      "titles": 1
+    },
+    {
+      "source": "league:Venezuela",
+      "club": "Minervén",
+      "titles": 1
+    },
+    {
+      "source": "league:Venezuela",
+      "club": "Deportivo Lara",
+      "titles": 1
+    },
+    {
+      "source": "league:Venezuela",
+      "club": "Mineros de Guayana",
+      "titles": 1
+    },
+    {
+      "source": "league:Venezuela",
+      "club": "Valencia",
+      "titles": 1
+    },
+    {
+      "source": "league:Venezuela",
+      "club": "Venzóleo",
+      "titles": 1
+    },
+    {
+      "source": "league:Venezuela",
+      "club": "Atlético Zulia",
+      "titles": 1
+    },
+    {
+      "source": "league:Venezuela",
+      "club": "Banco Obrero",
+      "titles": 1
+    },
+    {
+      "source": "league:Venezuela",
+      "club": "Deportivo Vasco",
+      "titles": 1
+    },
+    {
+      "source": "league:Venezuela",
+      "club": "Lara",
+      "titles": 1
+    },
+    {
+      "source": "league:Venezuela",
+      "club": "Nacional Táchira",
+      "titles": 1
+    },
+    {
+      "source": "league:Venezuela",
+      "club": "San Cristóbal",
+      "titles": 1
+    },
+    {
+      "source": "league:Venezuela",
+      "club": "Unión Deportiva Canarias",
+      "titles": 1
+    },
+    {
+      "source": "league:Bolivia",
+      "club": "Jorge Wilstermann",
+      "titles": 15
+    },
+    {
+      "source": "league:Bolivia",
+      "club": "San José",
+      "titles": 4
+    },
+    {
+      "source": "league:Bolivia",
+      "club": "Deportivo Municipal",
+      "titles": 2
+    },
+    {
+      "source": "league:Bolivia",
+      "club": "Universitario de Sucre",
+      "titles": 2
+    },
+    {
+      "source": "league:Bolivia",
+      "club": "Chaco Petrolero",
+      "titles": 1
+    },
+    {
+      "source": "league:Bolivia",
+      "club": "Litoral",
+      "titles": 1
+    },
+    {
+      "source": "league:Bolivia",
+      "club": "Sport Boys",
+      "titles": 1
+    },
+    {
+      "source": "league:Bolivia",
+      "club": "Universitario de La Paz",
+      "titles": 1
+    },
+    {
+      "source": "league:México",
+      "club": "Zacatepec",
+      "titles": 2
+    },
+    {
+      "source": "league:México",
+      "club": "Veracruz",
+      "titles": 2
+    },
+    {
+      "source": "league:México",
+      "club": "Oro",
+      "titles": 1
+    },
+    {
+      "source": "league:México",
+      "club": "Monarcas Morelia",
+      "titles": 1
+    },
+    {
+      "source": "league:México",
+      "club": "Real Club España",
+      "titles": 1
+    },
+    {
+      "source": "league:México",
+      "club": "Tecos UAG",
+      "titles": 1
+    },
+    {
+      "source": "league:México",
+      "club": "Asturias",
+      "titles": 1
+    },
+    {
+      "source": "league:México",
+      "club": "Tampico",
+      "titles": 1
+    },
+    {
+      "source": "league:México",
+      "club": "Marte",
+      "titles": 1
+    },
+    {
+      "source": "league:Egipto",
+      "club": "Ismaily SC",
+      "titles": 3
+    },
+    {
+      "source": "league:Egipto",
+      "club": "Tersana SC",
+      "titles": 1
+    },
+    {
+      "source": "league:Egipto",
+      "club": "Olympic Club",
+      "titles": 1
+    },
+    {
+      "source": "league:Nigeria",
+      "club": "Heartland F.C. (Owerri)",
+      "titles": 5
+    },
+    {
+      "source": "league:Nigeria",
+      "club": "Dolphins (Port Harcourt)",
+      "titles": 3
+    },
+    {
+      "source": "league:Nigeria",
+      "club": "Julius Berger (Lagos)",
+      "titles": 2
+    },
+    {
+      "source": "league:Nigeria",
+      "club": "Lobi Stars (Makurdi)",
+      "titles": 1
+    },
+    {
+      "source": "league:Nigeria",
+      "club": "BCC Lions (Gboko)",
+      "titles": 1
+    },
+    {
+      "source": "league:Nigeria",
+      "club": "Stationery Stores (Lagos)",
+      "titles": 1
+    },
+    {
+      "source": "league:Nigeria",
+      "club": "Leventis United (Ibadan)",
+      "titles": 1
+    },
+    {
+      "source": "league:Nigeria",
+      "club": "Bayelsa United (Yenegoa)",
+      "titles": 1
+    },
+    {
+      "source": "league:Nigeria",
+      "club": "Ocean Boys (Brass)",
+      "titles": 1
+    },
+    {
+      "source": "league:Nigeria",
+      "club": "Udoji United (Awka)",
+      "titles": 1
+    },
+    {
+      "source": "league:Nigeria",
+      "club": "New Nigeria Bank (Benin City)",
+      "titles": 1
+    },
+    {
+      "source": "league:Nigeria",
+      "club": "Racca Rovers (Kano)",
+      "titles": 1
+    },
+    {
+      "source": "league:Nigeria",
+      "club": "Mighty Jets (Jos)",
+      "titles": 1
+    },
+    {
+      "source": "league:Nigeria",
+      "club": "Akwa United (Uyo)",
+      "titles": 1
+    },
+    {
+      "source": "league:Nigeria",
+      "club": "Remo Stars (Ikenne)",
+      "titles": 1
+    },
+    {
+      "source": "league:RD Congo",
+      "club": "DC Motema Pembe (Includes CS Imana)",
+      "titles": 12
+    },
+    {
+      "source": "league:RD Congo",
+      "club": "AS Dragons (Includes AS Bilima)",
+      "titles": 4
+    },
+    {
+      "source": "league:RD Congo",
+      "club": "US Tshinkunku",
+      "titles": 1
+    },
+    {
+      "source": "league:RD Congo",
+      "club": "SCOM Mikishi",
+      "titles": 1
+    },
+    {
+      "source": "league:RD Congo",
+      "club": "US Bilombe",
+      "titles": 1
+    },
+    {
+      "source": "league:RD Congo",
+      "club": "AS Bantous",
+      "titles": 1
+    },
+    {
+      "source": "league:RD Congo",
+      "club": "Aigles du Congo",
+      "titles": 1
+    },
+    {
+      "source": "league:Argelia",
+      "club": "NA Hussein Dey",
+      "titles": 1
+    },
+    {
+      "source": "league:Argelia",
+      "club": "USM El Harrach",
+      "titles": 1
+    },
+    {
+      "source": "league:Argelia",
+      "club": "RC Kouba",
+      "titles": 1
+    },
+    {
+      "source": "league:Argelia",
+      "club": "MO Constantine",
+      "titles": 1
+    },
+    {
+      "source": "league:Argelia",
+      "club": "HAMRA Annaba",
+      "titles": 1
+    },
+    {
+      "source": "league:Argelia",
+      "club": "GC Mascara",
+      "titles": 1
+    },
+    {
+      "source": "league:Argelia",
+      "club": "US Chaouia",
+      "titles": 1
+    },
+    {
+      "source": "league:Sudáfrica",
+      "club": "SuperSport United †",
+      "titles": 3
+    },
+    {
+      "source": "league:Sudáfrica",
+      "club": "Bidvest Wits †",
+      "titles": 1
+    },
+    {
+      "source": "league:Sudáfrica",
+      "club": "Cape Town Spurs",
+      "titles": 1
+    },
+    {
+      "source": "league:Sudáfrica",
+      "club": "Jomo Cosmos",
+      "titles": 1
+    },
+    {
+      "source": "league:Sudáfrica",
+      "club": "Santos",
+      "titles": 1
+    },
+    {
+      "source": "league:Sudáfrica",
+      "club": "Durban Bush Bucks †",
+      "titles": 1
+    },
+    {
+      "source": "league:Sudáfrica",
+      "club": "Manning Rangers †",
+      "titles": 1
+    },
+    {
+      "source": "league:Sudáfrica",
+      "club": "Rangers †",
+      "titles": 1
+    },
+    {
+      "source": "league:Sudáfrica",
+      "club": "Highlands Park †",
+      "titles": 1
+    },
+    {
+      "source": "league:Sudáfrica",
+      "club": "Lusitano",
+      "titles": 1
+    },
+    {
+      "source": "league:Japón",
+      "club": "Júbilo Iwata",
+      "titles": 4
+    },
+    {
+      "source": "league:Japón",
+      "club": "Shonan Bellmare",
+      "titles": 3
+    },
+    {
+      "source": "league:Arabia Saudita",
+      "club": "Al-Wehda",
+      "titles": 1
+    },
+    {
+      "source": "league:Corea del Sur",
+      "club": "Seongnam Ilhwa Chunma",
+      "titles": 7
+    },
+    {
+      "source": "league:Corea del Sur",
+      "club": "Suwon Samsung Bluewings",
+      "titles": 4
+    },
+    {
+      "source": "league:Corea del Sur",
+      "club": "Busan Daewoo Royals",
+      "titles": 4
+    },
+    {
+      "source": "league:Corea del Sur",
+      "club": "Hallelujah FC",
+      "titles": 1
+    },
+    {
+      "source": "league:Australia / Nueva Zelanda",
+      "club": "Western United",
+      "titles": 1
+    },
+    {
+      "source": "league:Emiratos Árabes Unidos",
+      "club": "Al Shabab",
+      "titles": 3
+    },
+    {
+      "source": "league:Nueva Zelanda",
+      "club": "Uni-Mount Bohemian",
+      "titles": 6
+    },
+    {
+      "source": "league:Nueva Zelanda",
+      "club": "Christchurch United",
+      "titles": 6
+    },
+    {
+      "source": "league:Nueva Zelanda",
+      "club": "Waitakere City",
+      "titles": 5
+    },
+    {
+      "source": "league:Nueva Zelanda",
+      "club": "Waitakere United",
+      "titles": 5
+    },
+    {
+      "source": "league:Nueva Zelanda",
+      "club": "Wellington United",
+      "titles": 3
+    },
+    {
+      "source": "league:Nueva Zelanda",
+      "club": "Team Wellington",
+      "titles": 3
+    },
+    {
+      "source": "league:Nueva Zelanda",
+      "club": "North Shore United",
+      "titles": 2
+    },
+    {
+      "source": "league:Nueva Zelanda",
+      "club": "Central United",
+      "titles": 2
+    },
+    {
+      "source": "league:Nueva Zelanda",
+      "club": "Bay Olympic",
+      "titles": 1
+    },
+    {
+      "source": "league:Nueva Zelanda",
+      "club": "Manurewa",
+      "titles": 1
+    },
+    {
+      "source": "league:Nueva Zelanda",
+      "club": "Gisborne City",
+      "titles": 1
+    },
+    {
+      "source": "league:Ecuador",
+      "club": "El Nacional",
+      "titles": 13
+    },
+    {
+      "source": "league:Ecuador",
+      "club": "Deportivo Quito",
+      "titles": 5
+    },
+    {
+      "source": "league:Ecuador",
+      "club": "Olmedo",
+      "titles": 1
+    },
+    {
+      "source": "league:Ecuador",
+      "club": "Delfín",
+      "titles": 1
+    },
+    {
+      "source": "league:Ecuador",
+      "club": "Everest",
+      "titles": 1
+    },
+    {
+      "source": "AUold",
+      "club": "Sydney City",
+      "titles": 4
+    },
+    {
+      "source": "AUold",
+      "club": "Marconi Stallions",
+      "titles": 4
+    },
+    {
+      "source": "AUold",
+      "club": "South Melbourne",
+      "titles": 4
+    },
+    {
+      "source": "AUold",
+      "club": "Adelaide City",
+      "titles": 3
+    },
+    {
+      "source": "AUold",
+      "club": "Sydney Olympic",
+      "titles": 2
+    },
+    {
+      "source": "AUold",
+      "club": "Melbourne Knights",
+      "titles": 2
+    },
+    {
+      "source": "AUold",
+      "club": "Wollongong Wolves",
+      "titles": 2
+    },
+    {
+      "source": "AUold",
+      "club": "St. George",
+      "titles": 1
+    },
+    {
+      "source": "AUold",
+      "club": "Brisbane Strikers",
+      "titles": 1
+    },
+    {
+      "source": "AUold",
+      "club": "APIA Leichhardt",
+      "titles": 1
+    },
+    {
+      "source": "AUold",
+      "club": "Brunswick Juventus",
+      "titles": 1
+    },
+    {
+      "source": "AUold",
+      "club": "West Adelaide",
+      "titles": 1
+    },
+    {
+      "source": "UEFA",
+      "club": "Ajax",
+      "titles": 4
+    },
+    {
+      "source": "UEFA",
+      "club": "Celtic",
+      "titles": 1
+    },
+    {
+      "source": "UEFA",
+      "club": "Steaua București",
+      "titles": 1
+    },
+    {
+      "source": "UEFA",
+      "club": "Feyenoord",
+      "titles": 1
+    },
+    {
+      "source": "UEFA",
+      "club": "PSV Eindhoven",
+      "titles": 1
+    },
+    {
+      "source": "UEFA",
+      "club": "Red Star Belgrade",
+      "titles": 1
+    },
+    {
+      "source": "CONCACAF",
+      "club": "Saprissa",
+      "titles": 3
+    },
+    {
+      "source": "CONCACAF",
+      "club": "Transvaal",
+      "titles": 2
+    },
+    {
+      "source": "CONCACAF",
+      "club": "Alajuelense",
+      "titles": 2
+    },
+    {
+      "source": "CONCACAF",
+      "club": "Olimpia",
+      "titles": 2
+    },
+    {
+      "source": "CONCACAF",
+      "club": "Defence Force",
+      "titles": 2
+    },
+    {
+      "source": "CONCACAF",
+      "club": "Comunicaciones",
+      "titles": 1
+    },
+    {
+      "source": "CONCACAF",
+      "club": "Municipal",
+      "titles": 1
+    },
+    {
+      "source": "CONCACAF",
+      "club": "Racing CH",
+      "titles": 1
+    },
+    {
+      "source": "CONCACAF",
+      "club": "Alianza",
+      "titles": 1
+    },
+    {
+      "source": "CONCACAF",
+      "club": "Atlético Español",
+      "titles": 1
+    },
+    {
+      "source": "CONCACAF",
+      "club": "Águila",
+      "titles": 1
+    },
+    {
+      "source": "CONCACAF",
+      "club": "UdeG",
+      "titles": 1
+    },
+    {
+      "source": "CONCACAF",
+      "club": "FAS",
+      "titles": 1
+    },
+    {
+      "source": "CONCACAF",
+      "club": "Violette",
+      "titles": 1
+    },
+    {
+      "source": "CONCACAF",
+      "club": "Cartaginés",
+      "titles": 1
+    },
+    {
+      "source": "CAF",
+      "club": "ES Tunis",
+      "titles": 4
+    },
+    {
+      "source": "CAF",
+      "club": "Wydad AC",
+      "titles": 3
+    },
+    {
+      "source": "CAF",
+      "club": "Hafia FC",
+      "titles": 3
+    },
+    {
+      "source": "CAF",
+      "club": "Raja CA",
+      "titles": 3
+    },
+    {
+      "source": "CAF",
+      "club": "Canon Yaoundé",
+      "titles": 3
+    },
+    {
+      "source": "CAF",
+      "club": "Asante Kotoko",
+      "titles": 2
+    },
+    {
+      "source": "CAF",
+      "club": "Hearts of Oak",
+      "titles": 1
+    },
+    {
+      "source": "CAF",
+      "club": "ES Sahel",
+      "titles": 1
+    },
+    {
+      "source": "CAF",
+      "club": "Ismaily",
+      "titles": 1
+    },
+    {
+      "source": "CAF",
+      "club": "AS FAR",
+      "titles": 1
+    },
+    {
+      "source": "CAF",
+      "club": "ASEC Mimosas",
+      "titles": 1
+    },
+    {
+      "source": "CAF",
+      "club": "Oryx Douala",
+      "titles": 1
+    },
+    {
+      "source": "CAF",
+      "club": "Stade d'Abidjan",
+      "titles": 1
+    },
+    {
+      "source": "CAF",
+      "club": "CARA Brazzaville",
+      "titles": 1
+    },
+    {
+      "source": "CAF",
+      "club": "Union Douala",
+      "titles": 1
+    },
+    {
+      "source": "CAF",
+      "club": "Club Africain",
+      "titles": 1
+    },
+    {
+      "source": "AFC",
+      "club": "Esteghlal",
+      "titles": 2
+    },
+    {
+      "source": "AFC",
+      "club": "Seongnam FC",
+      "titles": 2
+    },
+    {
+      "source": "AFC",
+      "club": "Maccabi Tel Aviv",
+      "titles": 2
+    },
+    {
+      "source": "AFC",
+      "club": "Al-Sadd",
+      "titles": 2
+    },
+    {
+      "source": "AFC",
+      "club": "Thai Farmers Bank",
+      "titles": 2
+    },
+    {
+      "source": "AFC",
+      "club": "Suwon Samsung Bluewings",
+      "titles": 2
+    },
+    {
+      "source": "AFC",
+      "club": "Guangzhou",
+      "titles": 2
+    },
+    {
+      "source": "AFC",
+      "club": "Júbilo Iwata",
+      "titles": 1
+    },
+    {
+      "source": "AFC",
+      "club": "Hapoel Tel Aviv",
+      "titles": 1
+    },
+    {
+      "source": "AFC",
+      "club": "Liaoning",
+      "titles": 1
+    },
+    {
+      "source": "AFC",
+      "club": "Busan IPark",
+      "titles": 1
+    },
+    {
+      "source": "AFC",
+      "club": "PAS Tehran",
+      "titles": 1
+    },
+    {
+      "source": "OFC",
+      "club": "Waitakere United",
+      "titles": 2
+    },
+    {
+      "source": "OFC",
+      "club": "Team Wellington",
+      "titles": 1
+    },
+    {
+      "source": "OFC",
+      "club": "Hekari United",
+      "titles": 1
+    },
+    {
+      "source": "OFC",
+      "club": "Adelaide City",
+      "titles": 1
+    },
+    {
+      "source": "OFC",
+      "club": "South Melbourne",
+      "titles": 1
+    },
+    {
+      "source": "OFC",
+      "club": "Wollongong Wolves",
+      "titles": 1
+    },
+    {
+      "source": "OFC",
+      "club": "Hienghène Sport",
+      "titles": 1
+    },
+    {
+      "source": "WORLD",
+      "club": "Ajax",
+      "titles": 2
+    },
+    {
+      "source": "WORLD",
+      "club": "Feyenoord",
+      "titles": 1
+    },
+    {
+      "source": "WORLD",
+      "club": "Red Star Belgrade",
+      "titles": 1
+    },
+    {
+      "source": "cup:Inglaterra",
+      "club": "Blackburn Rovers",
+      "titles": 6
+    },
+    {
+      "source": "cup:Inglaterra",
+      "club": "West Bromwich Albion",
+      "titles": 5
+    },
+    {
+      "source": "cup:Inglaterra",
+      "club": "Wanderers",
+      "titles": 5
+    },
+    {
+      "source": "cup:Inglaterra",
+      "club": "Wolverhampton Wanderers",
+      "titles": 4
+    },
+    {
+      "source": "cup:Inglaterra",
+      "club": "Bolton Wanderers",
+      "titles": 4
+    },
+    {
+      "source": "cup:Inglaterra",
+      "club": "Sheffield United",
+      "titles": 4
+    },
+    {
+      "source": "cup:Inglaterra",
+      "club": "Sheffield Wednesday",
+      "titles": 3
+    },
+    {
+      "source": "cup:Inglaterra",
+      "club": "West Ham United",
+      "titles": 3
+    },
+    {
+      "source": "cup:Inglaterra",
+      "club": "Preston North End",
+      "titles": 2
+    },
+    {
+      "source": "cup:Inglaterra",
+      "club": "Old Etonians",
+      "titles": 2
+    },
+    {
+      "source": "cup:Inglaterra",
+      "club": "Portsmouth",
+      "titles": 2
+    },
+    {
+      "source": "cup:Inglaterra",
+      "club": "Bury",
+      "titles": 2
+    },
+    {
+      "source": "cup:Inglaterra",
+      "club": "Huddersfield Town",
+      "titles": 1
+    },
+    {
+      "source": "cup:Inglaterra",
+      "club": "Leicester City",
+      "titles": 1
+    },
+    {
+      "source": "cup:Inglaterra",
+      "club": "Oxford University",
+      "titles": 1
+    },
+    {
+      "source": "cup:Inglaterra",
+      "club": "Royal Engineers",
+      "titles": 1
+    },
+    {
+      "source": "cup:Inglaterra",
+      "club": "Derby County",
+      "titles": 1
+    },
+    {
+      "source": "cup:Inglaterra",
+      "club": "Southampton",
+      "titles": 1
+    },
+    {
+      "source": "cup:Inglaterra",
+      "club": "Burnley",
+      "titles": 1
+    },
+    {
+      "source": "cup:Inglaterra",
+      "club": "Cardiff City",
+      "titles": 1
+    },
+    {
+      "source": "cup:Inglaterra",
+      "club": "Blackpool",
+      "titles": 1
+    },
+    {
+      "source": "cup:Inglaterra",
+      "club": "Clapham Rovers",
+      "titles": 1
+    },
+    {
+      "source": "cup:Inglaterra",
+      "club": "Notts County",
+      "titles": 1
+    },
+    {
+      "source": "cup:Inglaterra",
+      "club": "Barnsley",
+      "titles": 1
+    },
+    {
+      "source": "cup:Inglaterra",
+      "club": "Charlton Athletic",
+      "titles": 1
+    },
+    {
+      "source": "cup:Inglaterra",
+      "club": "Old Carthusians",
+      "titles": 1
+    },
+    {
+      "source": "cup:Inglaterra",
+      "club": "Blackburn Olympic",
+      "titles": 1
+    },
+    {
+      "source": "cup:Inglaterra",
+      "club": "Bradford City",
+      "titles": 1
+    },
+    {
+      "source": "cup:Inglaterra",
+      "club": "Wimbledon",
+      "titles": 1
+    },
+    {
+      "source": "cup:Inglaterra",
+      "club": "Wigan Athletic",
+      "titles": 1
+    },
+    {
+      "source": "cup:España",
+      "club": "Zaragoza",
+      "titles": 6
+    },
+    {
+      "source": "cup:España",
+      "club": "Real Unión",
+      "titles": 3
+    },
+    {
+      "source": "cup:España",
+      "club": "Arenas",
+      "titles": 1
+    },
+    {
+      "source": "cup:España",
+      "club": "Mallorca",
+      "titles": 1
+    },
+    {
+      "source": "cup:España",
+      "club": "Club Ciclista de San Sebastián",
+      "titles": 1
+    },
+    {
+      "source": "cup:España",
+      "club": "Racing Club de Irún",
+      "titles": 1
+    },
+    {
+      "source": "cup:Italia",
+      "club": "Sampdoria",
+      "titles": 4
+    },
+    {
+      "source": "cup:Italia",
+      "club": "Vado",
+      "titles": 1
+    },
+    {
+      "source": "cup:Italia",
+      "club": "Vicenza",
+      "titles": 1
+    },
+    {
+      "source": "cup:Italia",
+      "club": "Total",
+      "titles": 78
+    },
+    {
+      "source": "cup:Alemania",
+      "club": "1. FC Nürnberg",
+      "titles": 4
+    },
+    {
+      "source": "cup:Alemania",
+      "club": "1. FC Kaiserslautern",
+      "titles": 2
+    },
+    {
+      "source": "cup:Alemania",
+      "club": "Fortuna Düsseldorf",
+      "titles": 2
+    },
+    {
+      "source": "cup:Alemania",
+      "club": "Karlsruher SC",
+      "titles": 2
+    },
+    {
+      "source": "cup:Alemania",
+      "club": "Dresdner SC",
+      "titles": 2
+    },
+    {
+      "source": "cup:Alemania",
+      "club": "1860 Munich",
+      "titles": 2
+    },
+    {
+      "source": "cup:Alemania",
+      "club": "Rot-Weiss Essen",
+      "titles": 1
+    },
+    {
+      "source": "cup:Alemania",
+      "club": "VfL Wolfsburg",
+      "titles": 1
+    },
+    {
+      "source": "cup:Alemania",
+      "club": "KFC Uerdingen 05",
+      "titles": 1
+    },
+    {
+      "source": "cup:Alemania",
+      "club": "Hannover 96",
+      "titles": 1
+    },
+    {
+      "source": "cup:Alemania",
+      "club": "1. FC Lokomotive Leipzig",
+      "titles": 1
+    },
+    {
+      "source": "cup:Alemania",
+      "club": "Kickers Offenbach",
+      "titles": 1
+    },
+    {
+      "source": "cup:Alemania",
+      "club": "Rapid Wien",
+      "titles": 1
+    },
+    {
+      "source": "cup:Alemania",
+      "club": "Schwarz-Weiss Essen",
+      "titles": 1
+    },
+    {
+      "source": "cup:Alemania",
+      "club": "First Vienna",
+      "titles": 1
+    },
+    {
+      "source": "cup:Francia",
+      "club": "Saint-Étienne",
+      "titles": 6
+    },
+    {
+      "source": "cup:Francia",
+      "club": "RC Paris",
+      "titles": 5
+    },
+    {
+      "source": "cup:Francia",
+      "club": "Red Star",
+      "titles": 5
+    },
+    {
+      "source": "cup:Francia",
+      "club": "Bordeaux",
+      "titles": 4
+    },
+    {
+      "source": "cup:Francia",
+      "club": "Nantes",
+      "titles": 4
+    },
+    {
+      "source": "cup:Francia",
+      "club": "Rennes",
+      "titles": 3
+    },
+    {
+      "source": "cup:Francia",
+      "club": "Sète",
+      "titles": 2
+    },
+    {
+      "source": "cup:Francia",
+      "club": "Sedan",
+      "titles": 2
+    },
+    {
+      "source": "cup:Francia",
+      "club": "Sochaux",
+      "titles": 2
+    },
+    {
+      "source": "cup:Francia",
+      "club": "Montpellier",
+      "titles": 2
+    },
+    {
+      "source": "cup:Francia",
+      "club": "Reims",
+      "titles": 2
+    },
+    {
+      "source": "cup:Francia",
+      "club": "Metz",
+      "titles": 2
+    },
+    {
+      "source": "cup:Francia",
+      "club": "Guingamp",
+      "titles": 2
+    },
+    {
+      "source": "cup:Francia",
+      "club": "CASG Paris",
+      "titles": 2
+    },
+    {
+      "source": "cup:Francia",
+      "club": "Olympique de Paris",
+      "titles": 1
+    },
+    {
+      "source": "cup:Francia",
+      "club": "Bastia",
+      "titles": 1
+    },
+    {
+      "source": "cup:Francia",
+      "club": "Club Français",
+      "titles": 1
+    },
+    {
+      "source": "cup:Francia",
+      "club": "Cannes",
+      "titles": 1
+    },
+    {
+      "source": "cup:Francia",
+      "club": "Roubaix",
+      "titles": 1
+    },
+    {
+      "source": "cup:Francia",
+      "club": "Nancy-Lorraine",
+      "titles": 1
+    },
+    {
+      "source": "cup:Francia",
+      "club": "Nancy",
+      "titles": 1
+    },
+    {
+      "source": "cup:Portugal",
+      "club": "Boavista",
+      "titles": 5
+    },
+    {
+      "source": "cup:Portugal",
+      "club": "Vitória de Setúbal",
+      "titles": 3
+    },
+    {
+      "source": "cup:Portugal",
+      "club": "Belenenses",
+      "titles": 3
+    },
+    {
+      "source": "cup:Portugal",
+      "club": "Académica",
+      "titles": 2
+    },
+    {
+      "source": "cup:Portugal",
+      "club": "Leixões",
+      "titles": 1
+    },
+    {
+      "source": "cup:Portugal",
+      "club": "Beira-Mar",
+      "titles": 1
+    },
+    {
+      "source": "cup:Portugal",
+      "club": "Torreense",
+      "titles": 1
+    },
+    {
+      "source": "cup:Portugal",
+      "club": "Estrela da Amadora",
+      "titles": 1
+    },
+    {
+      "source": "cup:Portugal",
+      "club": "Desportivo das Aves",
+      "titles": 1
+    },
+    {
+      "source": "cup:Argentina",
+      "club": "Alumni",
+      "titles": 5
+    },
+    {
+      "source": "cup:Argentina",
+      "club": "San Isidro",
+      "titles": 4
+    },
+    {
+      "source": "cup:Argentina",
+      "club": "Porteño",
+      "titles": 2
+    },
+    {
+      "source": "cup:Argentina",
+      "club": "Arsenal",
+      "titles": 2
+    },
+    {
+      "source": "cup:Argentina",
+      "club": "Quilmes",
+      "titles": 1
+    },
+    {
+      "source": "cup:Argentina",
+      "club": "Tiro Federal",
+      "titles": 1
+    },
+    {
+      "source": "cup:Argentina",
+      "club": "Sportivo Barracas",
+      "titles": 1
+    },
+    {
+      "source": "cup:Argentina",
+      "club": "Sportivo Balcarce",
+      "titles": 1
+    },
+    {
+      "source": "cup:Argentina",
+      "club": "Nueva Chicago",
+      "titles": 1
+    },
+    {
+      "source": "cup:Argentina",
+      "club": "San Martín (T)",
+      "titles": 1
+    },
+    {
+      "source": "cup:Argentina",
+      "club": "Atlanta",
+      "titles": 1
+    },
+    {
+      "source": "cup:Argentina",
+      "club": "Gimnasia y Esgrima (LP)",
+      "titles": 1
+    },
+    {
+      "source": "cup:Argentina",
+      "club": "Colón",
+      "titles": 1
+    },
+    {
+      "source": "cup:Argentina",
+      "club": "Patronato",
+      "titles": 1
+    },
+    {
+      "source": "cup:Brasil",
+      "club": "Sport",
+      "titles": 1
+    },
+    {
+      "source": "cup:Brasil",
+      "club": "Criciúma",
+      "titles": 1
+    },
+    {
+      "source": "cup:Brasil",
+      "club": "Santo André",
+      "titles": 1
+    },
+    {
+      "source": "cup:Brasil",
+      "club": "Paulista",
+      "titles": 1
+    },
+    {
+      "source": "cup:Colombia",
+      "club": "Santa Fe",
+      "titles": 2
+    },
+    {
+      "source": "cup:Colombia",
+      "club": "Boca Juniors de Cali",
+      "titles": 1
+    },
+    {
+      "source": "cup:Colombia",
+      "club": "La Equidad",
+      "titles": 1
+    },
+    {
+      "source": "cup:Paraguay",
+      "club": "Sol de América",
+      "titles": 1
+    },
+    {
+      "source": "cup:Chile",
+      "club": "Santiago Wanderers",
+      "titles": 3
+    },
+    {
+      "source": "cup:Chile",
+      "club": "Deportes Iquique",
+      "titles": 3
+    },
+    {
+      "source": "cup:Chile",
+      "club": "Unión Española",
+      "titles": 2
+    },
+    {
+      "source": "cup:Chile",
+      "club": "Magallanes",
+      "titles": 1
+    },
+    {
+      "source": "cup:Chile",
+      "club": "Luis Cruz",
+      "titles": 1
+    },
+    {
+      "source": "cup:Chile",
+      "club": "Unión San Felipe",
+      "titles": 1
+    },
+    {
+      "source": "cup:Venezuela",
+      "club": "Deportivo Galicia",
+      "titles": 5
+    },
+    {
+      "source": "cup:Venezuela",
+      "club": "Mineros de Guayana",
+      "titles": 3
+    },
+    {
+      "source": "cup:Venezuela",
+      "club": "Deportivo Italia",
+      "titles": 3
+    },
+    {
+      "source": "cup:Venezuela",
+      "club": "Unión Deportiva Canarias",
+      "titles": 2
+    },
+    {
+      "source": "cup:Venezuela",
+      "club": "Valencia",
+      "titles": 2
+    },
+    {
+      "source": "cup:Venezuela",
+      "club": "Deportivo Portugués",
+      "titles": 2
+    },
+    {
+      "source": "cup:Venezuela",
+      "club": "Deportivo Anzoátegui",
+      "titles": 2
+    },
+    {
+      "source": "cup:Venezuela",
+      "club": "Marítimo",
+      "titles": 2
+    },
+    {
+      "source": "cup:Venezuela",
+      "club": "Zulia",
+      "titles": 2
+    },
+    {
+      "source": "cup:Venezuela",
+      "club": "Atlético Zamora",
+      "titles": 1
+    },
+    {
+      "source": "cup:Venezuela",
+      "club": "Aragua",
+      "titles": 1
+    },
+    {
+      "source": "cup:Venezuela",
+      "club": "Tiquire Flores",
+      "titles": 1
+    },
+    {
+      "source": "cup:Venezuela",
+      "club": "Universidad de Los Andes",
+      "titles": 1
+    },
+    {
+      "source": "cup:Venezuela",
+      "club": "Banco Agrícola y Pecuario",
+      "titles": 1
+    },
+    {
+      "source": "cup:Venezuela",
+      "club": "Internacional",
+      "titles": 1
+    },
+    {
+      "source": "cup:México",
+      "club": "Veracruz",
+      "titles": 2
+    },
+    {
+      "source": "cup:México",
+      "club": "Zacatepec",
+      "titles": 2
+    },
+    {
+      "source": "cup:México",
+      "club": "Moctezuma",
+      "titles": 2
+    },
+    {
+      "source": "cup:México",
+      "club": "Tampico",
+      "titles": 1
+    },
+    {
+      "source": "cup:México",
+      "club": "Leones Negros UdeG",
+      "titles": 1
+    },
+    {
+      "source": "cup:México",
+      "club": "Monarcas Morelia",
+      "titles": 1
+    },
+    {
+      "source": "cup:México",
+      "club": "Real Club España",
+      "titles": 1
+    },
+    {
+      "source": "cup:México",
+      "club": "Dorados de Sinaloa",
+      "titles": 1
+    },
+    {
+      "source": "cup:Egipto",
+      "club": "Tersana SC",
+      "titles": 6
+    },
+    {
+      "source": "cup:Egipto",
+      "club": "Ismaily SC",
+      "titles": 2
+    },
+    {
+      "source": "cup:Egipto",
+      "club": "Olympic Club",
+      "titles": 2
+    },
+    {
+      "source": "cup:Egipto",
+      "club": "Haras El Hodoud SC",
+      "titles": 2
+    },
+    {
+      "source": "cup:Egipto",
+      "club": "Al Teram SC",
+      "titles": 1
+    },
+    {
+      "source": "cup:Nigeria",
+      "club": "Lagos Railways (Lagos)",
+      "titles": 7
+    },
+    {
+      "source": "cup:Nigeria",
+      "club": "Stationery Stores (Lagos)",
+      "titles": 4
+    },
+    {
+      "source": "cup:Nigeria",
+      "club": "BCC Lions (Gboko)",
+      "titles": 4
+    },
+    {
+      "source": "cup:Nigeria",
+      "club": "El-Kanemi Warriors (Maiduguri)",
+      "titles": 4
+    },
+    {
+      "source": "cup:Nigeria",
+      "club": "Dolphins FC (Port-Harcourt) [formerly known as Eagle Cement]",
+      "titles": 4
+    },
+    {
+      "source": "cup:Nigeria",
+      "club": "Port Harcourt FC (Port Harcourt)",
+      "titles": 3
+    },
+    {
+      "source": "cup:Nigeria",
+      "club": "Iwuanyanwu Nationale/Heartland (Owerri)",
+      "titles": 3
+    },
+    {
+      "source": "cup:Nigeria",
+      "club": "Lagos ECN (Lagos) (later renamed NEPA)",
+      "titles": 3
+    },
+    {
+      "source": "cup:Nigeria",
+      "club": "Abiola Babes (Abeokuta)",
+      "titles": 2
+    },
+    {
+      "source": "cup:Nigeria",
+      "club": "Julius Berger (Lagos)",
+      "titles": 2
+    },
+    {
+      "source": "cup:Nigeria",
+      "club": "Akwa United (Uyo)",
+      "titles": 2
+    },
+    {
+      "source": "cup:Nigeria",
+      "club": "Leventis United (Ibadan)",
+      "titles": 2
+    },
+    {
+      "source": "cup:Nigeria",
+      "club": "Marine (Lagos)",
+      "titles": 2
+    },
+    {
+      "source": "cup:Nigeria",
+      "club": "Lobi Stars (Makurdi)",
+      "titles": 1
+    },
+    {
+      "source": "cup:Nigeria",
+      "club": "Lagos UAC (Lagos)",
+      "titles": 1
+    },
+    {
+      "source": "cup:Nigeria",
+      "club": "Police (Lagos)",
+      "titles": 1
+    },
+    {
+      "source": "cup:Nigeria",
+      "club": "St Patrick's College (Calabar)",
+      "titles": 1
+    },
+    {
+      "source": "cup:Nigeria",
+      "club": "Ifeanyi Ubah (Nnewi)",
+      "titles": 1
+    },
+    {
+      "source": "cup:Nigeria",
+      "club": "Kaduna United (Kaduna)",
+      "titles": 1
+    },
+    {
+      "source": "cup:Nigeria",
+      "club": "Lagos PAN Bank (Lagos)",
+      "titles": 1
+    },
+    {
+      "source": "cup:Nigeria",
+      "club": "Ocean Boys (Brass)",
+      "titles": 1
+    },
+    {
+      "source": "cup:Nigeria",
+      "club": "Wikki Tourists (Bauchi)",
+      "titles": 1
+    },
+    {
+      "source": "cup:Nigeria",
+      "club": "Bayelsa United (Yenagoa)",
+      "titles": 1
+    },
+    {
+      "source": "cup:Argelia",
+      "club": "WA Tlemcen",
+      "titles": 2
+    },
+    {
+      "source": "cup:Argelia",
+      "club": "USM El Harrach",
+      "titles": 2
+    },
+    {
+      "source": "cup:Argelia",
+      "club": "USM Bel Abbès",
+      "titles": 2
+    },
+    {
+      "source": "cup:Argelia",
+      "club": "NA Hussein Dey",
+      "titles": 1
+    },
+    {
+      "source": "cup:Argelia",
+      "club": "JH Djazaïr",
+      "titles": 1
+    },
+    {
+      "source": "cup:Argelia",
+      "club": "JSM Béjaïa",
+      "titles": 1
+    },
+    {
+      "source": "cup:Argelia",
+      "club": "MC Saïda",
+      "titles": 1
+    },
+    {
+      "source": "cup:Argelia",
+      "club": "Hamra Annaba",
+      "titles": 1
+    },
+    {
+      "source": "cup:Argelia",
+      "club": "CR Béni Thour",
+      "titles": 1
+    },
+    {
+      "source": "cup:Argelia",
+      "club": "MO Béjaïa",
+      "titles": 1
+    },
+    {
+      "source": "cup:Sudáfrica",
+      "club": "Moroka Swallows",
+      "titles": 5
+    },
+    {
+      "source": "cup:Sudáfrica",
+      "club": "SuperSport United",
+      "titles": 5
+    },
+    {
+      "source": "cup:Sudáfrica",
+      "club": "Wits University",
+      "titles": 2
+    },
+    {
+      "source": "cup:Sudáfrica",
+      "club": "Cape Town Spurs / Ajax Cape Town",
+      "titles": 2
+    },
+    {
+      "source": "cup:Sudáfrica",
+      "club": "Santos",
+      "titles": 2
+    },
+    {
+      "source": "cup:Sudáfrica",
+      "club": "Jomo Cosmos",
+      "titles": 1
+    },
+    {
+      "source": "cup:Sudáfrica",
+      "club": "Witbank Black Aces",
+      "titles": 1
+    },
+    {
+      "source": "cup:Sudáfrica",
+      "club": "Free State Stars / Qwa Qwa Stars",
+      "titles": 1
+    },
+    {
+      "source": "cup:Sudáfrica",
+      "club": "Bloemfontein Celtic",
+      "titles": 1
+    },
+    {
+      "source": "cup:Sudáfrica",
+      "club": "Durban City / Maritzburg United",
+      "titles": 1
+    },
+    {
+      "source": "cup:Sudáfrica",
+      "club": "Tshakhuma",
+      "titles": 1
+    },
+    {
+      "source": "cup:Sudáfrica",
+      "club": "Vaal Professionals",
+      "titles": 1
+    },
+    {
+      "source": "cup:Japón",
+      "club": "Keio BRB (Enrolled students and graduates)",
+      "titles": 8
+    },
+    {
+      "source": "cup:Japón",
+      "club": "Kwansei Gakuin University",
+      "titles": 7
+    },
+    {
+      "source": "cup:Japón",
+      "club": "Shonan Bellmare",
+      "titles": 3
+    },
+    {
+      "source": "cup:Japón",
+      "club": "Imperial Univ. of Tokyo LB",
+      "titles": 3
+    },
+    {
+      "source": "cup:Japón",
+      "club": "Waseda University",
+      "titles": 3
+    },
+    {
+      "source": "cup:Japón",
+      "club": "Júbilo Iwata",
+      "titles": 2
+    },
+    {
+      "source": "cup:Japón",
+      "club": "Rijo Shukyu Football Club (Hiroshima)",
+      "titles": 2
+    },
+    {
+      "source": "cup:Japón",
+      "club": "Yokohama Flügels",
+      "titles": 2
+    },
+    {
+      "source": "cup:Japón",
+      "club": "Yawata Steel",
+      "titles": 1
+    },
+    {
+      "source": "cup:Japón",
+      "club": "Keio University (Enrolled students)",
+      "titles": 1
+    },
+    {
+      "source": "cup:Japón",
+      "club": "Chuo University",
+      "titles": 1
+    },
+    {
+      "source": "cup:Japón",
+      "club": "Waseda University WMW",
+      "titles": 1
+    },
+    {
+      "source": "cup:Japón",
+      "club": "Chuo University Club",
+      "titles": 1
+    },
+    {
+      "source": "cup:Japón",
+      "club": "Nagoya Shukyu-dan",
+      "titles": 1
+    },
+    {
+      "source": "cup:Japón",
+      "club": "Nippon Kokan",
+      "titles": 1
+    },
+    {
+      "source": "cup:Japón",
+      "club": "Tokyo Shukyu-dan",
+      "titles": 1
+    },
+    {
+      "source": "cup:Japón",
+      "club": "Astra Club (Tokyo)",
+      "titles": 1
+    },
+    {
+      "source": "cup:Japón",
+      "club": "Kobe-Ichi Junior High School Club",
+      "titles": 1
+    },
+    {
+      "source": "cup:Japón",
+      "club": "Tokyo Old Boys Club",
+      "titles": 1
+    },
+    {
+      "source": "cup:Japón",
+      "club": "Kyungsung FC",
+      "titles": 1
+    },
+    {
+      "source": "cup:Japón",
+      "club": "Ventforet Kofu",
+      "titles": 1
+    },
+    {
+      "source": "cup:Arabia Saudita",
+      "club": "Al-Wehda",
+      "titles": 1
+    },
+    {
+      "source": "cup:Arabia Saudita",
+      "club": "Total",
+      "titles": 37
+    },
+    {
+      "source": "cup:Corea del Sur",
+      "club": "Suwon Samsung Bluewings",
+      "titles": 5
+    },
+    {
+      "source": "cup:Corea del Sur",
+      "club": "Jeonnam Dragons",
+      "titles": 4
+    },
+    {
+      "source": "cup:Corea del Sur",
+      "club": "Seongnam FC",
+      "titles": 3
+    },
+    {
+      "source": "cup:Corea del Sur",
+      "club": "Busan IPark",
+      "titles": 1
+    },
+    {
+      "source": "cup:Corea del Sur",
+      "club": "Daegu FC",
+      "titles": 1
+    },
+    {
+      "source": "cup:Australia / Nueva Zelanda",
+      "club": "South Melbourne FC",
+      "titles": 1
+    },
+    {
+      "source": "cup:Emiratos Árabes Unidos",
+      "club": "Al Shabab",
+      "titles": 4
+    },
+    {
+      "source": "cup:Emiratos Árabes Unidos",
+      "club": "Al Shaab",
+      "titles": 1
+    },
+    {
+      "source": "cup:Emiratos Árabes Unidos",
+      "club": "Emirates",
+      "titles": 1
+    },
+    {
+      "source": "cup:Emiratos Árabes Unidos",
+      "club": "Total",
+      "titles": 49
+    },
+    {
+      "source": "cup:Nueva Zelanda",
+      "club": "University-Mount Wellington",
+      "titles": 7
+    },
+    {
+      "source": "cup:Nueva Zelanda",
+      "club": "Christchurch United",
+      "titles": 7
+    },
+    {
+      "source": "cup:Nueva Zelanda",
+      "club": "North Shore United",
+      "titles": 6
+    },
+    {
+      "source": "cup:Nueva Zelanda",
+      "club": "Central United",
+      "titles": 5
+    },
+    {
+      "source": "cup:Nueva Zelanda",
+      "club": "Waterside",
+      "titles": 4
+    },
+    {
+      "source": "cup:Nueva Zelanda",
+      "club": "Western",
+      "titles": 4
+    },
+    {
+      "source": "cup:Nueva Zelanda",
+      "club": "Manurewa AFC",
+      "titles": 4
+    },
+    {
+      "source": "cup:Nueva Zelanda",
+      "club": "Petone",
+      "titles": 3
+    },
+    {
+      "source": "cup:Nueva Zelanda",
+      "club": "Waitakere City",
+      "titles": 3
+    },
+    {
+      "source": "cup:Nueva Zelanda",
+      "club": "Western Suburbs",
+      "titles": 3
+    },
+    {
+      "source": "cup:Ecuador",
+      "club": "El Nacional",
+      "titles": 2
+    },
+    {
+      "source": "CANCUP",
+      "club": "Forge FC",
+      "titles": 1
+    },
+    {
+      "source": "PTold",
+      "club": "Belenenses",
+      "titles": 3
+    },
+    {
+      "source": "PTold",
+      "club": "Olhanense",
+      "titles": 1
+    },
+    {
+      "source": "PTold",
+      "club": "Carcavelinhos",
+      "titles": 1
+    },
+    {
+      "source": "super:Inglaterra",
+      "club": "Wolverhampton Wanderers",
+      "titles": 4
+    },
+    {
+      "source": "super:Inglaterra",
+      "club": "Leicester City",
+      "titles": 2
+    },
+    {
+      "source": "super:Inglaterra",
+      "club": "West Bromwich Albion",
+      "titles": 2
+    },
+    {
+      "source": "super:Inglaterra",
+      "club": "Burnley",
+      "titles": 2
+    },
+    {
+      "source": "super:Inglaterra",
+      "club": "Blackburn Rovers",
+      "titles": 1
+    },
+    {
+      "source": "super:Inglaterra",
+      "club": "Huddersfield Town",
+      "titles": 1
+    },
+    {
+      "source": "super:Inglaterra",
+      "club": "Cardiff City",
+      "titles": 1
+    },
+    {
+      "source": "super:Inglaterra",
+      "club": "Sheffield Wednesday",
+      "titles": 1
+    },
+    {
+      "source": "super:Inglaterra",
+      "club": "Bolton Wanderers",
+      "titles": 1
+    },
+    {
+      "source": "super:Inglaterra",
+      "club": "Derby County",
+      "titles": 1
+    },
+    {
+      "source": "super:Inglaterra",
+      "club": "Portsmouth",
+      "titles": 1
+    },
+    {
+      "source": "super:Inglaterra",
+      "club": "West Ham United",
+      "titles": 1
+    },
+    {
+      "source": "super:España",
+      "club": "Zaragoza",
+      "titles": 1
+    },
+    {
+      "source": "super:España",
+      "club": "Mallorca",
+      "titles": 1
+    },
+    {
+      "source": "super:Italia",
+      "club": "Sampdoria",
+      "titles": 1
+    },
+    {
+      "source": "super:Alemania",
+      "club": "1. FC Kaiserslautern",
+      "titles": 1
+    },
+    {
+      "source": "super:Alemania",
+      "club": "VfL Wolfsburg",
+      "titles": 1
+    },
+    {
+      "source": "super:Francia",
+      "club": "Saint-Étienne",
+      "titles": 5
+    },
+    {
+      "source": "super:Francia",
+      "club": "Reims",
+      "titles": 5
+    },
+    {
+      "source": "super:Francia",
+      "club": "Nantes",
+      "titles": 3
+    },
+    {
+      "source": "super:Francia",
+      "club": "Bordeaux",
+      "titles": 3
+    },
+    {
+      "source": "super:Francia",
+      "club": "Rennes",
+      "titles": 1
+    },
+    {
+      "source": "super:Francia",
+      "club": "Sedan",
+      "titles": 1
+    },
+    {
+      "source": "super:Francia",
+      "club": "Bastia",
+      "titles": 1
+    },
+    {
+      "source": "super:Portugal",
+      "club": "Boavista",
+      "titles": 3
+    },
+    {
+      "source": "super:Colombia",
+      "club": "Santa Fe",
+      "titles": 5
+    },
+    {
+      "source": "super:Chile",
+      "club": "Magallanes",
+      "titles": 1
+    },
+    {
+      "source": "super:Chile",
+      "club": "Unión Española",
+      "titles": 1
+    },
+    {
+      "source": "super:México",
+      "club": "Marte",
+      "titles": 2
+    },
+    {
+      "source": "super:México",
+      "club": "Real Club España",
+      "titles": 2
+    },
+    {
+      "source": "super:México",
+      "club": "Zacatepec",
+      "titles": 1
+    },
+    {
+      "source": "super:México",
+      "club": "Tampico",
+      "titles": 1
+    },
+    {
+      "source": "super:México",
+      "club": "Moctezuma",
+      "titles": 1
+    },
+    {
+      "source": "super:México",
+      "club": "Oro",
+      "titles": 1
+    },
+    {
+      "source": "super:Egipto",
+      "club": "Haras El Hodoud",
+      "titles": 1
+    },
+    {
+      "source": "super:Japón",
+      "club": "Júbilo Iwata",
+      "titles": 3
+    },
+    {
+      "source": "super:Japón",
+      "club": "Shonan Bellmare",
+      "titles": 2
+    },
+    {
+      "source": "super:Corea del Sur",
+      "club": "Suwon Samsung Bluewings",
+      "titles": 3
+    },
+    {
+      "source": "super:Corea del Sur",
+      "club": "Seongnam Ilhwa Chunma",
+      "titles": 1
+    },
+    {
+      "source": "super:Emiratos Árabes Unidos",
+      "club": "Emirates",
+      "titles": 1
+    },
+    {
+      "source": "super:Emiratos Árabes Unidos",
+      "club": "Al Shaab",
+      "titles": 1
+    },
+    {
+      "source": "lc:Inglaterra",
+      "club": "Leicester City",
+      "titles": 3
+    },
+    {
+      "source": "lc:Inglaterra",
+      "club": "Norwich City",
+      "titles": 2
+    },
+    {
+      "source": "lc:Inglaterra",
+      "club": "Birmingham City",
+      "titles": 2
+    },
+    {
+      "source": "lc:Inglaterra",
+      "club": "Wolverhampton Wanderers",
+      "titles": 2
+    },
+    {
+      "source": "lc:Inglaterra",
+      "club": "West Bromwich Albion",
+      "titles": 1
+    },
+    {
+      "source": "lc:Inglaterra",
+      "club": "Middlesbrough",
+      "titles": 1
+    },
+    {
+      "source": "lc:Inglaterra",
+      "club": "Queens Park Rangers",
+      "titles": 1
+    },
+    {
+      "source": "lc:Inglaterra",
+      "club": "Stoke City",
+      "titles": 1
+    },
+    {
+      "source": "lc:Inglaterra",
+      "club": "Luton Town",
+      "titles": 1
+    },
+    {
+      "source": "lc:Inglaterra",
+      "club": "Sheffield Wednesday",
+      "titles": 1
+    },
+    {
+      "source": "lc:Inglaterra",
+      "club": "Swindon Town",
+      "titles": 1
+    },
+    {
+      "source": "lc:Inglaterra",
+      "club": "Oxford United",
+      "titles": 1
+    },
+    {
+      "source": "lc:Inglaterra",
+      "club": "Blackburn Rovers",
+      "titles": 1
+    },
+    {
+      "source": "lc:Inglaterra",
+      "club": "Swansea City",
+      "titles": 1
+    },
+    {
+      "source": "lc:Alemania",
+      "club": "Hertha BSC",
+      "titles": 2
+    },
+    {
+      "source": "lc:Francia",
+      "club": "Bordeaux",
+      "titles": 3
+    },
+    {
+      "source": "lc:Francia",
+      "club": "Metz",
+      "titles": 2
+    },
+    {
+      "source": "lc:Francia",
+      "club": "Laval",
+      "titles": 2
+    },
+    {
+      "source": "lc:Francia",
+      "club": "Montpellier",
+      "titles": 1
+    },
+    {
+      "source": "lc:Francia",
+      "club": "Nantes",
+      "titles": 1
+    },
+    {
+      "source": "lc:Francia",
+      "club": "Sochaux",
+      "titles": 1
+    },
+    {
+      "source": "lc:Francia",
+      "club": "Nancy",
+      "titles": 1
+    },
+    {
+      "source": "lc:Francia",
+      "club": "Reims",
+      "titles": 1
+    },
+    {
+      "source": "lc:Francia",
+      "club": "Gueugnon",
+      "titles": 1
+    },
+    {
+      "source": "lc:Francia",
+      "club": "Saint-Étienne",
+      "titles": 1
+    },
+    {
+      "source": "lc:Portugal",
+      "club": "Vitória de Setúbal",
+      "titles": 1
+    },
+    {
+      "source": "lc:Sudáfrica",
+      "club": "Bidvest Wits/Wits University",
+      "titles": 3
+    },
+    {
+      "source": "lc:Sudáfrica",
+      "club": "Ajax Cape Town",
+      "titles": 2
+    },
+    {
+      "source": "lc:Sudáfrica",
+      "club": "Jomo Cosmos",
+      "titles": 2
+    },
+    {
+      "source": "lc:Sudáfrica",
+      "club": "Platinum Stars/ Silver Stars",
+      "titles": 2
+    },
+    {
+      "source": "lc:Sudáfrica",
+      "club": "Umtata Bush Bucks",
+      "titles": 2
+    },
+    {
+      "source": "lc:Sudáfrica",
+      "club": "Supersport United",
+      "titles": 1
+    },
+    {
+      "source": "lc:Sudáfrica",
+      "club": "Bloemfontein Celtic",
+      "titles": 1
+    },
+    {
+      "source": "lc:Sudáfrica",
+      "club": "Arcadia Shepherds",
+      "titles": 1
+    },
+    {
+      "source": "lc:Sudáfrica",
+      "club": "Durban Bush Bucks",
+      "titles": 1
+    },
+    {
+      "source": "lc:Sudáfrica",
+      "club": "Dynamos",
+      "titles": 1
+    },
+    {
+      "source": "lc:Sudáfrica",
+      "club": "Cape Town City",
+      "titles": 1
+    },
+    {
+      "source": "lc:Sudáfrica",
+      "club": "Baroka",
+      "titles": 1
+    },
+    {
+      "source": "lc:Sudáfrica",
+      "club": "Magesi",
+      "titles": 1
+    },
+    {
+      "source": "lc:Japón",
+      "club": "Júbilo Iwata",
+      "titles": 2
+    },
+    {
+      "source": "lc:Japón",
+      "club": "Oita Trinita",
+      "titles": 1
+    },
+    {
+      "source": "lc:Japón",
+      "club": "Shonan Bellmare",
+      "titles": 1
+    },
+    {
+      "source": "lc:Corea del Sur",
+      "club": "Suwon Samsung Bluewings",
+      "titles": 6
+    },
+    {
+      "source": "lc:Corea del Sur",
+      "club": "Busan IPark",
+      "titles": 3
+    },
+    {
+      "source": "lc:Corea del Sur",
+      "club": "Seongnam Ilhwa Chunma",
+      "titles": 3
+    },
+    {
+      "source": "lc:Emiratos Árabes Unidos",
+      "club": "Al Shabab",
+      "titles": 1
+    },
+    {
+      "source": "lc:Arabia Saudita",
+      "club": "Al-Wehda",
+      "titles": 1
+    },
+    {
+      "source": "Top8",
+      "club": "Moroka Swallows",
+      "titles": 3
+    },
+    {
+      "source": "Top8",
+      "club": "Bidvest Wits",
+      "titles": 3
+    },
+    {
+      "source": "Top8",
+      "club": "SuperSport United",
+      "titles": 3
+    },
+    {
+      "source": "Top8",
+      "club": "Arcadia Shepherds",
+      "titles": 1
+    },
+    {
+      "source": "Top8",
+      "club": "Santos",
+      "titles": 1
+    },
+    {
+      "source": "Top8",
+      "club": "Jomo Cosmos",
+      "titles": 1
+    },
+    {
+      "source": "Top8",
+      "club": "Witbank Black Aces",
+      "titles": 1
+    },
+    {
+      "source": "Top8",
+      "club": "Bloemfontein Celtic",
+      "titles": 1
+    },
+    {
+      "source": "Top8",
+      "club": "Platinum Stars",
+      "titles": 1
+    },
+    {
+      "source": "Top8",
+      "club": "Ajax Cape Town",
+      "titles": 1
+    },
+    {
+      "source": "Top8",
+      "club": "Cape Town City",
+      "titles": 1
+    },
+    {
+      "source": "NSLCup",
+      "club": "Adelaide City",
+      "titles": 3
+    },
+    {
+      "source": "NSLCup",
+      "club": "Parramatta Eagles",
+      "titles": 2
+    },
+    {
+      "source": "NSLCup",
+      "club": "Brisbane City",
+      "titles": 2
+    },
+    {
+      "source": "NSLCup",
+      "club": "Sydney Olympic",
+      "titles": 2
+    },
+    {
+      "source": "NSLCup",
+      "club": "APIA Leichhardt Tigers",
+      "titles": 2
+    },
+    {
+      "source": "NSLCup",
+      "club": "South Melbourne",
+      "titles": 2
+    },
+    {
+      "source": "NSLCup",
+      "club": "Heidelberg United",
+      "titles": 1
+    },
+    {
+      "source": "NSLCup",
+      "club": "Marconi-Fairfield",
+      "titles": 1
+    },
+    {
+      "source": "NSLCup",
+      "club": "Sydney United",
+      "titles": 1
+    },
+    {
+      "source": "NSLCup",
+      "club": "Melbourne Knights",
+      "titles": 1
+    },
+    {
+      "source": "NSLCup",
+      "club": "Brisbane Lions",
+      "titles": 1
+    },
+    {
+      "source": "NSLCup",
+      "club": "Newcastle Rosebud United",
+      "titles": 1
+    },
+    {
+      "source": "NSLCup",
+      "club": "Sydney City",
+      "titles": 1
+    },
+    {
+      "source": "NSLCup",
+      "club": "Collingwood Warriors",
+      "titles": 1
+    },
+    {
+      "source": "other:EuropaLeague",
+      "club": "Feyenoord",
+      "titles": 2
+    },
+    {
+      "source": "other:EuropaLeague",
+      "club": "IFK Göteborg",
+      "titles": 2
+    },
+    {
+      "source": "other:EuropaLeague",
+      "club": "Anderlecht",
+      "titles": 1
+    },
+    {
+      "source": "other:EuropaLeague",
+      "club": "Ajax",
+      "titles": 1
+    },
+    {
+      "source": "other:EuropaLeague",
+      "club": "PSV Eindhoven",
+      "titles": 1
+    },
+    {
+      "source": "other:EuropaLeague",
+      "club": "Galatasaray",
+      "titles": 1
+    },
+    {
+      "source": "other:EuropaLeague",
+      "club": "CSKA Moscow",
+      "titles": 1
+    },
+    {
+      "source": "other:EuropaLeague",
+      "club": "Zenit Saint Petersburg",
+      "titles": 1
+    },
+    {
+      "source": "other:EuropaLeague",
+      "club": "Shakhtar Donetsk",
+      "titles": 1
+    },
+    {
+      "source": "other:WinnersCup",
+      "club": "Anderlecht",
+      "titles": 2
+    },
+    {
+      "source": "other:WinnersCup",
+      "club": "Dynamo Kyiv",
+      "titles": 2
+    },
+    {
+      "source": "other:WinnersCup",
+      "club": "Rangers",
+      "titles": 1
+    },
+    {
+      "source": "other:WinnersCup",
+      "club": "West Ham United",
+      "titles": 1
+    },
+    {
+      "source": "other:WinnersCup",
+      "club": "Ajax",
+      "titles": 1
+    },
+    {
+      "source": "other:WinnersCup",
+      "club": "Sampdoria",
+      "titles": 1
+    },
+    {
+      "source": "other:WinnersCup",
+      "club": "Slovan Bratislava",
+      "titles": 1
+    },
+    {
+      "source": "other:WinnersCup",
+      "club": "1. FC Magdeburg",
+      "titles": 1
+    },
+    {
+      "source": "other:WinnersCup",
+      "club": "Dinamo Tbilisi",
+      "titles": 1
+    },
+    {
+      "source": "other:WinnersCup",
+      "club": "Aberdeen",
+      "titles": 1
+    },
+    {
+      "source": "other:WinnersCup",
+      "club": "KV Mechelen",
+      "titles": 1
+    },
+    {
+      "source": "other:WinnersCup",
+      "club": "Zaragoza",
+      "titles": 1
+    },
+    {
+      "source": "other:Conference",
+      "club": "West Ham United",
+      "titles": 1
+    },
+    {
+      "source": "other:Conference",
+      "club": "Olympiacos",
+      "titles": 1
+    },
+    {
+      "source": "other:EuroSuper",
+      "club": "Ajax",
+      "titles": 2
+    },
+    {
+      "source": "other:EuroSuper",
+      "club": "Anderlecht",
+      "titles": 2
+    },
+    {
+      "source": "other:EuroSuper",
+      "club": "Dynamo Kyiv",
+      "titles": 1
+    },
+    {
+      "source": "other:EuroSuper",
+      "club": "Aberdeen",
+      "titles": 1
+    },
+    {
+      "source": "other:EuroSuper",
+      "club": "Steaua București",
+      "titles": 1
+    },
+    {
+      "source": "other:EuroSuper",
+      "club": "KV Mechelen",
+      "titles": 1
+    },
+    {
+      "source": "other:EuroSuper",
+      "club": "Galatasaray",
+      "titles": 1
+    },
+    {
+      "source": "other:EuroSuper",
+      "club": "Zenit Saint Petersburg",
+      "titles": 1
+    },
+    {
+      "source": "other:Intertoto",
+      "club": "Karlsruher SC",
+      "titles": 1
+    },
+    {
+      "source": "other:Intertoto",
+      "club": "Montpellier",
+      "titles": 1
+    },
+    {
+      "source": "other:Intertoto",
+      "club": "Bordeaux",
+      "titles": 1
+    },
+    {
+      "source": "other:Intertoto",
+      "club": "Guingamp",
+      "titles": 1
+    },
+    {
+      "source": "other:Intertoto",
+      "club": "Silkeborg",
+      "titles": 1
+    },
+    {
+      "source": "other:Intertoto",
+      "club": "Bastia",
+      "titles": 1
+    },
+    {
+      "source": "other:Intertoto",
+      "club": "West Ham United",
+      "titles": 1
+    },
+    {
+      "source": "other:Intertoto",
+      "club": "Perugia",
+      "titles": 1
+    },
+    {
+      "source": "other:Fairs",
+      "club": "Zaragoza",
+      "titles": 1
+    },
+    {
+      "source": "other:Fairs",
+      "club": "Ferencváros",
+      "titles": 1
+    },
+    {
+      "source": "other:Fairs",
+      "club": "Dinamo Zagreb",
+      "titles": 1
+    },
+    {
+      "source": "other:Sudamericana",
+      "club": "Pachuca",
+      "titles": 1
+    },
+    {
+      "source": "other:Sudamericana",
+      "club": "Arsenal",
+      "titles": 1
+    },
+    {
+      "source": "other:Sudamericana",
+      "club": "Santa Fe",
+      "titles": 1
+    },
+    {
+      "source": "other:CAFConfed",
+      "club": "RS Berkane",
+      "titles": 3
+    },
+    {
+      "source": "other:CAFConfed",
+      "club": "CS Sfaxien",
+      "titles": 3
+    },
+    {
+      "source": "other:CAFConfed",
+      "club": "Étoile du Sahel",
+      "titles": 2
+    },
+    {
+      "source": "other:CAFConfed",
+      "club": "Raja CA",
+      "titles": 2
+    },
+    {
+      "source": "other:CAFConfed",
+      "club": "FAR Rabat",
+      "titles": 1
+    },
+    {
+      "source": "other:CAFConfed",
+      "club": "Hearts of Oak",
+      "titles": 1
+    },
+    {
+      "source": "other:CAFConfed",
+      "club": "Stade Malien",
+      "titles": 1
+    },
+    {
+      "source": "other:CAFConfed",
+      "club": "FUS Rabat",
+      "titles": 1
+    },
+    {
+      "source": "other:CAFConfed",
+      "club": "MAS Fez",
+      "titles": 1
+    },
+    {
+      "source": "other:CAFConfed",
+      "club": "AC Léopards",
+      "titles": 1
+    },
+    {
+      "source": "other:CAFCup",
+      "club": "Étoile du Sahel",
+      "titles": 2
+    },
+    {
+      "source": "other:CAFCup",
+      "club": "Stella Club d'Adjamé",
+      "titles": 1
+    },
+    {
+      "source": "other:CAFCup",
+      "club": "Kawkab Marrakech",
+      "titles": 1
+    },
+    {
+      "source": "other:CAFCup",
+      "club": "Espérance",
+      "titles": 1
+    },
+    {
+      "source": "other:CAFCup",
+      "club": "CS Sfaxien",
+      "titles": 1
+    },
+    {
+      "source": "other:CAFCup",
+      "club": "Raja CA",
+      "titles": 1
+    },
+    {
+      "source": "other:CAFWinners",
+      "club": "El Mokawloon SC",
+      "titles": 3
+    },
+    {
+      "source": "other:CAFWinners",
+      "club": "Africa Sports National",
+      "titles": 2
+    },
+    {
+      "source": "other:CAFWinners",
+      "club": "ÉS Sahel",
+      "titles": 2
+    },
+    {
+      "source": "other:CAFWinners",
+      "club": "Canon Yaoundé",
+      "titles": 1
+    },
+    {
+      "source": "other:CAFWinners",
+      "club": "Tonnerre Yaoundé",
+      "titles": 1
+    },
+    {
+      "source": "other:CAFWinners",
+      "club": "Gor Mahia FC",
+      "titles": 1
+    },
+    {
+      "source": "other:CAFWinners",
+      "club": "BCC Lions",
+      "titles": 1
+    },
+    {
+      "source": "other:CAFWinners",
+      "club": "Power Dynamos FC",
+      "titles": 1
+    },
+    {
+      "source": "other:CAFWinners",
+      "club": "ES Tunis",
+      "titles": 1
+    },
+    {
+      "source": "other:CAFWinners",
+      "club": "Horoya AC",
+      "titles": 1
+    },
+    {
+      "source": "other:CAFWinners",
+      "club": "Union Douala",
+      "titles": 1
+    },
+    {
+      "source": "other:CAFWinners",
+      "club": "CA Bizerte",
+      "titles": 1
+    },
+    {
+      "source": "other:CAFWinners",
+      "club": "Al-Merrikh SC",
+      "titles": 1
+    },
+    {
+      "source": "other:CAFWinners",
+      "club": "DC Motema Pembe",
+      "titles": 1
+    },
+    {
+      "source": "other:CAFWinners",
+      "club": "Wydad AC Casablanca",
+      "titles": 1
+    },
+    {
+      "source": "other:CAFSuper",
+      "club": "ES Sahel",
+      "titles": 2
+    },
+    {
+      "source": "other:CAFSuper",
+      "club": "Raja CA",
+      "titles": 2
+    },
+    {
+      "source": "other:CAFSuper",
+      "club": "ES Tunis",
+      "titles": 1
+    },
+    {
+      "source": "other:CAFSuper",
+      "club": "Wydad AC",
+      "titles": 1
+    },
+    {
+      "source": "other:CAFSuper",
+      "club": "RS Berkane",
+      "titles": 1
+    },
+    {
+      "source": "other:CAFSuper",
+      "club": "Africa Sports",
+      "titles": 1
+    },
+    {
+      "source": "other:CAFSuper",
+      "club": "Hearts of Oak",
+      "titles": 1
+    },
+    {
+      "source": "other:CAFSuper",
+      "club": "ASEC Mimosas",
+      "titles": 1
+    },
+    {
+      "source": "other:CAFSuper",
+      "club": "Maghreb Fes",
+      "titles": 1
+    },
+    {
+      "source": "other:AFCCup",
+      "club": "Al-Kuwait",
+      "titles": 3
+    },
+    {
+      "source": "other:AFCCup",
+      "club": "Al-Quwa Al-Jawiya",
+      "titles": 3
+    },
+    {
+      "source": "other:AFCCup",
+      "club": "Al-Muharraq",
+      "titles": 2
+    },
+    {
+      "source": "other:AFCCup",
+      "club": "Al-Qadsia",
+      "titles": 1
+    },
+    {
+      "source": "other:AFCCup",
+      "club": "Nasaf Qarshi",
+      "titles": 1
+    },
+    {
+      "source": "other:AFCCup",
+      "club": "Al-Ahed",
+      "titles": 1
+    },
+    {
+      "source": "other:AFCCup",
+      "club": "Al-Jaish",
+      "titles": 1
+    },
+    {
+      "source": "other:AFCCup",
+      "club": "Shabab Al-Ordon",
+      "titles": 1
+    },
+    {
+      "source": "other:AFCCup",
+      "club": "Johor Darul Ta'zim",
+      "titles": 1
+    },
+    {
+      "source": "other:AFCCup",
+      "club": "Al-Seeb",
+      "titles": 1
+    },
+    {
+      "source": "other:AsianWinners",
+      "club": "Persepolis",
+      "titles": 1
+    },
+    {
+      "source": "other:AsianWinners",
+      "club": "Yokohama Flügels",
+      "titles": 1
+    },
+    {
+      "source": "other:AsianWinners",
+      "club": "Shonan Bellmare",
+      "titles": 1
+    },
+    {
+      "source": "other:AsianSuper",
+      "club": "Suwon Samsung Bluewings",
+      "titles": 2
+    },
+    {
+      "source": "other:AsianSuper",
+      "club": "Yokohama Flügels",
+      "titles": 1
+    },
+    {
+      "source": "other:AsianSuper",
+      "club": "Cheonan Ilhwa Chunma",
+      "titles": 1
+    },
+    {
+      "source": "other:AsianSuper",
+      "club": "Júbilo Iwata",
+      "titles": 1
+    },
+    {
+      "source": "other:ConcacafLeague",
+      "club": "Olimpia",
+      "titles": 2
+    },
+    {
+      "source": "other:ConcacafLeague",
+      "club": "Saprissa",
+      "titles": 1
+    },
+    {
+      "source": "other:ConcacafLeague",
+      "club": "Alajuelense",
+      "titles": 1
+    },
+    {
+      "source": "other:ConcacafLeague",
+      "club": "Herediano",
+      "titles": 1
+    },
+    {
+      "source": "other:ConcacafLeague",
+      "club": "Comunicaciones",
+      "titles": 1
+    }
+  ],
+  "ambiguous": [],
+  "missingFoundations": [
+    "Nigeria:Barau FC",
+    "Nigeria:Shooting Stars FC",
+    "Nigeria:Warri Wolves",
+    "RD Congo:AF Anges Verts",
+    "RD Congo:AS Malole",
+    "RD Congo:AS New Soger",
+    "RD Congo:Butras",
+    "RD Congo:Céleste FC",
+    "RD Congo:CS Manika",
+    "RD Congo:Étoile du Congo de Buta",
+    "RD Congo:FC Tanganyika",
+    "RD Congo:JSK",
+    "RD Congo:New Jak FC",
+    "RD Congo:Novakin"
+  ],
+  "foundationFallbacks": [
+    "Alemania:Mainz 05",
+    "Uruguay:Colón",
+    "RD Congo:FC Étoile du Kivu",
+    "RD Congo:FC Mk de Kinshasa",
+    "RD Congo:OC Renaissance",
+    "Argelia:JS Kabylie",
+    "Argelia:MB Rouisset",
+    "Argelia:MC Alger",
+    "Argelia:Olympique Akbou",
+    "Argelia:Témouchent",
+    "Argelia:US Biskra",
+    "Argelia:USM Alger",
+    "Argelia:USM Khenchela",
+    "Sudáfrica:AmaZulu",
+    "Sudáfrica:Chippa United",
+    "Sudáfrica:Durban City",
+    "Sudáfrica:Kruger United FC",
+    "Sudáfrica:Golden Arrows",
+    "Sudáfrica:Milford FC Richards Bay",
+    "Sudáfrica:Marumo Gallants FC",
+    "Sudáfrica:Polokwane City",
+    "Sudáfrica:Richards Bay FC",
+    "Sudáfrica:Sekhukhune United",
+    "Sudáfrica:Siwelele FC",
+    "Sudáfrica:Stellenbosch FC",
+    "Sudáfrica:TS Galaxy FC",
+    "Japón:Avispa Fukuoka",
+    "Japón:Cerezo Osaka",
+    "Japón:Fagiano Okayama",
+    "Japón:FC Tokyo",
+    "Japón:Gamba Osaka",
+    "Japón:Kawasaki Frontale",
+    "Japón:Kyoto Sanga",
+    "Japón:Machida Zelvia",
+    "Japón:Mito HollyHock",
+    "Japón:Nagoya Grampus",
+    "Japón:Sanfrecce Hiroshima",
+    "Japón:Shimizu S-Pulse",
+    "Japón:Tokyo Verdy",
+    "Japón:Urawa Red Diamonds",
+    "Japón:V-Varen Nagasaki",
+    "Japón:Vissel Kobe",
+    "Japón:Yokohama F. Marinos",
+    "Arabia Saudita:Abha Club",
+    "Arabia Saudita:Al-Diriyah",
+    "Arabia Saudita:Al-Faisaly",
+    "Arabia Saudita:Al-Fateh",
+    "Arabia Saudita:Al Kholood Club",
+    "Arabia Saudita:Al-Nassr",
+    "Arabia Saudita:Al-Taawoun FC",
+    "Arabia Saudita:Khaleej FC",
+    "Arabia Saudita:Neom SC",
+    "Corea del Sur:Bucheon FC 1995",
+    "Corea del Sur:Daejeon Citizen",
+    "Corea del Sur:FC Anyang",
+    "Corea del Sur:FC Seoul",
+    "Corea del Sur:Gwangju FC",
+    "Corea del Sur:Incheon United",
+    "Corea del Sur:Jeju United",
+    "Corea del Sur:Jeonbuk Hyundai Motors",
+    "Corea del Sur:Seoul E-Land FC",
+    "Australia / Nueva Zelanda:Adelaide United",
+    "Australia / Nueva Zelanda:Auckland FC",
+    "Australia / Nueva Zelanda:Melbourne City",
+    "Sudáfrica:Kaizer Chiefs",
+    "Australia / Nueva Zelanda:Wellington Phoenix",
+    "Emiratos Árabes Unidos:Ajman Club",
+    "Emiratos Árabes Unidos:Al-Jazira",
+    "Emiratos Árabes Unidos:Al-Nasr",
+    "Emiratos Árabes Unidos:Al-Wahda",
+    "Emiratos Árabes Unidos:Al Wasl",
+    "Emiratos Árabes Unidos:Baniyas",
+    "Emiratos Árabes Unidos:Dubai United",
+    "Emiratos Árabes Unidos:Hatta Club",
+    "Sudáfrica:Orlando Pirates",
+    "Emiratos Árabes Unidos:Khor Fakkan Club",
+    "Emiratos Árabes Unidos:Shabab Al Ahli Dubai",
+    "Emiratos Árabes Unidos:Sharjah FC",
+    "Nueva Zelanda:Auckland City",
+    "Nueva Zelanda:Auckland FC 2",
+    "Nueva Zelanda:Birkenhead United",
+    "Arabia Saudita:Al-Hilal",
+    "Nueva Zelanda:Eastern Suburbs",
+    "Nueva Zelanda:Ferrymead Bays",
+    "Nueva Zelanda:Miramar",
+    "Japón:JEF United Chiba",
+    "Nueva Zelanda:Wellington Olympic",
+    "Nueva Zelanda:Wellington Phoenix II",
+    "Nueva Zelanda:Cashmere Technical",
+    "Brasil:Fortaleza",
+    "Brasil:Novorizontino",
+    "Brasil:Vila Nova",
+    "Nueva Zelanda:Auckland United",
+    "Chile:San Luis de Quillota",
+    "Paraguay:Deportivo Santaní",
+    "Paraguay:General Caballero JLM",
+    "Colombia:Real Cartagena",
+    "Colombia:Deportes Quindío",
+    "Perú:Carlos A. Mannucci",
+    "Perú:Deportivo Binacional",
+    "Perú:Universidad San Martín",
+    "Ecuador:Barcelona SC",
+    "Emiratos Árabes Unidos:Kalba FC",
+    "Ecuador:Guayaquil City",
+    "Ecuador:Aucas",
+    "Ecuador:Universidad Católica",
+    "Ecuador:Mushuc Runa",
+    "Ecuador:Técnico Universitario",
+    "Nueva Zelanda:Napier City Rovers",
+    "Ecuador:Leones FC",
+    "Ecuador:Libertad FC",
+    "Ecuador:Orense",
+    "Ecuador:9 de Octubre",
+    "Ecuador:Macará",
+    "Ecuador:Deportivo Cuenca",
+    "Ecuador:Emelec",
+    "Chile:Cobreloa",
+    "Francia:Stade Rennais FC",
+    "Portugal:CF Estrela Amadora",
+    "Argentina:Gimnasia y Esgrima de Mendoza",
+    "Argentina:Estudiantes Río Cuarto",
+    "Paraguay:CS San Lorenzo",
+    "Bolivia:Mineros Potosi",
+    "Colombia:Jaguares de Córdoba",
+    "Colombia:Fortaleza CEIF",
+    "Ecuador:Liga de Quito",
+    "Ecuador:Atlético FC"
+  ]
+}

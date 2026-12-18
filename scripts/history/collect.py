@@ -180,6 +180,10 @@ with ThreadPoolExecutor(max_workers=5) as pool:
         key,f=future.result()
         if f:out[key]['founded']=f
         if n%80==0:print('FOUNDATIONS',n,'/',len(mapping),flush=True)
+fallback_file=ROOT/'foundation-fallbacks.json'
+if fallback_file.exists():
+    for key,value in json.loads(fallback_file.read_text(encoding='utf8')).items():
+        if key in out and not out[key].get('founded'):out[key]['founded']=value
 for c in CLUBS:
     r=out[c['id']]
     if not r.get('founded'):audit['missingFoundations'].append(c['id'])
@@ -200,7 +204,7 @@ assert not audit['ambiguous'],audit['ambiguous']
 for key,r in out.items():
     assert all(isinstance(v,int) and v>=0 for v in r['stats'].values()),key
     assert all(k in r['stats'] for k in ['world','continental','leagueTitles']),key
-payload={'version':1,'asOf':'2026-12-17','sources':[{k:s[k] for k in ['id','url','label','field']} for s in SOURCES],'clubs':out,'audit':audit}
+payload={'version':1,'asOf':'2026-12-18','sources':[{k:s[k] for k in ['id','url','label','field']} for s in SOURCES],'clubs':out,'audit':audit}
 Path('data').mkdir(exist_ok=True)
 raw=json.dumps(payload,ensure_ascii=False,separators=(',',':'))
 Path('data/historical-profiles.json').write_text(raw,encoding='utf8')
