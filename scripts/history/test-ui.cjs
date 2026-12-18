@@ -10,7 +10,7 @@ const delay=ms=>new Promise(r=>setTimeout(r,ms));
   try{
    const page=await browser.newPage({viewport,isMobile:engine===webkit,hasTouch:engine===webkit});
    const errors=[];page.on('pageerror',e=>errors.push(e.message));
-   await page.goto(process.env.TARGET_URL||'http://127.0.0.1:4173/',{waitUntil:'networkidle',timeout:60000});
+   await page.goto(process.env.TARGET_URL||'http://127.0.0.1:4173/',{waitUntil:'domcontentloaded',timeout:60000});
    await page.waitForFunction(()=>typeof clubs!=='undefined'&&clubs.length===543&&clubs.every(c=>c.historyData),{timeout:20000});
    const result=await page.evaluate(()=>{
     const check=(v,msg)=>{if(!v)throw new Error(msg)};
@@ -40,7 +40,7 @@ const delay=ms=>new Promise(r=>setTimeout(r,ms));
    assert.equal(await page.locator('#facts .season-appendix').getAttribute('open'),null);
    await page.locator('[data-preset="world"]').click();
    assert.equal(await page.locator('#w0').inputValue(),'100');
-   await page.reload({waitUntil:'networkidle'});
+   await page.reload({waitUntil:'domcontentloaded'});
    assert.equal(await page.evaluate(()=>weights[0]),100);
    await page.locator('nav button[data-tab="ranking"]').click();
    assert.match(await page.locator('#rankHead').innerText(),/Ligas/);

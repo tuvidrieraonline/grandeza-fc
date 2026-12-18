@@ -452,7 +452,8 @@
       "pool": {
         "country": "España"
       },
-      "label": "Copa del Rey"
+      "label": "Copa del Rey",
+      "boldYears": true
     },
     {
       "id": "cup:Italia",

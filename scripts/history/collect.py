@@ -14,10 +14,11 @@ def clean(s):
     s=re.sub(r'\b(fc|cf|ca|cd|sc|ac|as|afc|club|futebol|futbol|football|calcio|de|the)\b',' ',s)
     return re.sub('[^a-z0-9]','',s)
 class Tables(HTMLParser):
-    def __init__(self):
-        super().__init__();self.tables=[];self.stack=[];self.ignore=0;self.links=[];self.link=None
+    def __init__(self,onlyBold=False):
+        super().__init__();self.tables=[];self.stack=[];self.ignore=0;self.links=[];self.link=None;self.onlyBold=onlyBold;self.boldDepth=0
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
+        if tag in ['b','strong']:self.boldDepth+=1
         if tag=='a' and ('/wiki/' in a.get('href','') or a.get('href','').startswith('./')):self.link=[a['href'],[]]
         if tag in ['style','script','sup']:self.ignore+=1
         if tag=='table':self.stack.append({'rows':[],'row':None,'cell':None})
@@ -26,18 +27,24 @@ class Tables(HTMLParser):
         if tag=='tr':s['row']=[]
         if tag in ['td','th']:
             span=lambda k:int((re.match(r'\d+',a.get(k,'1')) or re.match('1','1'))[0])
-            s['cell']={'text':[],'rs':span('rowspan'),'cs':span('colspan')}
+            s['cell']={'text':[],'bold':[],'rs':span('rowspan'),'cs':span('colspan')}
         if tag=='br' and s['cell']:s['cell']['text'].append(' ')
     def handle_data(self,text):
         if self.link:self.link[1].append(text)
-        if self.stack and self.stack[-1]['cell'] and not self.ignore:self.stack[-1]['cell']['text'].append(text)
+        if self.stack and self.stack[-1]['cell'] and not self.ignore:
+            self.stack[-1]['cell']['text'].append(text)
+            if self.boldDepth:self.stack[-1]['cell']['bold'].append(text)
     def handle_endtag(self,tag):
+        if tag in ['b','strong']:
+            self.boldDepth=max(0,self.boldDepth-1)
+            if self.stack and self.stack[-1]['cell']:self.stack[-1]['cell']['bold'].append(' ')
         if tag=='a' and self.link:self.links.append((self.link[0],''.join(self.link[1])));self.link=None
         if tag in ['style','script','sup'] and self.ignore:self.ignore-=1
         if not self.stack:return
         s=self.stack[-1]
         if tag in ['td','th'] and s['cell']:
             c=s['cell'];c['text']=re.sub(r'\s+',' ',''.join(c['text'])).strip()
+            if self.onlyBold and re.search(r'\b(?:18|19|20)\d{2}\b',c['text']):c['text']=re.sub(r'\s+',' ',''.join(c['bold'])).strip()
             if s['row'] is not None:s['row'].append(c)
             s['cell']=None
         if tag=='tr' and s['row'] is not None:s['rows'].append(s['row']);s['row']=None
@@ -65,7 +72,7 @@ def request(url):
 def fetch_source(pair):
     i,source=pair
     try:
-        html=request(source['url']);p=Tables();p.feed(html)
+        html=request(source['url']);p=Tables(onlyBold=source.get('boldYears',False));p.feed(html)
         return i,{'tables':p.tables,'links':p.links}
     except Exception as e:return i,{'error':str(e)}
 with ThreadPoolExecutor(max_workers=5) as pool:
@@ -160,7 +167,7 @@ mapping.update(CONFIG['manualClubPages'])
 def foundation(item):
     key,url=item
     try:
-        html=request(url);p=Tables();p.feed(html[:230000])
+        html=request(url);p=Tables();p.feed(html)
         for table in p.tables:
             for row in table:
                 if len(row)>1 and re.fullmatch(r'Founded|Formed|Foundation|Established|Fundación|Fondation|Création',row[0],re.I):
